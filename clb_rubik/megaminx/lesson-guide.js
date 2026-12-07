@@ -1,0 +1,25 @@
+// Only labels and explanations. All moves, positions and player checkpoints
+// come from the verified journey manifest.
+export const lessons = [
+ ['Hoàn thành ngôi sao trắng','Tìm viên cạnh trắng–cam. Bốn cánh của ngôi sao trắng đã đúng, chỉ còn thiếu viên này.','Xoay mặt có tâm cam hai nấc. Viên trắng–cam sẽ đi xuống khe giữa hai tâm trắng và cam.','Cả năm cạnh tạo thành ngôi sao trắng; riêng viên vừa lắp phải có ô cam khớp tâm cam.'],
+ ['Lắp góc cuối của tầng trắng','Tìm góc trắng–cam–xanh non. Góc này đang gần khe cần lắp, nhưng ba màu chưa khớp với ba tâm.','Dùng nhịp bốn nước: mở khe, đưa góc vào, rồi trả lại hai mặt vừa xoay. Đợi xoay đủ bốn nước mới kiểm phần trắng.','Góc trắng–cam–xanh non khớp cả ba tâm. Tầng trắng và hàng ô sát mặt trắng đã hoàn thành.'],
+ ['Lắp cạnh cam–xanh non','Tìm viên cạnh cam–xanh non. Chặng này lắp một viên cạnh ở vành ngay phía trên tầng trắng, không phải lắp thêm ô trắng.','Đưa viên cạnh tới khe bên phải rồi trả lại phần đã mở. Trong lúc xoay, một vài góc trắng có thể tạm lệch.','Hai ô của viên cạnh khớp tâm cam và tâm xanh non. Tầng trắng trở về đúng chỗ.'],
+ ['Lắp cạnh trái của tam giác xanh lá','Tìm cạnh xanh lá–hồng nhạt. Đích thật là khe F–DL, giữa hai tâm xanh lá và hồng nhạt.','Xoay F để đưa khe cần lắp sang chỗ dễ thao tác. Lắp cạnh ở đó, rồi trả F′ để đưa cả viên về khe thật.','Cạnh xanh lá–hồng nhạt nằm giữa đúng hai tâm. Đừng kiểm theo màu tâm ở vị trí tạm.'],
+ ['Lắp góc đáy của tam giác xanh lá','Tìm góc xanh lá–hồng nhạt–cam. Cạnh trái vừa lắp ở chặng trước phải còn đúng khi kết thúc.','Dùng F′ đưa khe góc sang vị trí thuận tay. Xoay bốn nước để lắp góc, rồi trả F.','Ba ô của góc khớp các tâm xanh lá, hồng nhạt và cam. Cạnh trái vẫn đúng.'],
+ ['Lắp cạnh phải để khép tam giác','Tìm cạnh xanh lá–cam. Đây là mảnh cuối của tam giác đang làm; bốn tam giác còn lại đã đúng từ đầu.','Mở bằng F′, lắp viên cạnh vào khe tạm, rồi trả F. Màu cam chưa cần đối diện tâm cam khi viên còn ở khe tạm.','Tam giác xanh lá có đủ hai cạnh và một góc, cả năm tam giác đều hoàn chỉnh.'],
+ ['Lắp góc của cặp cuối dưới mặt vàng','Tìm góc xanh lá–đỏ–cam. Đích lúc này là khe thật giữa ba tâm, không cần mở lại tam giác.','Dùng nhịp bốn nước để đặt góc vào khe. Chặng sau mới lắp viên cạnh bên cạnh.','Ba màu của góc khớp ba tâm xanh lá, đỏ và cam.'],
+ ['Lắp cạnh cuối dưới mặt vàng','Tìm cạnh xanh lá–đỏ. Đây là viên cuối cần lắp trước khi chuyển sang giải mặt vàng.','Dùng chuỗi tám nước để đưa viên cạnh vào khe và trả lại các mảnh xung quanh.','Xong chặng này còn đúng năm cạnh và năm góc thuộc tầng vàng cần xét; 25 cạnh và 15 góc bên dưới đã đúng.'],
+ ['Lật năm ô cạnh vàng lên trên','Nhìn năm viên cạnh quanh tâm vàng. Trong thế mẫu, có hai viên chưa đưa ô vàng lên trên.','Chạy chuỗi sáu nước để đưa hai ô vàng còn lại lên mặt trên. Lúc này chỉ quan tâm hướng ô vàng, chưa cần màu bên khớp tâm.','Thấy ngôi sao vàng đủ năm cánh. Màu của các ô bên cạnh sao vẫn có thể chưa đúng chỗ.'],
+ ['Đổi chỗ ba cạnh của sao vàng','So từng ô bên với tâm ngay dưới nó. Trong mẫu có hai cạnh đã đúng chỗ và ba cạnh cần đổi chỗ.','Chuỗi tám nước chuyển vòng đúng ba cạnh mà không làm mất sao vàng. U2′ là hai nấc ngược, không phải U2.','Cả năm ô vàng vẫn hướng lên và cả năm ô bên đều khớp tâm.'],
+ ['Đưa ba góc vàng về đúng khe','Với mỗi góc, nhìn cả ba màu để tìm khe giữa ba tâm tương ứng. Chưa cần ô vàng hướng lên.','Chuỗi tám nước đổi chỗ ba góc, giữ hai góc đã đúng chỗ. Đây là bước đặt đúng vị trí, chưa phải bước lật góc.','Cả năm góc đã ở đúng khe theo bộ ba màu, dù vài ô vàng còn quay sang bên. Cả 30 cạnh vẫn đúng.'],
+ ['Lật góc vàng thứ nhất','Đưa sự chú ý về góc đang xử lý. Ô vàng của góc này còn nhìn sang bên.','Lặp nhịp L DL L′ DL′ đúng hai lần, rồi xoay U một nấc để đưa góc kế vào chỗ xử lý. Cả khối có thể trông như bị xáo tạm.','Ô vàng của góc vừa lật đã hướng lên. Sau nước U, nó đã rời vị trí xử lý; chưa cần các màu bên khớp ở mốc này.'],
+ ['Lật góc vàng thứ hai','Tiếp tục xử lý góc mới đã được đưa tới đúng chỗ ở cuối chặng trước. Giữ nguyên cách gọi các mặt.','Lặp cùng nhịp bốn nước đúng bốn lần, rồi xoay U một nấc. Dù thấy ô vàng đổi hướng giữa nhịp, hãy làm nốt cả nhịp.','Ô vàng của góc thứ hai đã hướng lên. Đừng sửa các mặt bên đang lệch; chặng cuối sẽ đưa chúng về đúng chỗ.'],
+ ['Trả mặt vàng về đúng vị trí','Ba góc còn lại đã có ô vàng quay lên, nên không cần lặp công thức lật góc.','Thực hiện tiếp ba nước U. Cộng với hai nước chuyển góc trước đó là năm nấc 72°, đúng một vòng.','Cả 12 mặt khớp tâm: 30 cạnh và 20 góc đúng. Hãy xem thêm mặt sau và mặt đáy để kiểm.']
+];
+const span=(label,moves)=>({label,moves});
+export function formulaParts(s) {
+ const a=s.moves;
+ if ([3,4,5].includes(s.index)) return [span('Xoay để mở khe',a.slice(0,1)),span('Lắp mảnh vào khe tạm',a.slice(1,-1)),span('Trả lại mặt vừa mở',a.slice(-1))];
+ if ([11,12].includes(s.index)) return [...Array.from({length:(a.length-1)/4},(_,j)=>span('Nhịp lật '+(j+1),a.slice(j*4,j*4+4))),span('Chuyển sang góc kế',a.slice(-1))];
+ return [span('Xoay theo thứ tự',a)];
+}

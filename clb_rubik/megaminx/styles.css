@@ -8,3 +8,53 @@
 .axis-label[hidden]{display:none!important}.axis-label{width:auto;min-width:26px;height:25px;padding:1px 5px}
 
 .book-links{margin:0 0 20px;line-height:1.8;font-weight:650}.book-links a{color:var(--accent,#155d6d)}
+
+
+/* The goal and actual checkpoint controls stay with the model, including on phones. */
+[hidden]{display:none!important}
+.stage-overview{padding:18px 18px 14px;border-bottom:1px solid var(--line)}
+.overview-head{display:flex;justify-content:space-between;gap:9px;align-items:flex-start}
+.overview-head .eyebrow{margin:0}
+.overview-head h2{margin:5px 0 10px;font-size:clamp(19px,3.5vw,25px);letter-spacing:normal}
+.overview-head label{font-size:12px;color:var(--muted);width:38%;min-width:100px}
+.overview-head select{display:block;width:100%;margin-top:4px;font-size:13px}
+#visualGoal,.visual-end{margin:0 0 9px;font-size:15px;line-height:1.55}
+.visual-end{color:#e0eff5}
+.visual-end strong{color:var(--gold)}
+.watch-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+.watch-actions button{font-size:14px;flex:1 1 auto}
+#showResult,#playStage{border-color:#88bdbf}
+.view-state{margin:9px 0 0;color:var(--gold);font-size:14px}
+.formula-card{background:var(--panel);border-radius:12px;padding:13px 14px;margin:0 0 12px}
+.formula-card h3{font-size:17px;margin:0 0 4px}
+.formula-card p{font-size:14px;color:#d9e7f2;margin:0}
+.formula-card .move-rail{display:grid;gap:10px;margin:11px 0 0}
+.formula-part>strong{display:block;font-size:13px;color:var(--teal);margin-bottom:4px}
+.formula-turns{display:flex;gap:5px;flex-wrap:wrap}
+.formula-turns button{min-height:44px;font:700 15px ui-monospace,monospace}
+#moveExplanation{font-size:15px}
+.guidance>div{display:block;margin:13px 0}
+.guidance dt{font-size:15px;text-transform:none;letter-spacing:0}
+.guidance dd,#find{font-size:15px;line-height:1.65}
+.local-alg{padding-top:9px}
+.frame-map{background:var(--panel);color:var(--text)}
+@media(max-width:760px){
+  .stage-overview{padding:14px}
+  .viewport{height:clamp(255px,82vw,330px);min-height:0}
+  .page-header .intro{font-size:14px}
+  .lesson-card{padding:15px}
+  .visual-heading[aria-hidden=true]{display:none}
+}
+.visual-formula{margin:0 0 8px;font-size:15px;line-height:1.55}
+.visual-formula a{font-family:ui-monospace,monospace;color:#e0eff5;letter-spacing:.01em}
+@media(max-width:760px){
+  .page-header{padding:12px 14px 10px;align-items:center}
+  .page-header .eyebrow,.page-header .intro{display:none}
+  .page-header h1{font-size:30px;margin:3px 0 0}
+  .route-badge{margin-top:0}
+  .route-badge small{display:none}
+  main{display:flex;flex-direction:column}
+  .learning-grid{order:-1}
+  .book-links{margin:14px 14px 0;font-size:13px}
+  .book-links a{color:var(--teal)}
+}
