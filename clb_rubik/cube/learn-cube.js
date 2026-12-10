@@ -83,7 +83,7 @@ export function start(cfg) {
   const topIds = () => new Set(S.puzzle.stickers.filter((s) => s.pos[1] === n - 1).map((s) => s.id));
   function loadCase(caseId, { practice = false } = {}) {
     const c = caseData[caseId], step = STEPS.find((s) => s.cases.some((x) => x.id === caseId)), def = step.cases.find((x) => x.id === caseId);
-    stopAll(); clearInterval(S.practice?.tick); setGrip(step.grip);
+    stopAll(); clearInterval(S.practice?.tick); setGrip(def.grip || step.grip);
     const tokens = [], groupOf = []; c.groups.forEach((g, gi) => { for (const t of tokenize(g.world)) { tokens.push(t); groupOf.push(gi); } });
     S.seq = { setup: c.setup, tokens, groupOf, groups: c.groups, index: 0, caseId, def, step };
     S.puzzle = new Cube(n).apply(c.setup);
@@ -225,7 +225,7 @@ export function start(cfg) {
     const input = el('input', { type: 'text', class: 'alg-input', placeholder: "Ví dụ: R U R' U'", 'aria-label': 'Nhập công thức' });
     const run = () => { try { const toks = tokenize(input.value).map(toWorld); new Cube(n).apply(toks.join(' ')); S.history.push(...toks); toks.forEach((t) => animate(t, { done: refreshFree })); } catch (e) { toast('Công thức chưa hợp lệ: ' + e.message, 'bad'); } };
     fill(el('h2', {}, 'Tự xoay và giải cả khối'), el('p', {}, 'Kéo trên mô hình để nhìn quanh; bấm nút tên mặt bên dưới mô hình để xoay. Trang tự kiểm em đang ở bước nào và gợi ý.'),
-      el('div', { class: 'grip-row' }, el('span', {}, 'Mặt trước (vàng trên):'), ...RING4.map((x) => el('button', { type: 'button', class: 'pill', onclick: () => { setGrip('G', x); refreshFree(); } }, CUBE_COLOR_VI[x])), GRIPS.W ? el('button', { type: 'button', class: 'pill', onclick: () => { setGrip('W'); refreshFree(); } }, 'Trắng trên') : null),
+      el('div', { class: 'grip-row' }, el('span', {}, 'Mặt trước (vàng trên):'), ...RING4.map((x) => el('button', { type: 'button', class: 'pill', onclick: () => { setGrip('G', x); refreshFree(); } }, CUBE_COLOR_VI[x])), GRIPS.W ? el('button', { type: 'button', class: 'pill', onclick: () => { setGrip('W'); refreshFree(); } }, 'Trắng trên') : null, GRIPS.Y ? el('button', { type: 'button', class: 'pill', onclick: () => { setGrip('Y'); refreshFree(); } }, 'Lật ngược: vàng dưới') : null),
       el('h3', {}, 'Tiến độ'), el('ul', { class: 'progress-list', id: 'progressList' }), el('h3', {}, 'Gợi ý'), el('div', { class: 'hint-box', id: 'hintBox' }),
       el('h3', {}, 'Chạy một công thức'), el('div', { class: 'row' }, input, el('button', { type: 'button', class: 'primary', onclick: run }, 'Chạy')));
     enterFree();
@@ -259,6 +259,13 @@ export function hint3({ m, stage, puzzle, S, toLocal, STEPS }) {
   if (stage < 0) return '<b>Khối đã được giải!</b> Bấm “Xáo trộn” để luyện tiếp.';
   const go = (i) => `<div class="row" style="margin-top:8px"><button type="button" class="pill" onclick="window.__goStep(${i})">Xem bài: ${STEPS[i].title}</button></div>`;
   if (stage < 3) return `Em đang ở <b>${STEPS[stage].title}</b>. ${STEPS[stage].idea}${go(stage)}`;
+  if (stage === 6) {
+    const pick = '<div class="row" style="margin-top:8px"><button type="button" class="pill" onclick="window.__grip(\'Y\')">Cách 1: lật ngược (vàng dưới)</button><button type="button" class="pill" onclick="window.__grip(\'G\')">Cách 2: giữ vàng trên</button></div>';
+    if (S.gripKey === 'W') return 'Bước lật góc: chọn một trong hai cách cầm.' + pick;
+    const flip = S.gripKey === 'Y', k = topCorner(puzzle, S.map.F, S.map.R), slot = flip ? 'dưới-trước-phải' : 'trên-trước-phải', alg = flip ? "R U R' U'" : "R' D' R D", turn = flip ? 'D' : 'U';
+    if (k.up.color === 'U') return `Góc ${slot} đã đúng hướng. <b>Chỉ xoay ${turn}</b> để đưa góc chưa đúng tới ${slot} (hoặc xoay ${turn} cho khớp nếu xong hết).` + pick;
+    return `Ô vàng của góc ${slot} nhìn ${k.a.color === 'U' ? 'ra trước: làm <b>4 lần</b>' : 'sang phải: làm <b>2 lần</b>'} ${alg}.` + pick;
+  }
   if (S.gripKey !== 'G') return 'Đổi sang cách cầm vàng trên để làm tầng cuối. <div class="row" style="margin-top:8px"><button type="button" class="pill" onclick="window.__grip(\'G\')">Cầm vàng trên</button></div>';
   const UP = ['', 'U', 'U2', "U'"];
   const rel = (arr) => arr.map((_, j) => arr[(j + RING4.indexOf(S.front)) % 4]);
@@ -284,11 +291,6 @@ export function hint3({ m, stage, puzzle, S, toLocal, STEPS }) {
     const placed = (c, [a, b]) => { const k = topCorner(c, a, b); return [k.up.color, k.a.color, k.b.color].sort().join() === ['U', a, b].sort().join(); };
     const X = RING4.find((x, i) => placed(puzzle, CORNER_SLOTS[i]));
     return X ? `Góc ở khe trước-phải của mặt ${CUBE_COLOR_VI[X]} đã đúng vị trí. Cầm mặt đó ở trước rồi làm <b>U R U' L' U R' U' L</b> (1–2 lần).${front(X)}` : 'Chưa có góc nào đúng vị trí: làm <b>U R U\' L\' U R\' U\' L</b> một lần ở đâu cũng được.';
-  }
-  if (stage === 6) {
-    const i = RING4.indexOf(S.front), k = topCorner(puzzle, ...CORNER_SLOTS[i]);
-    if (k.up.color === 'U') return 'Góc trước-phải đã ngửa vàng. <b>Chỉ xoay U</b> để đưa góc chưa ngửa tới trước-phải (hoặc xoay U cho khớp nếu xong hết).';
-    return `Ô vàng của góc trước-phải nhìn ${k.a.color === 'U' ? 'ra trước: <b>4 nhịp</b>' : 'sang phải: <b>2 nhịp</b>'} R' D' R D.`;
   }
   return go(Math.max(0, stage));
 }

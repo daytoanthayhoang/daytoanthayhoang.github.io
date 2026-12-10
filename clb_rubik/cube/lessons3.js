@@ -3,6 +3,7 @@
 export const GRIPS = {
   G: { name: 'Vàng trên', U: 'U', F: 'F', text: 'Mặt vàng ở trên, mặt trắng ở dưới, mặt xanh lá ở trước.' },
   W: { name: 'Trắng trên', U: 'D', F: 'F', text: 'Mặt trắng ở trên, mặt vàng ở dưới, mặt xanh lá vẫn ở trước.' },
+  Y: { name: 'Lật ngược · vàng dưới', U: 'D', F: 'F', text: 'Lật ngược khối: mặt vàng xuống dưới, mặt xanh lá vẫn ở trước. Nhờ vậy dùng lại đúng nhịp R U R\' U\'.' },
 };
 const rep = (alg, n, label = 'Nhịp') => Array.from({ length: n }, (_, i) => [`${label} ${i + 1}`, alg]);
 export const ALG3 = { SEXY: "R U R' U'", TWIST: "R' D' R D", RIGHT: "U R U' R' U' F' U F", LEFT: "U' L' U L U F U' F'", EO: "F R U R' U' F'", SUNE: "R U R' U R U2 R'", CP: "U R U' L' U R' U' L" };
@@ -26,7 +27,7 @@ export const STEPS = [
   },
   {
     id: 'goc-trang', short: 'Góc trắng', title: 'Bước 2 · Bốn góc trắng', grip: 'G', goal: 'firstLayer', tier: 'Tầng 1',
-    idea: 'Lật khối: trắng xuống dưới. Đưa từng góc trắng lên ngay trên khe của nó rồi lặp nhịp R U R\' U\' (lên – qua – xuống – trả) đến khi góc vào đúng.',
+    idea: 'Lật khối: trắng xuống dưới. Đưa từng góc trắng lên ngay trên khe của nó rồi lặp nhịp R U R\' U\' (lên – qua – xuống – về) đến khi góc vào đúng.',
     how: ['Tìm góc có màu trắng ở tầng trên, đọc hai màu còn lại.', 'Xoay U để góc nằm ngay trên khe giữa hai tâm cùng màu; xoay cả khối để khe đó ở trước-phải.', 'Lặp R U R\' U\' theo số lần ở thế bên dưới.', 'Góc kẹt sai ở tầng dưới: làm 1 nhịp để kéo nó lên trước.'],
     check: 'Mặt trắng đầy đủ; hàng dưới của 4 mặt bên khớp tâm.',
     mistakes: ['Ngắt nhịp giữa chừng: luôn làm đủ 4 nước.', 'Xoay cả khối giữa các nhịp của cùng một góc.'],
@@ -84,19 +85,21 @@ export const STEPS = [
     ],
   },
   {
-    id: 'lat-goc', short: 'Lật góc', title: 'Bước 7 · Lật góc, hoàn thành', grip: 'G', goal: 'solved', tier: 'Tầng cuối',
-    idea: 'Lật từng góc cho vàng ngửa bằng nhịp R\' D\' R D (2 hoặc 4 lần). Chỉ xoay U để đưa góc kế tiếp tới trước-phải. Giữa chừng hai tầng dưới trông như bị phá: làm tiếp, đừng dừng.',
-    how: ['Cầm cố định. Góc chưa ngửa ở trên-trước-phải.', 'Lặp R\' D\' R D đến khi vàng ngửa.', 'Xoay U (chỉ U) để đưa góc chưa ngửa tiếp theo vào trước-phải.', 'Xong hết thì xoay U cho khớp.'],
+    id: 'lat-goc', short: 'Lật góc', title: 'Bước 7 · Lật góc, hoàn thành', grip: 'Y', goal: 'solved', tier: 'Tầng cuối',
+    idea: 'Có hai cách, chọn theo sở thích — bản chất là một. Cách 1 (khuyên dùng cho người mới): lật ngược khối cho vàng xuống dưới, dùng lại nhịp R U R\' U\' (lên – qua – xuống – về) như góc trắng, lặp 2 hoặc 4 lần; chỉ xoay D để chuyển góc. Cách 2: giữ vàng trên, dùng R\' D\' R D, chỉ xoay U để chuyển góc. Giữa chừng các tầng khác trông như bị phá: làm tiếp, đừng dừng.',
+    how: ['Cách 1: lật ngược khối (vàng dưới), góc cần lật ở dưới-trước-phải, lặp R U R\' U\' đến khi vàng nhìn xuống; chỉ xoay D để đưa góc kế tới.', 'Cách 2: giữ vàng trên, góc cần lật ở trên-trước-phải, lặp R\' D\' R D đến khi vàng ngửa; chỉ xoay U để đưa góc kế tới.', 'Cả hai cách: giữ nguyên cách cầm suốt bước, mỗi góc 2 hoặc 4 nhịp.', 'Xong hết thì xoay D (cách 1) hoặc U (cách 2) cho khớp.'],
     check: 'Sáu mặt một màu.',
-    mistakes: ['Xoay cả khối giữa chừng.', 'Dừng khi thấy tầng dưới rối.'],
+    mistakes: ['Xoay cả khối giữa chừng: phần trên sẽ không tự trở về.', 'Xoay U thay vì D để chuyển góc.', 'Dừng khi thấy phần trên rối: phải làm đủ nhịp cho góc đang lật.'],
     cases: [
-      { id: 'r1', name: 'Vàng nhìn sang phải trước', recog: 'Góc ở trước-phải, ô vàng nằm ở mặt R: 2 nhịp; góc kế tiếp cần 4 nhịp.', groups: [...rep(ALG3.TWIST, 2), ['Đưa góc kế tới', "U'"], ...rep(ALG3.TWIST, 4), ['Xoay U về', 'U']], tag: '2 → U\' → 4' },
-      { id: 'r2', name: 'Vàng nhìn ra trước trước', recog: 'Góc ở trước-phải, ô vàng nằm ở mặt F: 4 nhịp; góc kế tiếp cần 2 nhịp.', groups: [...rep(ALG3.TWIST, 4), ['Đưa góc kế tới', "U'"], ...rep(ALG3.TWIST, 2), ['Xoay U về', 'U']], tag: '4 → U\' → 2' },
+      { id: 'r1', name: 'Cách 1 · vàng nhìn sang phải trước', recog: 'Lật ngược khối. Góc ở dưới-trước-phải, ô vàng nằm ở mặt R: 2 lần; góc kế tiếp cần 4 lần.', groups: [...rep(ALG3.SEXY, 2, 'Lên – qua – xuống – về'), ['Đưa góc kế tới', "D'"], ...rep(ALG3.SEXY, 4, 'Lên – qua – xuống – về'), ['Xoay D về', 'D']], tag: '2 → D\' → 4' },
+      { id: 'r2', name: 'Cách 1 · vàng nhìn ra trước trước', recog: 'Lật ngược khối. Góc ở dưới-trước-phải, ô vàng nằm ở mặt F: 4 lần; góc kế tiếp cần 2 lần.', groups: [...rep(ALG3.SEXY, 4, 'Lên – qua – xuống – về'), ['Đưa góc kế tới', "D'"], ...rep(ALG3.SEXY, 2, 'Lên – qua – xuống – về'), ['Xoay D về', 'D']], tag: '4 → D\' → 2' },
+      { id: 'r3', grip: 'G', name: 'Cách 2 · vàng nhìn sang phải trước', recog: 'Giữ vàng trên. Góc ở trên-trước-phải, ô vàng nằm ở mặt R: 2 nhịp; góc kế tiếp cần 4 nhịp.', groups: [...rep(ALG3.TWIST, 2), ['Đưa góc kế tới', "U'"], ...rep(ALG3.TWIST, 4), ['Xoay U về', 'U']], tag: 'R\' D\' R D' },
+      { id: 'r4', grip: 'G', name: 'Cách 2 · vàng nhìn ra trước trước', recog: 'Giữ vàng trên. Góc ở trên-trước-phải, ô vàng nằm ở mặt F: 4 nhịp; góc kế tiếp cần 2 nhịp.', groups: [...rep(ALG3.TWIST, 4), ['Đưa góc kế tới', "U'"], ...rep(ALG3.TWIST, 2), ['Xoay U về', 'U']], tag: 'R\' D\' R D' },
     ],
   },
   {
     id: 'nang-toc', short: 'Nâng tốc', title: 'Nâng tốc · F2L trực giác', grip: 'G', goal: 'f2l', tier: 'Nâng tốc',
-    idea: 'Ghép góc trắng với cạnh tầng 2 thành một cặp rồi đưa vào cùng lúc, thay vì làm góc rồi mới làm cạnh. Bắt đầu từ 4 thế dễ nhận ra; tất cả đều là biến thể "lên – qua – xuống – trả". Mục tiêu: 45–55 giây → dưới 20 giây, rồi mới tính dưới 10.',
+    idea: 'Ghép góc trắng với cạnh tầng 2 thành một cặp rồi đưa vào cùng lúc, thay vì làm góc rồi mới làm cạnh. Bắt đầu từ 4 thế dễ nhận ra; tất cả đều là biến thể "lên – qua – xuống – về". Mục tiêu: 45–55 giây → dưới 20 giây, rồi mới tính dưới 10.',
     how: ['Làm dấu cộng trắng ở mặt dưới ngay từ đầu (tập quan sát trước khi xoay).', 'Nhìn cặp góc trắng + cạnh cùng màu ở tầng trên.', 'Nếu cặp đã ở thế dễ: đưa vào bằng 3–4 nước.', 'Xoay chậm mà không dừng; vừa xoay vừa tìm cặp tiếp theo.'],
     check: 'Hai tầng dưới xong với ít nước hơn cách cũ.',
     mistakes: ['Tập nhanh khi chưa nhận dạng chắc: nên chậm và liên tục trước.'],

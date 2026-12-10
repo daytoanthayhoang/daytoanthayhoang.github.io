@@ -54,9 +54,9 @@ function build(n, L, NOISE, COND, PREV, metrics, out) {
   const data = { n, grips: {}, steps: [] }; let fails = 0;
   for (const [k, g] of Object.entries(L.GRIPS)) data.grips[k] = { ...g, map: cubeFrame(g.U, g.F) };
   for (const step of L.STEPS) {
-    const map = cubeFrame(L.GRIPS[step.grip].U, L.GRIPS[step.grip].F);
     const cases = [];
     for (const c of step.cases) {
+      const gk = c.grip || step.grip, map = cubeFrame(L.GRIPS[gk].U, L.GRIPS[gk].F);
       const groups = c.groups.map(([label, a]) => ({ label, local: a, world: mapAlg(a, map) }));
       const world = groups.map((g) => g.world).join(' ');
       const cond = COND[c.id]; let found = null;
@@ -84,10 +84,10 @@ function build(n, L, NOISE, COND, PREV, metrics, out) {
       else if (step.id === 'tam') moved = s1.stickers.filter((x) => before.get(x.id) !== key(x.pos) + key(x.normal)).map((x) => x.id);
       else if (step.id === 'canh') { const p0 = new Set(analyzeReduction(s0).edges.filter((e) => e.paired).flatMap((e) => e.stickerIds)); moved = analyzeReduction(s1).edges.filter((e) => e.paired).flatMap((e) => e.stickerIds).filter((id) => !p0.has(id)); }
       else moved = s1.stickers.filter((x) => isHome(x) && !home0.has(x.id)).map((x) => x.id);
-      if (n === 3 && ['nang-toc', 'tang-2', 'goc-trang', 'cong-trang'].includes(step.id)) {
+      if (n === 3 && ['nang-toc', 'tang-2', 'goc-trang', 'cong-trang', 'lat-goc'].includes(step.id)) {
         const inv = Object.fromEntries(Object.entries(map).map(([a, b]) => [b, a])), FS = Object.keys(NORMALS);
         const desc = (faces) => { const st = s0.stickers.filter((x) => key(x.home) === homeOf(faces)); const at = FS.filter((f) => st[0].pos.some((v, i) => NORMALS[f][i] && v === 2 * NORMALS[f][i])).map((f) => inv[f]).join(''); return at + ' ' + st.map((x) => `${x.color}→${inv[FS.find((f) => key(NORMALS[f]) === key(x.normal))]}`).join(','); };
-        console.log('      ', step.id === 'cong-trang' ? desc(['D', 'F']) : step.id === 'tang-2' ? desc(['F', 'R']) + ' | ' + desc(['F', 'L']) : step.id === 'goc-trang' ? desc(['D', 'F', 'R']) : 'góc ' + desc(['D', 'F', 'R']) + ' | cạnh ' + desc(['F', 'R']));
+        console.log('      ', step.id === 'cong-trang' ? desc(['D', 'F']) : step.id === 'tang-2' ? desc(['F', 'R']) + ' | ' + desc(['F', 'L']) : step.id === 'goc-trang' ? desc(['D', 'F', 'R']) : step.id === 'lat-goc' ? desc(['U', 'F', 'L']) : 'góc ' + desc(['D', 'F', 'R']) + ' | cạnh ' + desc(['F', 'R']));
       }
       cases.push({ id: c.id, setup: tokenize(found.setup).join(' '), groups, moved, moves: tokenize(world).length });
       console.log(n + 'x' + n, step.id.padEnd(11), c.id, c.name.padEnd(40), '| nổi', moved === 'top' ? 'tầng trên' : moved.length);
