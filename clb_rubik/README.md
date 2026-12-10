@@ -36,3 +36,12 @@ New print downloads retain the earlier 88-page guide and add 74 pages for 3×3/2
 
 ## 5×5 branch practice
 `branches5.json` holds nine independent prepared examples. Each has a continuous timeline, explicit recognition conditions, decision and checks. The existing 176-move walkthrough remains unchanged. Identity-matched wings are not counted as fully paired if their orientation differs from the midge; T does not fix that residual. New browser tests cover selecting another branch, seeking and restarting the continuous journey.
+
+
+## Trang học từng bước (12/2026)
+Ba trang mới cùng một giao diện (`learn.css`): `3x3/`, `4x4/`, `megaminx/`. Mỗi trang có 4 phần: Làm quen, Học từng bước (các thế cần nhận dạng, Xem/Tự làm), Tự xoay (tiến độ + gợi ý), Luyện công thức (chấm đúng sai, bấm giờ). Có chế độ Trình chiếu cho máy chiếu/TV.
+
+- Nội dung bài: `megaminx/lessons.js`, `cube/lessons3.js`, `cube/lessons4.js`. Công thức viết theo tên mặt khi cầm.
+- `node megaminx/build-lessons.mjs` và `node cube/build-lessons.mjs` sinh trạng thái mẫu cho từng thế và KIỂM mọi công thức bằng engine chính xác (thất bại thì dừng). Kết quả ở các file `*.data.json`.
+- `npm run build:learn` sinh lại dữ liệu và ba bundle.
+- Megaminx dùng màu khối GAN (trắng đối xám; quanh trắng: đỏ, xanh lá, tím, vàng, xanh dương). Trang Megaminx cũ (hành trình 102 nước) được thay bằng trang học mới; dữ liệu cũ (`manifest.json`, `app.js`) vẫn giữ trong thư mục nhưng không còn được dùng.

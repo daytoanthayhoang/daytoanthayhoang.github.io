@@ -10,7 +10,7 @@ export const IDENTITY=[1,0,0,0,1,0,0,0,1],RING=['F','R','BR','BL','L'],LOW=['DB'
 export const NORMALS={U:[0,1,0],D:[0,-1,0]};
 for(let i=0;i<5;i++)NORMALS[RING[i]]=[2/Math.sqrt(5)*Math.sin(i*2*Math.PI/5),1/Math.sqrt(5),2/Math.sqrt(5)*Math.cos(i*2*Math.PI/5)];
 for(const [a,b] of [['F','DB'],['R','DBL'],['BR','DL'],['BL','DR'],['L','DBR']])NORMALS[b]=scale(NORMALS[a],-1);
-export const FACE_ORDER=Object.keys(NORMALS),COLORS=Object.fromEntries(FACE_ORDER.map((f,i)=>[f,{name:['vàng','trắng','xanh lá','đỏ','xanh dương','tím hồng','tím','xanh trời','kem','hồng nhạt','cam','xanh non'][i],hex:['#e8d853','#f7f7f3','#49a77f','#dc625c','#6898cf','#ce8bc9','#9b8fc7','#8fcbde','#e9ca99','#d9b9c7','#f1a66a','#b6d28e'][i]}]));
+export const FACE_ORDER=Object.keys(NORMALS),COLORS=Object.fromEntries(FACE_ORDER.map((f,i)=>[f,{name:['xám','trắng','cam','xanh non','hồng','kem','xanh nhạt','đỏ','xanh lá','tím','vàng','xanh dương'][i],hex:['#a3a8ad','#f5f5f1','#ff7d1f','#94d63c','#f7a3c9','#efe0ac','#5fc2ee','#e2272c','#16994d','#7c40c0','#f5dc17','#2060da'][i]}]));
 export const FACE_NAMES=Object.fromEntries(FACE_ORDER.map(f=>[f,`${f} · ${COLORS[f].name}`]));
 export const faceName=n=>FACE_ORDER.find(f=>close(n,NORMALS[f]));
 export const facesAt=p=>FACE_ORDER.filter(f=>Math.abs(dot(p,NORMALS[f])-1)<1e-6);
@@ -31,7 +31,7 @@ export const moveMatrix=t=>{const d=parseMove(t);return rotation(NORMALS[d.face]
 const moveIndices=Object.fromEntries(FACE_ORDER.map(f=>[f,orientationIndex(moveMatrix(f))]));
 function combos(a,k){if(k===0)return [[]];return a.flatMap((v,i)=>combos(a.slice(i+1),k-1).map(r=>[v,...r]));}
 const intersection=(a,b,c)=>{const det=dot(a.n,cross(b.n,c.n));return Math.abs(det)<1e-8?null:scale(add(add(scale(cross(b.n,c.n),a.d),scale(cross(c.n,a.n),b.d)),scale(cross(a.n,b.n),c.d)),1/det);};
-export const CUT=.78;
+export const CUT=0.68;
 function makePieces(){const out=[];for(let k=1;k<=3;k++)for(const fs of combos(FACE_ORDER,k)){if(combos(fs,2).some(([a,b])=>Math.abs(dot(NORMALS[a],NORMALS[b])-1/Math.sqrt(5))>1e-7))continue;const sum=fs.reduce((a,f)=>add(a,NORMALS[f]),[0,0,0]),anchor=scale(sum,1/dot(sum,NORMALS[fs[0]]));if(FACE_ORDER.some(f=>dot(anchor,NORMALS[f])>1+1e-7))continue;const kind=['','center','edge','corner'][k],id=`${kind}-${placeName(fs)}`,planes=[...FACE_ORDER.map(f=>({n:NORMALS[f],d:fs.includes(f)?1:CUT})),...fs.map(f=>({n:scale(NORMALS[f],-1),d:-CUT}))],hull=[];
  for(const ps of combos(planes,3)){const p=intersection(...ps);if(p&&planes.every(q=>dot(p,q.n)<=q.d+1e-7)&&!hull.some(q=>close(p,q)))hull.push(p);}
  const stickers=fs.map(f=>{const n=NORMALS[f],vertices=hull.filter(p=>Math.abs(dot(p,n)-1)<1e-7),center=scale(vertices.reduce(add,[0,0,0]),1/vertices.length),u=norm(add(vertices[0],scale(center,-1))),v=cross(n,u);vertices.sort((a,b)=>Math.atan2(dot(add(a,scale(center,-1)),v),dot(add(a,scale(center,-1)),u))-Math.atan2(dot(add(b,scale(center,-1)),v),dot(add(b,scale(center,-1)),u)));return {id:`${id}:${f}`,color:f,normal:n,vertices};});out.push({id,kind,home:placeName(fs),faces:fs,anchor,hull,stickers});}return out;}

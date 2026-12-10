@@ -2,7 +2,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "esbuild source/app.js --bundle --minify --format=esm --outfile=app.bundle.js --legal-comments=linked && esbuild pyraminx/app.js --bundle --minify --format=esm --outfile=pyraminx/app.bundle.js --legal-comments=linked && esbuild skewb/app.js --bundle --minify --format=esm --outfile=skewb/app.bundle.js --legal-comments=linked && esbuild megaminx/app.js --bundle --minify --format=esm --outfile=megaminx/app.bundle.js --legal-comments=linked"
+    "build": "esbuild source/app.js --bundle --minify --format=esm --outfile=app.bundle.js --legal-comments=linked && esbuild pyraminx/app.js --bundle --minify --format=esm --outfile=pyraminx/app.bundle.js --legal-comments=linked && esbuild skewb/app.js --bundle --minify --format=esm --outfile=skewb/app.bundle.js --legal-comments=linked",
+    "build:learn": "node megaminx/build-lessons.mjs && node cube/build-lessons.mjs && esbuild megaminx/learn.js --bundle --minify --format=esm --outfile=megaminx/app.bundle.js --legal-comments=linked && esbuild cube/entry3.js --bundle --minify --format=esm --outfile=cube/app3.bundle.js --legal-comments=linked && esbuild cube/entry4.js --bundle --minify --format=esm --outfile=cube/app4.bundle.js --legal-comments=linked"
   },
   "dependencies": {
     "three": "0.187.0",

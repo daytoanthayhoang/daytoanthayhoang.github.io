@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#143f3a">
+<meta name="description" content="Học giải Rubik 3×3 từng tầng bằng các nhóm động tác quen tay: dấu cộng trắng, góc trắng, tầng giữa, dấu cộng vàng, hoán vị cạnh, đưa góc về chỗ, lật góc; có phần nâng tốc F2L trực giác.">
+<title>3×3 · Học từng tầng · CLB Rubik thầy Hoàng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../learn.css?v=20261210">
+</head>
+<body>
+<a class="skip" href="#panel">Đến nội dung bài học</a>
+<header class="topbar">
+  <a class="brand" href="../"><span class="mark">◆</span><span>CLB RUBIK<small>Phòng thực hành · Thầy Hoàng</small></span></a>
+  <nav class="puzzle-nav" aria-label="Chọn khối">
+    <a href="./" aria-current="page">3×3</a><a href="../4x4/">4×4</a><a href="../megaminx/">Megaminx</a>
+  </nav>
+  <div class="top-actions">
+    <button id="presentBtn" type="button" aria-pressed="false" title="Chữ to, khối to cho máy chiếu">Trình chiếu</button>
+    <button id="fullBtn" class="wide" type="button">Toàn màn hình</button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Chạm · xoay · hiểu</p>
+      <h1>Rubik 3×3 từng tầng</h1>
+      <p class="lead">Giải từng tầng bằng các nhóm động tác quen tay. Kiểm từng mốc: dấu cộng trắng có khớp màu bên chưa, tầng 2 chèn trái hay phải, tầng cuối theo chấm → L → đường → dấu cộng.</p>
+    </div>
+    <div class="facts"><div class="fact"><b>7 bước</b>3 tầng</div><div class="fact"><b>7 công thức</b>nhịp quen tay</div><div class="fact"><b>&lt; 20 giây</b>mục tiêu nâng tốc</div></div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Phần học">
+    <button role="tab" id="tab-intro" aria-controls="panel" aria-selected="true" data-tab="intro"><span class="n">1</span>Làm quen</button>
+    <button role="tab" id="tab-learn" aria-controls="panel" aria-selected="false" data-tab="learn"><span class="n">2</span>Học từng bước</button>
+    <button role="tab" id="tab-free" aria-controls="panel" aria-selected="false" data-tab="free"><span class="n">3</span>Tự xoay</button>
+    <button role="tab" id="tab-drill" aria-controls="panel" aria-selected="false" data-tab="drill"><span class="n">4</span>Luyện công thức</button>
+  </nav>
+
+  <div class="workspace">
+    <section class="viewer-card" id="viewerCard" aria-label="Mô hình 3×3">
+      <div class="viewer-head">
+        <div class="grip-badge"><span class="dot" id="gripTop"></span><span id="gripName">Vàng trên</span></div>
+        <div class="view-tools">
+          <button id="camGrip" type="button" title="Đưa về góc nhìn khi cầm khối">⟲ Góc cầm</button>
+          <button id="camFlip" type="button" title="Nhìn phía dưới khối">Nhìn đáy</button>
+          <button id="labelsBtn" type="button" aria-pressed="true">Tên mặt</button>
+          <button id="dimBtn" type="button" aria-pressed="true" title="Làm mờ các mảnh không cần chú ý">Làm nổi mảnh</button>
+          <button id="collapseBtn" type="button" class="mobile-only" aria-expanded="true">Thu gọn</button>
+        </div>
+      </div>
+      <div id="view" aria-label="Kéo để xoay góc nhìn, chụm hai ngón để phóng to">
+        <div class="face-labels" id="faceLabels" aria-hidden="true"></div>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div>
+      <div class="player" id="player" hidden>
+        <div class="now"><div class="big" id="nowMove">–</div><div class="txt" id="nowText"></div></div>
+        <div class="formula" id="formula" aria-label="Công thức, bấm một nước để nhảy tới"></div>
+        <div class="transport">
+          <button id="pStart" type="button" aria-label="Về đầu">⏮</button>
+          <button id="pPrev" type="button" aria-label="Lùi một nước">◀ Lùi</button>
+          <button id="pPlay" type="button" class="primary play">▶ Xem xoay</button>
+          <button id="pNext" type="button" aria-label="Tiến một nước">Tiến ▶</button>
+          <span class="spacer"></span>
+          <label>Tốc độ <select id="pSpeed"><option value="0.5">Chậm</option><option value="1" selected>Vừa</option><option value="1.8">Nhanh</option></select></label>
+        </div>
+      </div>
+      <div class="pad" id="pad" hidden>
+        <div class="practice-bar" id="practiceBar" hidden></div>
+        <div class="pad-head">
+          <div class="dir" role="group" aria-label="Chiều xoay">
+            <button type="button" id="dirCw" aria-pressed="true">↻ Thuận</button>
+            <button type="button" id="dirCcw" aria-pressed="false">↺ Ngược (')</button>
+          </div>
+          <span class="tag" id="padNote">Bấm tên mặt để xoay 90°</span>
+        </div>
+        <div class="faces" id="faces"></div>
+        <div class="pad-actions" id="padActions"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel" role="tabpanel" aria-labelledby="tab-intro" tabindex="-1"></section>
+  </div>
+</main>
+<footer><span>Học theo tầng, kiểm từng mốc, luyện nhịp quen tay. Mọi công thức trên trang đã được chạy kiểm trên mô hình chính xác.</span><span><a href="../credits.html">Nguồn và giấy phép</a></span></footer>
+<noscript><p style="padding:20px">Cần bật JavaScript để dùng mô hình 3D.</p></noscript>
+<script type="module" src="../cube/app3.bundle.js?v=20261210"></script>
+</body>
+</html>
