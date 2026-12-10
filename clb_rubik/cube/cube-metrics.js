@@ -37,3 +37,13 @@ export function metrics4(cube) {
   return { centers, centerCount: r.centerFacesSolved, edges, pairedCount: r.pairedEdgeCount, cross: edges && r.lowerCrossSolved, firstLayer: edges && r.lowerCrossSolved && r.lowerCornersSolved, f2l: edges && r.firstTwoLayersSolved, yellowCross: edges && r.firstTwoLayersSolved && r.upperEdgeOrientationCount === 4, solved: cube.isSolved(), raw: r };
 }
 export { facesOfHome };
+
+/** 2×2: không có tâm. Tầng 1 = mặt trắng ở dưới, hàng dưới mỗi mặt bên cùng màu. */
+export function rowColors(cube, face, top) { const y = top ? 1 : -1; return cube.stickers.filter((s) => key(s.normal) === key(NORMALS[face]) && s.pos[1] === y).map((s) => s.color); }
+export function metrics2(cube) {
+  const D = cube.stickers.filter((s) => key(s.normal) === key(NORMALS.D));
+  const firstLayer = D.every((s) => s.color === 'D') && RING4.every((f) => new Set(rowColors(cube, f, false)).size === 1);
+  const yellowFace = firstLayer && cube.stickers.filter((s) => key(s.normal) === key(NORMALS.U)).every((s) => s.color === 'U');
+  return { firstLayer, yellowFace, solved: cube.isUniform() };
+}
+export const headlights = (cube) => RING4.filter((f) => new Set(rowColors(cube, f, true)).size === 1);

@@ -7,6 +7,8 @@ import { metrics3, metrics4, topEdge, topCorner, CORNER_SLOTS, RING4, pieces3, h
 import { cubeFrame, mapCubeToken } from './cube-view.js';
 import * as L3 from './lessons3.js';
 import * as L4 from './lessons4.js';
+import * as L2 from './lessons2.js';
+import { metrics2, headlights } from './cube-metrics.js';
 
 let seed = 4242;
 const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
@@ -46,7 +48,7 @@ const COND3 = {
   q1: { P: (c) => cpPat(c).join() === [true, false, false, false].join(), Q: (c) => count(cpPat(c)) === 4 },
   q2: { P: (c) => cpPat(c).join() === [true, false, false, false].join() && count(cpPat(c.clone().apply(L3.ALG3.CP))) !== 4, Q: (c) => count(cpPat(c)) === 4 },
 };
-const TOP = new Set(['cong-vang', 'canh-vang', 'dat-goc', 'lat-goc', 'parity-oll', 'parity-pll']);
+const TOP = new Set(['mat-vang', 'doi-goc', 'cong-vang', 'canh-vang', 'dat-goc', 'lat-goc', 'parity-oll', 'parity-pll']);
 const PREV3 = { 'cong-vang': 'f2l', 'canh-vang': 'yellowCross', 'dat-goc': 'yellowEdges', 'lat-goc': 'cornersPlaced' };
 const PREV4 = { 'parity-oll': 'f2l' };
 
@@ -75,7 +77,8 @@ function build(n, L, NOISE, COND, PREV, metrics, out) {
         found = { setup };
       }
       if (!found) { console.error('KHÔNG TÌM ĐƯỢC THẾ MẪU', n, step.id, c.id); fails++; continue; }
-      const s0 = new Cube(n).apply(found.setup), s1 = s0.clone().apply(world);
+      if (cond?.alignSolve) { const a0 = new Cube(n).apply(found.setup).apply(world); const u = US.find((x) => { const t = a0.clone(); if (x) t.apply(x); return t.isUniform(); }); if (u) groups.push({ label: 'Xoay U cho khớp', local: u, world: u }); }
+      const s0 = new Cube(n).apply(found.setup), s1 = s0.clone().apply(groups.map((g) => g.world).join(' '));
       const before = new Map(s0.stickers.map((x) => [x.id, key(x.pos) + key(x.normal)]));
       const isHome = (x) => key(x.pos) === key(x.home) && key(x.normal) === key(x.homeNormal);
       const home0 = new Set(s0.stickers.filter(isHome).map((x) => x.id));
@@ -89,7 +92,7 @@ function build(n, L, NOISE, COND, PREV, metrics, out) {
         const desc = (faces) => { const st = s0.stickers.filter((x) => key(x.home) === homeOf(faces)); const at = FS.filter((f) => st[0].pos.some((v, i) => NORMALS[f][i] && v === 2 * NORMALS[f][i])).map((f) => inv[f]).join(''); return at + ' ' + st.map((x) => `${x.color}→${inv[FS.find((f) => key(NORMALS[f]) === key(x.normal))]}`).join(','); };
         console.log('      ', step.id === 'cong-trang' ? desc(['D', 'F']) : step.id === 'tang-2' ? desc(['F', 'R']) + ' | ' + desc(['F', 'L']) : step.id === 'goc-trang' ? desc(['D', 'F', 'R']) : step.id === 'lat-goc' ? desc(['U', 'F', 'L']) : 'góc ' + desc(['D', 'F', 'R']) + ' | cạnh ' + desc(['F', 'R']));
       }
-      cases.push({ id: c.id, setup: tokenize(found.setup).join(' '), groups, moved, moves: tokenize(world).length });
+      cases.push({ id: c.id, setup: tokenize(found.setup).join(' '), groups, moved, moves: tokenize(groups.map((g) => g.world).join(' ')).length });
       console.log(n + 'x' + n, step.id.padEnd(11), c.id, c.name.padEnd(40), '| nổi', moved === 'top' ? 'tầng trên' : moved.length);
     }
     data.steps.push({ id: step.id, cases });
@@ -97,6 +100,14 @@ function build(n, L, NOISE, COND, PREV, metrics, out) {
   writeFileSync(new URL(out, import.meta.url), JSON.stringify(data));
   return fails;
 }
-const f = build(3, L3, N3, COND3, PREV3, metrics3, './lessons3.data.json') + build(4, L4, N4, {}, PREV4, metrics4, './lessons4.data.json');
+const T = "R U R' U' R' F R2 U' R' U' R U R' F'";
+const N2 = { 'tang-1': gen(['U', T, "R U R' U R U2 R'", 'U2'], 8), 'mat-vang': gen(['U', T, 'U2'], 6), 'doi-goc': gen(['U', T, 'U2'], 3) };
+const solvedAfterU = (c) => US.some((u) => { const t = c.clone(); if (u) t.apply(u); return t.isUniform(); });
+const COND2 = {
+  h1: { P: (c) => { const h = headlights(c); return h.length === 1 && h[0] === 'L' && !solvedAfterU(c); }, Q: solvedAfterU, alignSolve: true },
+  h2: { P: (c) => headlights(c).length === 0, Q: (c) => headlights(c).length >= 1 },
+};
+const PREV2 = { 'doi-goc': 'yellowFace' };
+const f = build(2, L2, N2, COND2, PREV2, metrics2, './lessons2.data.json') + build(3, L3, N3, COND3, PREV3, metrics3, './lessons3.data.json') + build(4, L4, N4, {}, PREV4, metrics4, './lessons4.data.json');
 console.log(f ? `LỖI: ${f} thế` : 'Tất cả thế 3×3 và 4×4 đã được kiểm.');
 process.exit(f ? 1 : 0);
