@@ -30,7 +30,7 @@ const registry={
     },
     {
       "id": "ho-so-03-04",
-      "title": "Đợt 02 · Hồ sơ 03–04",
+      "title": "Đợt 02 · Hồ sơ 03–08",
       "rounds": [
         {
           "id": "case-03",
@@ -41,8 +41,29 @@ const registry={
           "id": "case-04",
           "title": "Hồ sơ 04 · Bốn cửa sổ",
           "page": "clb-murdoku.html"
+        },
+        {
+          "id": "case-05",
+          "title": "Hồ sơ 05 · Buổi học nhóm",
+          "page": "clb-murdoku.html"
+        },
+        {
+          "id": "case-06",
+          "title": "Hồ sơ 06 · Thư viện thành phố",
+          "page": "clb-murdoku.html"
+        },
+        {
+          "id": "case-07",
+          "title": "Hồ sơ 07 · Quán cà phê",
+          "page": "clb-murdoku.html"
+        },
+        {
+          "id": "case-08",
+          "title": "Hồ sơ 08 · Bể sục ở sân sau",
+          "page": "clb-murdoku.html"
         }
-      ]
+      ],
+      "print": "assets/clb/murdoku-2026-12-12.pdf"
     }
   ]
 };
