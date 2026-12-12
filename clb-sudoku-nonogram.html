@@ -1,0 +1,88 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#174941"><title>Sudoku & Nonogram · CLB Toán thầy Hoàng</title>
+<style>
+:root{--ink:#143630;--brand:#216655;--paper:#f4f8f4;--pale:#def1e6;--line:#a6b9af;--orange:#fff0d7;--error:#a12020}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:18px}a{color:#135b4a}header{background:var(--ink);color:white}header>div{max-width:1080px;margin:auto;padding:12px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}header a{color:white}h1{margin:10px 0 4px;font-size:clamp(25px,5vw,42px);line-height:1.15}h2{margin:0 0 6px;font-size:22px}p{margin:6px 0 12px}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #da8c22;outline-offset:2px}.tabs,.tools,.actions,.keypad{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tabs button,.tools button,.actions button,.keypad button{border:1px solid var(--line);border-radius:9px;background:white;padding:8px 12px;min-height:43px;font-weight:650}.tabs button[aria-pressed=true],.tools button[aria-pressed=true],.actions .primary{background:var(--brand);color:white;border-color:var(--brand)}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.64fr);gap:18px;align-items:start}.play,.guide{background:white;border:1px solid #dfe9e2;border-radius:16px;padding:15px;min-width:0}.grid{display:grid;max-width:480px;width:100%;margin:auto}.sudoku{grid-template-columns:repeat(9,minmax(0,1fr));border:2px solid var(--ink)}.cell{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:0;min-width:0;aspect-ratio:1;background:white;font-size:clamp(15px,4vw,29px);line-height:1;font-weight:700}.sudoku .given{background:#e5ede7;color:var(--ink)}.sudoku .entry{color:#145aa0}.sudoku .peer{background:#edf7ef}.sudoku .sel,.nonogram .sel{outline:3px solid #df9326;outline-offset:-3px;position:relative;z-index:1}.sudoku .bad,.nonogram .bad{background:#ffe3df;color:var(--error);box-shadow:inset 0 0 0 2px var(--error)}.sudoku .thickr,.nonogram .thickr{border-right:2px solid var(--ink)}.sudoku .thickb,.nonogram .thickb{border-bottom:2px solid var(--ink)}.keypad{max-width:480px;margin:12px auto 0;display:grid;grid-template-columns:repeat(5,1fr)}.keypad button{padding:5px;min-width:0}.nonogram{grid-template-columns:minmax(32px,1.32fr) repeat(10,minmax(0,1fr));grid-template-rows:minmax(58px,auto) repeat(10,auto);max-width:535px}.clue{background:#e6f0ea;display:flex;justify-content:center;align-items:center;font-size:clamp(10px,2.45vw,17px);font-weight:650;line-height:1.16;padding:2px;white-space:pre;min-width:0}.rowclue{justify-content:flex-end;padding-right:5px;border-bottom:1px solid #c5d8cb;letter-spacing:-.02em}.colclue{align-items:flex-end;text-align:center;white-space:pre-line;border-right:1px solid #c5d8cb;padding-bottom:4px}.match{color:#176c53;background:#d9f0df}.nonogram .filled{background:#23584a;color:white}.nonogram .cross{color:#815421;background:#fff6e8;font-size:clamp(13px,3vw,22px)}.guide .tag{font-size:.79rem;font-weight:750;letter-spacing:.07em;color:var(--brand)}.status{padding:9px 10px;background:var(--pale);min-height:44px;border-radius:8px}.status.alert{background:var(--orange)}.guide ol{margin:7px 0 16px;padding-left:20px}details{margin-top:12px}summary{cursor:pointer;font-weight:650}footer{margin:16px 0;color:#325748;font-size:.88rem}[hidden]{display:none!important}body.present main{max-width:1350px}body.present .grid{max-width:610px}body.present .guide{font-size:1.15rem}@media(max-width:780px){.workspace{grid-template-columns:1fr;gap:10px}.play{padding:8px}.guide{padding:12px}}@media(max-width:420px){main{padding:9px}header>div{padding:8px 10px}.tabs button,.tools button,.actions button{padding:7px 8px}.nonogram{grid-template-columns:minmax(43px,1.38fr) repeat(10,minmax(0,1fr))}.clue{font-size:9px}.rowclue{padding-right:2px}}@media print{header,.tabs,footer,.guide,.actions,.tools,.keypad{display:none!important}body{background:white}.workspace{display:block}.play{border:0}}
+</style></head><body><header><div><strong>CLB TOÁN · THẦY HOÀNG</strong><nav><a href="clb-murdoku.html?van=case-03&v=20261212-1">← Về Murdoku</a> · <a href="assets/clb/murdoku-2026-12-12.pdf">Tải phiếu A4</a></nav></div></header><main>
+<h1>Sudoku &amp; Nonogram</h1><p>Hai thử thách trong phiếu CLB Murdoku vụ 03–08. Có thể chơi trên điện thoại, laptop hoặc TV cảm ứng.</p>
+<div class="tabs" role="group" aria-label="Chọn trò"><button type="button" id="tab-s" aria-pressed="true">Sudoku 9×9</button><button type="button" id="tab-n" aria-pressed="false">Nonogram 10×10</button><button type="button" id="present" aria-pressed="false">Trình chiếu</button></div>
+<div class="workspace"><section class="play"><div id="n-tools" class="tools" role="group" aria-label="Cách đánh dấu" hidden><button id="fill" type="button" aria-pressed="true">■ Tô ô</button><button id="cross" type="button" aria-pressed="false">× Gạch ô</button><button id="empty" type="button" aria-pressed="false">Xóa dấu</button></div><div id="grid" class="grid" role="group"></div><div id="keys" class="keypad" aria-label="Bàn phím Sudoku"></div></section>
+<aside class="guide"><div class="tag" id="tag"></div><h2 id="title"></h2><div id="instructions"></div><div id="status" class="status" role="status" aria-live="polite"></div><div class="actions"><button type="button" id="check" class="primary">Kiểm tra</button><button type="button" id="undo">Hoàn tác</button><button type="button" id="reset">Làm lại</button></div><details><summary>Gợi ý cách bắt đầu</summary><p id="hint"></p></details></aside></div>
+<footer>Tiến độ được lưu trên thiết bị này. Có thể đổi trò rồi quay lại mà không mất bài.</footer>
+</main><script>
+'use strict';
+const given='100007090030020008009600500005300900010080002600004000300000010040000007007000300';
+const answer='162857493534129678789643521475312986913586742628794135356478219241935867897261354';
+const pic=['0100001110','1011110001','0111100111','0001011011','0000011100','0110111011','0011101001','0101101011','0100111011','1111111111'];
+const runs=s=>(s.match(/1+/g)||[]).map(x=>x.length);
+const rr=pic.map(runs), cc=Array.from({length:10},(_,i)=>runs(pic.map(r=>r[i]).join('')));
+const info={s:{title:'Sudoku 9×9',tag:'THỬ THÁCH KHÓ · MẶT 1',help:'<ol><li>Chạm một ô trống rồi chọn số 1–9 hoặc gõ trên bàn phím.</li><li>Mỗi hàng, cột và khối 3×3 có đủ các số 1–9, không lặp.</li></ol>',hint:'Đừng đoán ngay. Tìm một số chỉ còn đúng một chỗ đặt trong hàng, cột hoặc khối; sau đó ghi nháp các số còn có thể ở những ô khó.'},n:{title:'Nonogram 10×10',tag:'THỬ THÁCH LOGIC · MẶT 2',help:'<ol><li>Mỗi số chỉ một cụm ô tô liền nhau. Giữa hai cụm phải có ít nhất một ô trống.</li><li>Dùng nút × Gạch ô cho các ô chắc chắn không tô. Khi mọi cụm đã đúng, không bắt buộc gạch hết ô trống.</li></ol>',hint:'Nhìn các hàng có tổng độ dài cụm và số ô ngăn cách bằng 10. Những hàng này chỉ có một cách sắp xếp.'}};
+const $=i=>document.getElementById(i);
+const fresh={s:[...given].map(Number),n:Array(100).fill(0)};
+const saved={s:fresh.s.slice(),n:fresh.n.slice()};
+for(const k of ['s','n'])try{const q=JSON.parse(localStorage.getItem('nak_clb_20261212_'+k));if(Array.isArray(q)&&q.length===fresh[k].length&&q.every(v=>Number.isInteger(v)&&v>=0&&v<=(k==='s'?9:2)))saved[k]=q;}catch{}
+for(let i=0;i<81;i++)if(fresh.s[i])saved.s[i]=fresh.s[i];
+let game=new URLSearchParams(location.search).get('tro')==='nonogram'?'n':'s',selected={s:1,n:0},mode=1,bad=new Set(),checked=false;
+const history={s:[],n:[]},cells=[];
+function save(){try{localStorage.setItem('nak_clb_20261212_'+game,JSON.stringify(saved[game]));}catch{}}
+function status(s,alert=false){$('status').textContent=s;$('status').classList.toggle('alert',alert);}
+function change(i,val,toggle=false){if(game==='s'&&fresh.s[i])return;const next=toggle&&saved[game][i]===val?0:val;if(saved[game][i]===next)return;history[game].push([i,saved[game][i]]);saved[game][i]=next;bad.clear();checked=false;save();paint();refresh();}
+function pick(i,focus=false){selected[game]=i;paint();if(focus)cells[i]?.focus();}
+function label(p){const size=game==='s'?9:10,r=Math.floor(p/size),c=p%size,v=saved[game][p];return 'Hàng '+(r+1)+', cột '+(c+1)+': '+(game==='s'?(v?(fresh.s[p]?'số cho sẵn ':'số ')+v:'ô trống'):['chưa đánh dấu','đã tô','đã gạch'][v]);}
+function clue(s,cls,parent){const d=document.createElement('span');d.className='clue '+cls;d.textContent=s;parent.append(d);return d;}
+let rows=[],cols=[];
+function build(){
+ const t=info[game],g=$('grid'),s=game==='s',n=s?9:10;g.className='grid '+(s?'sudoku':'nonogram');g.setAttribute('aria-label',t.title);
+ g.replaceChildren();cells.length=0;rows=[];cols=[];
+ if(!s){clue('','',g);cc.forEach(a=>cols.push(clue(a.join('\n'),'colclue',g)));}
+ for(let r=0;r<n;r++){
+  if(!s)rows.push(clue(rr[r].join(' '),'rowclue',g));
+  for(let c=0;c<n;c++){const i=r*n+c,d=document.createElement('button');d.type='button';d.dataset.cell=i;
+   d.addEventListener('click',()=>{pick(i);if(!s)change(i,mode,mode!==0);});
+   d.addEventListener('contextmenu',e=>{if(!s){e.preventDefault();pick(i);change(i,2,true);}});
+   g.append(d);cells.push(d);
+  }
+ }
+ $('tab-s').setAttribute('aria-pressed',s);$('tab-n').setAttribute('aria-pressed',!s);$('n-tools').hidden=s;$('keys').hidden=!s;
+ $('tag').textContent=t.tag;$('title').textContent=t.title;$('instructions').innerHTML=t.help;$('hint').textContent=t.hint;paint();refresh();
+}
+function paint(){
+ const s=game==='s',n=s?9:10,a=saved[game],sel=selected[game],sr=Math.floor(sel/n),sc=sel%n;
+ cells.forEach((d,i)=>{const r=Math.floor(i/n),c=i%n;const k=['cell'];
+ if(c<n-1&&(c+1)%(s?3:5)===0)k.push('thickr');if(r<n-1&&(r+1)%(s?3:5)===0)k.push('thickb');
+ if(s){if(r===sr||c===sc)k.push('peer');k.push(fresh.s[i]?'given':'entry');d.textContent=a[i]||'';}else{if(a[i]===1)k.push('filled');if(a[i]===2)k.push('cross');d.textContent=a[i]===2?'×':'';}
+ if(i===sel)k.push('sel');if(bad.has(i))k.push('bad');d.className=k.join(' ');d.tabIndex=i===sel?0:-1;d.setAttribute('aria-label',label(i));
+ });
+ if(!s)for(let i=0;i<10;i++){rows[i].classList.toggle('match',runs(a.slice(10*i,10*i+10).map(x=>x===1?'1':'0').join('')).join()===rr[i].join());cols[i].classList.toggle('match',runs(Array.from({length:10},(_,j)=>a[10*j+i]===1?'1':'0').join('')).join()===cc[i].join());}
+ $('undo').disabled=!history[game].length;
+}
+function refresh(){const left=game==='s'?saved.s.filter(v=>!v).length:100-saved.n.filter(v=>v).length;status(left+(game==='s'?' ô chưa điền.':' ô chưa đánh dấu.'));}
+function choose(k){if(game===k)return;game=k;bad.clear();checked=false;const u=new URL(location.href);u.searchParams.set('tro',k==='n'?'nonogram':'sudoku');window.history.replaceState(null,'',u);build();}
+$('tab-s').onclick=()=>choose('s');$('tab-n').onclick=()=>choose('n');
+$('present').onclick=()=>{$('present').setAttribute('aria-pressed',document.body.classList.toggle('present'));};
+for(const [id,m] of [['fill',1],['cross',2],['empty',0]])$(id).onclick=()=>{mode=m;for(const [j,k] of [['fill',1],['cross',2],['empty',0]])$(j).setAttribute('aria-pressed',m===k);};
+for(let k=1;k<=10;k++){const d=document.createElement('button');d.type='button';d.textContent=k===10?'Xóa':k;d.onclick=()=>change(selected.s,k===10?0:k);$('keys').append(d);}
+$('undo').onclick=()=>{const v=history[game].pop();if(v){saved[game][v[0]]=v[1];bad.clear();checked=false;save();pick(v[0]);refresh();}};
+$('reset').onclick=()=>{if(!saved[game].some((v,i)=>v!==fresh[game][i])||confirm('Xóa toàn bộ bài làm của trò này?')){saved[game]=fresh[game].slice();history[game]=[];bad.clear();checked=false;save();build();}};
+$('check').onclick=()=>{
+ const a=saved[game];bad.clear();checked=true;
+ if(game==='s'){
+   a.forEach((v,i)=>{if(v&&v!==Number(answer[i]))bad.add(i);});
+   if(bad.size)status(bad.size+' ô cần sửa. Các ô tô đỏ chưa đúng.',true);
+   else if(a.includes(0))status('Các số đã điền đều đúng. Còn '+a.filter(v=>!v).length+' ô.');
+   else status('Chính xác! Bạn đã hoàn thành Sudoku.');
+ }else{
+   const p=pic.join('');a.forEach((v,i)=>{if(v&&(v===1)!==(p[i]==='1'))bad.add(i);});
+   if(bad.size)status(bad.size+' dấu cần sửa. Hãy xem các ô tô viền đỏ.',true);
+   else if(a.every((v,i)=>(v===1)===(p[i]==='1')))status('Chính xác! Bạn đã hoàn thành Nonogram.');
+   else status('Các dấu hiện tại đều đúng. Vẫn còn ô cần tô.');
+ }paint();
+};
+$('grid').addEventListener('keydown',e=>{
+ const n=game==='s'?9:10,i=selected[game],r=Math.floor(i/n),c=i%n;
+ const move={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
+ if(move){e.preventDefault();pick(Math.max(0,Math.min(n-1,r+move[0]))*n+Math.max(0,Math.min(n-1,c+move[1])),true);}
+ else if(game==='s'&&/^[1-9]$/.test(e.key)){e.preventDefault();change(i,Number(e.key));}
+ else if(e.key==='Backspace'||e.key==='Delete'||e.key==='0'){e.preventDefault();change(i,0);}
+ else if(game==='n'&&e.key.toLowerCase()==='x'){e.preventDefault();change(i,2,true);}
+});
+build();
+</script></body></html>
