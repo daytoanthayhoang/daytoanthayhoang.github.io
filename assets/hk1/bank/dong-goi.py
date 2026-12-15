@@ -19,7 +19,7 @@ for f in sorted(glob.glob(os.path.join(D, 'bank_*.json'))):
         t = ng.get('tai_lieu', '')
         for pat, ten in TEN:
             if re.search(pat, t): ng['tai_lieu'] = ten; break
-        v = ng.get('vi_tri', '').replace('trang PDF', 'trang').replace('(bản Word)', '')
+        v = re.sub(r'(trang \d+) PDF', r'\1', ng.get('vi_tri', '').replace('trang PDF', 'trang')).replace('(bản Word)', '')
         for a, b in [('OnTap_CK1_Toan8_2026-2027.pdf', 'Đề cương Toán 8 (bản in)'), ('DeCuong6_v6_HocSinh.pdf', 'Đề cương Toán 6 (bản in)'), ('ChuyenDe_ThucTe_SoNguyen_HinhHoc_Toan6.pdf', 'Chuyên đề thực tế Toán 6'), ('PhieuBoTro_CK1_Toan8_2026-2027_v2.pdf', 'Phiếu bổ trợ Toán 8'), ('ChuyenDe_Thales_DTB_PhanGiac_Toan8.pdf', 'Chuyên đề Thalès')]:
             v = v.replace(a, b)
         ng['vi_tri'] = v.strip()
@@ -88,6 +88,8 @@ def hang(it):
 for it in out: it['chuan'] = chuan(it)
 out = sorted(enumerate(out), key=lambda p: (p[1]['slot'], hang(p[1]), p[0]))
 out = [p[1] for p in out]
-js = '/* Tự động tạo bởi dong-goi.py – không sửa tay */\nHK1.themBank(' + json.dumps(out, ensure_ascii=False) + ');\n'
-open(os.path.join(D, 'tat-ca.js'), 'w', encoding='utf-8').write(js)
+for lop in '68':
+    js = '/* Tự động tạo bởi dong-goi.py – không sửa tay */\nHK1.themBank(' + json.dumps([x for x in out if x['slot'].startswith('L' + lop)], ensure_ascii=False) + ');\n'
+    open(os.path.join(D, 'tat-ca-' + lop + '.js'), 'w', encoding='utf-8').write(js)
+if os.path.exists(os.path.join(D, 'tat-ca.js')): os.remove(os.path.join(D, 'tat-ca.js'))
 print(len(out), 'bài')

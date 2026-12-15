@@ -5,7 +5,7 @@ Trang dùng: `toan6-hk1.html`, `toan8-hk1.html` (menu), `luyen-hk1.html?lop=..&s
 ## Cấu trúc
 - `nam/<năm học>.js`: danh sách câu theo ma trận của năm (mã câu `slot`, điểm, mức độ, thời gian gợi ý), kho bài năm trước.
 - `sinh-l6.js`, `sinh-l8.js`: bộ sinh bài tự động (số liệu ngẫu nhiên, lời giải và điểm tự tính).
-- `bank/*.json` → `bank/tat-ca.js`: ngân hàng bài cố định có nguồn và vị trí trong tài liệu in (chạy `python3 assets/hk1/bank/dong-goi.py` sau khi sửa).
+- `bank/*.json` → `bank/tat-ca-6.js`, `bank/tat-ca-8.js` (tách theo khối): ngân hàng bài cố định có nguồn và vị trí trong tài liệu in (chạy `python3 assets/hk1/bank/dong-goi.py` sau khi sửa).
 - `dau-vao.js`: `HK1.namMacDinh` là năm học hiển thị mặc định.
 
 ## Sang năm học mới

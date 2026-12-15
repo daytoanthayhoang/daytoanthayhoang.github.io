@@ -63,7 +63,7 @@
 <script src="assets/hk1/sinh-l6.js"></script>
 <script src="assets/hk1/sinh-l8.js"></script>
 <script src="assets/hk1/sinh-them.js"></script>
-<script src="assets/hk1/bank/tat-ca.js"></script>
+<script>document.write('<script src="assets/hk1/bank/tat-ca-' + (new URLSearchParams(location.search).get('lop') === '8' ? '8' : '6') + '.js"><\/script>');</script>
 <script>window.addEventListener('load', function () { var s = document.createElement('script'); s.src = 'assets/hk1/luyen.js'; document.body.appendChild(s); });</script>
 </body>
 </html>
