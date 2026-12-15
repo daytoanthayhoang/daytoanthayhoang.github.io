@@ -7,7 +7,7 @@ TEN = [
   (r'ChuyenDe_ThucTe|Chuyên đề thực tế', 'Chuyên đề Toán thực tế số nguyên và hình học – Toán 6'),
   (r'(Đề minh họa|ĐỀ MINH HỌA).*(Toán 6|Toán 6)', 'Đề minh họa CK I Toán 6 (2026–2027)'),
   (r'(Đề minh họa|ĐỀ MINH HỌA).*Toán 8', 'Đề minh họa CK I Toán 8 (2026–2027)'),
-  (r'OnTap_CK1_T|Đề cương ôn tập cuối HK I Toán 8|Đề cương ôn tập CK ?I Toán 8|Ôn tập cuối học kì I – Toán 8|Đề cương Ôn tập cuối học kì I – Toán 8', 'Đề cương ôn tập CK I Toán 8 (bản in)'),
+  (r'OnTap_CK1_T|Đề cương ôn tập CK1 Toán 8|Đề cương ôn tập cuối HK I Toán 8|Đề cương ôn tập CK ?I Toán 8|Ôn tập cuối học kì I – Toán 8|Đề cương Ôn tập cuối học kì I – Toán 8', 'Đề cương ôn tập CK I Toán 8 (bản in)'),
   (r'Thal', 'Chuyên đề Thalès – Đường trung bình – Phân giác (Toán 8)'),
   (r'Khảo sát|KhaoSat', 'Đề khảo sát ôn tập cuối HK I lần 1 – Toán 8'),
   (r'Phiếu bổ trợ|PhieuBoTro', 'Phiếu bổ trợ KTCK I Toán 8 (bản 2)'),
