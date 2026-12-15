@@ -62,7 +62,7 @@ HK1.nam['2026-2027'] = {
           { slot: 'L8-B2', ten: 'Bài 2 · Biểu đồ hình quạt tròn', diem: 1.5, phut: 10, muc: 'TH' },
           { slot: 'L8-B3', ten: 'Bài 3 · Đường trung bình trong thực tế', diem: 1, phut: 8, muc: 'VD' },
           { slot: 'L8-B4', ten: 'Bài 4 · Định lí Thalès trong thực tế', diem: 1, phut: 8, muc: 'VD' },
-          { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a: Thalès; b: Thalès đảo; c: VDC)', diem: 2, phut: 20, muc: 'VDC' }
+          { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a: Thalès thuận; b, c: Thalès, đường trung bình, phân giác)', diem: 2, phut: 20, muc: 'VDC', ghiChu: 'Không ra nội dung chỉ giải được bằng hệ quả của định lí Thalès. Nếu em dùng hệ quả để giải bất cứ câu nào vẫn được chấm điểm bình thường, không bị trừ.' }
         ]},
         { ten: 'Phần 3 · Luyện thêm cho đủ dạng (ngoài ma trận)', ngoai: true, cau: [
           { slot: 'L8-BT-RG', ten: 'Rút gọn biểu thức bằng hằng đẳng thức (Dạng 4)', diem: 0.75, phut: 5, muc: 'TH' }
