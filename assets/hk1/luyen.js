@@ -27,7 +27,7 @@
     if (!bai) { $('de').innerHTML = 'Chưa có bài cho câu này.'; return; }
     daGach = false; daChon = false; buocHien = 0; dungDongHo(); giay = 0; $('gio').textContent = '00:00';
     const ng = bai.nguon || {};
-    $('nguon').innerHTML = `📘 <b>Nguồn:</b> ${ng.tai_lieu || ''}${ng.vi_tri ? ' — <b>' + ng.vi_tri + '</b>' : ''}`;
+    $('nguon').innerHTML = `📘 <b>Nguồn:</b> ${ng.tai_lieu || ''}${ng.vi_tri ? ' — <b>' + ng.vi_tri + '</b>' : ''}` + (bai.luu_y ? `<br>⚠ <i>${bai.luu_y}</i>` : '');
     veDe(); $('chohoi').style.display = 'none';
     $('chohoi').innerHTML = bai.cho_hoi ? `<b>Đề cho:</b> ${bai.cho_hoi.cho}<br><b>Đề hỏi:</b> ${bai.cho_hoi.hoi}` : '';
     const laTN = !!bai.lua_chon;
