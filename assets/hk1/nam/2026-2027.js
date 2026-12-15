@@ -51,10 +51,10 @@ HK1.nam['2026-2027'] = {
           { slot: 'L8-TN1', ten: 'Câu 1 · Thu thập dữ liệu', diem: 0.25, phut: 1, muc: 'NB' },
           { slot: 'L8-TN2', ten: 'Câu 2 · Phân loại dữ liệu', diem: 0.25, phut: 1, muc: 'NB' },
           { slot: 'L8-TN3', ten: 'Câu 3 · Tính hợp lí của dữ liệu', diem: 0.25, phut: 2, muc: 'TH' },
-          { slot: 'L8-TN4', ten: 'Câu 4 · Chọn loại biểu đồ', diem: 0.25, phut: 1, muc: 'NB' },
-          { slot: 'L8-TN5', ten: 'Câu 5 · Đọc biểu đồ tranh', diem: 0.25, phut: 2, muc: 'TH' },
-          { slot: 'L8-TN6', ten: 'Câu 6 · Đọc biểu đồ đoạn thẳng, cột', diem: 0.25, phut: 2, muc: 'TH' },
-          { slot: 'L8-TN7', ten: 'Câu 7 · Định lí Thalès', diem: 0.25, phut: 1, muc: 'NB' },
+          { slot: 'L8-TN4', ten: 'Câu 4 · Lựa chọn bảng, biểu đồ thích hợp', diem: 0.25, phut: 1, muc: 'NB' },
+          { slot: 'L8-TN5', ten: 'Câu 5 · Mối liên hệ giữa các số liệu (biểu đồ tranh)', diem: 0.25, phut: 2, muc: 'TH' },
+          { slot: 'L8-TN6', ten: 'Câu 6 · Phát hiện vấn đề, quy luật từ biểu đồ', diem: 0.25, phut: 2, muc: 'TH' },
+          { slot: 'L8-TN7', ten: 'Câu 7 · Định lí Thalès (tỉ số, tính độ dài)', diem: 0.25, phut: 1, muc: 'NB' },
           { slot: 'L8-TN8', ten: 'Câu 8 · Tính chất đường phân giác', diem: 0.25, phut: 1, muc: 'NB' }
         ]},
         { ten: 'Phần 2 · Tự luận (8,0 điểm)', cau: [
@@ -62,7 +62,7 @@ HK1.nam['2026-2027'] = {
           { slot: 'L8-B2', ten: 'Bài 2 · Biểu đồ hình quạt tròn', diem: 1.5, phut: 10, muc: 'TH' },
           { slot: 'L8-B3', ten: 'Bài 3 · Đường trung bình trong thực tế', diem: 1, phut: 8, muc: 'VD' },
           { slot: 'L8-B4', ten: 'Bài 4 · Định lí Thalès trong thực tế', diem: 1, phut: 8, muc: 'VD' },
-          { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a, b, c)', diem: 2, phut: 20, muc: 'VDC' }
+          { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a: Thalès; b: Thalès đảo; c: VDC)', diem: 2, phut: 20, muc: 'VDC' }
         ]},
         { ten: 'Phần 3 · Luyện thêm cho đủ dạng (ngoài ma trận)', ngoai: true, cau: [
           { slot: 'L8-BT-RG', ten: 'Rút gọn biểu thức bằng hằng đẳng thức (Dạng 4)', diem: 0.75, phut: 5, muc: 'TH' }

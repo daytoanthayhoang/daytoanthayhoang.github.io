@@ -4,7 +4,7 @@
   let de = [], dem = null, conLai = C.thoiGian * 60, chonTN = {};
   function tao() {
     de = []; chonTN = {};
-    C.nhom.filter((g) => !g.ngoai).forEach((g) => g.cau.forEach((c) => { const b = HK1.layBai(c.slot, HK1.coBank(c.slot) ? Math.floor(Math.random() * HK1.bank[c.slot].length) : null); if (b) de.push({ cau: c, bai: b }); }));
+    C.nhom.filter((g) => !g.ngoai).forEach((g) => g.cau.forEach((c) => { const B = HK1.bank[c.slot] || [], ok = B.map((x, i) => i).filter((i) => B[i].chuan !== false); const b = HK1.layBai(c.slot, ok.length ? ok[Math.floor(Math.random() * ok.length)] : null); if (b) de.push({ cau: c, bai: b }); }));
     veDe(); $('dapan').innerHTML = ''; $('dapan').style.display = 'none'; datGio();
   }
   function veDe() {

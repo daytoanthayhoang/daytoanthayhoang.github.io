@@ -24,6 +24,29 @@ for f in sorted(glob.glob(os.path.join(D, 'bank_*.json'))):
             v = v.replace(a, b)
         ng['vi_tri'] = v.strip()
         out.append(it)
+
+# --- Đánh dấu bài "chuẩn ma trận" và sắp xếp: đề minh họa → chuẩn ma trận → mở rộng ---
+import re as _re
+def _diem(it): return [round(sum(b['d'] for b in y['buoc']), 2) for y in it.get('y', [])]
+def chuan(it):
+    s = it['slot']; d = _diem(it); txt = it['de'] + ' '.join(b['t'] for y in it.get('y', []) for b in y['buoc'])
+    if it.get('luu_y') and 'hệ quả' in it['luu_y']: return False
+    if s == 'L8-B1': return d == [0.5, 0.5, 0.75, 0.75]
+    if s == 'L8-B2': return d == [0.5, 0.5, 0.5]
+    if s in ('L8-B3', 'L8-B4'): return abs(sum(d) - 1) < 1e-9
+    if s == 'L8-B5': return d == [0.5, 0.75, 0.75]
+    if s == 'L8-TN7': return True
+    if s in ('L6-B6a', 'L6-B6b', 'L6-B7'):
+        return abs(sum(d) - 1) < 1e-9 and not _re.search(r'\d\{,\}\d|\d,\d', txt)
+    if s in ('L6-B1', 'L6-B2', 'L6-B3', 'L6-B4', 'L6-B5'): return abs(sum(d) - 1) < 1e-9
+    if '-BT-' in s: return False
+    return True
+def hang(it):
+    mh = 'minh họa' in it.get('nguon', {}).get('tai_lieu', '').lower() and not it['id'].startswith('BT-')
+    return 0 if mh else (1 if it['chuan'] else 2)
+for it in out: it['chuan'] = chuan(it)
+out = sorted(enumerate(out), key=lambda p: (p[1]['slot'], hang(p[1]), p[0]))
+out = [p[1] for p in out]
 js = '/* Tự động tạo bởi dong-goi.py – không sửa tay */\nHK1.themBank(' + json.dumps(out, ensure_ascii=False) + ');\n'
 open(os.path.join(D, 'tat-ca.js'), 'w', encoding='utf-8').write(js)
 print(len(out), 'bài')

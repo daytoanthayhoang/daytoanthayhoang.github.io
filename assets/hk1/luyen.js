@@ -18,7 +18,7 @@
     const B = HK1.bank[Q.slot] || [];
     const sel = $('chon');
     if (!B.length) { sel.style.display = 'none'; return; }
-    sel.innerHTML = B.map((b, i) => `<option value="${i}">Bài ${i + 1}/${B.length} · ${b.muc || ''} · ${(b.nguon && b.nguon.tai_lieu) || ''}</option>`).join('') + (HK1.coGen(Q.slot) ? '<option value="gen">Bài sinh ngẫu nhiên (đổi số liệu)</option>' : '');
+    sel.innerHTML = B.map((b, i) => `<option value="${i}">Bài ${i + 1}/${B.length} · ${b.chuan === false ? 'Mở rộng' : '★ Chuẩn ma trận'} · ${b.muc || ''} · ${(b.nguon && b.nguon.tai_lieu) || ''}</option>`).join('') + (HK1.coGen(Q.slot) ? '<option value="gen">Bài sinh ngẫu nhiên (đổi số liệu)</option>' : '');
     sel.value = chiSo == null ? 'gen' : String(chiSo);
   }
 

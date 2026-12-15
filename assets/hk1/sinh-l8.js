@@ -11,7 +11,7 @@
   const diem2 = (tg) => { const all = ['M', 'N', 'E', 'F', 'I', 'K', 'Q', 'R', 'P', 'H']; const f = all.filter((x) => !tg.includes(x)); const i = R(0, f.length - 2); return [f[i], f[i + 1]]; };
   G['L8-TN7'] = () => {
     const [A, B, C] = tamGiac(); const [M, N] = diem2([A, B, C]);
-    const kieu = R(0, 3);
+    const kieu = pick([0, 1, 2, 2, 2, 3, 3]);
     const base = { slot: 'L8-TN7', muc: 'NB', nguon: MH('Câu 7'), hinh: '' };
     const gt = `Cho tam giác $${A}${B}${C}$ có $${M}\\in ${A}${B}$, $${N}\\in ${A}${C}$ và $${M}${N}\\parallel ${B}${C}$.`;
     const dungs = [`$${fr(A + M, M + B)}=${fr(A + N, N + C)}$`, `$${fr(A + M, A + B)}=${fr(A + N, A + C)}$`, `$${fr(M + B, A + B)}=${fr(N + C, A + C)}$`];
