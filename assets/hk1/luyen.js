@@ -28,6 +28,14 @@
     daGach = false; daChon = false; buocHien = 0; dungDongHo(); giay = 0; $('gio').textContent = '00:00';
     const ng = bai.nguon || {};
     $('nguon').innerHTML = `📘 <b>Nguồn:</b> ${ng.tai_lieu || ''}${ng.vi_tri ? ' — <b>' + ng.vi_tri + '</b>' : ''}` + (bai.luu_y ? `<br>⚠ <i>${bai.luu_y}</i>` : '');
+    const pdf = HK1.timPdf && HK1.timPdf(ng.tai_lieu, ng.vi_tri);
+    $('khung-pdf').style.display = 'none'; $('pdf').removeAttribute('src');
+    if (pdf) {
+      const b = document.createElement('button'); b.className = 'phu khong-in'; b.style.marginLeft = '8px';
+      b.textContent = `📄 Xem trang ${pdf.trang} trong tài liệu gốc`;
+      b.onclick = () => { const k = $('khung-pdf'); if (k.style.display === 'none') { $('ten-pdf').textContent = pdf.ten + ' – trang ' + pdf.trang; $('pdf').src = HK1.linkXem(pdf.f, pdf.trang, pdf.ten); k.style.display = ''; k.scrollIntoView({ behavior: 'smooth' }); } else k.style.display = 'none'; };
+      $('nguon').appendChild(b);
+    }
     veDe(); $('chohoi').style.display = 'none';
     $('chohoi').innerHTML = bai.cho_hoi ? `<b>Đề cho:</b> ${bai.cho_hoi.cho}<br><b>Đề hỏi:</b> ${bai.cho_hoi.hoi}` : '';
     const laTN = !!bai.lua_chon;

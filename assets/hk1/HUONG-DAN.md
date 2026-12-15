@@ -13,3 +13,7 @@ Trang dùng: `toan6-hk1.html`, `toan8-hk1.html` (menu), `luyen-hk1.html?lop=..&s
 2. Thêm thẻ `<script src="assets/hk1/nam/2027-2028.js">` vào `toan6-hk1.html`, `toan8-hk1.html`, `luyen-hk1.html`, `de-tong-hop-hk1.html`.
 3. Đổi `HK1.namMacDinh` trong `dau-vao.js`. Năm cũ vẫn mở được bằng `?nam=2026-2027` và hiện ở mục “Năm học khác”.
 4. Câu nào giữ nguyên dạng thì giữ nguyên mã `slot` để dùng lại ngân hàng bài và bộ sinh.
+
+## Tài liệu in (PDF)
+- File PDF đặt trong `assets/hk1/pdf/`, khai báo trong `assets/hk1/tai-lieu.js` (tên tài liệu phải trùng `nguon.tai_lieu` của ngân hàng bài để nút “Xem trang … trong tài liệu gốc” mở đúng trang).
+- `xem-tai-lieu.html?f=assets/hk1/pdf/<tên>.pdf&p=<trang>` hiện PDF trực tiếp trên mọi thiết bị (dùng pdf.js), có nút tải.

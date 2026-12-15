@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xem tài liệu · Dạy Toán Thầy Hoàng</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#525659}
+.thanh{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#1e3a8a;color:#fff;padding:8px 12px}
+.thanh b{flex:1 1 220px;font-size:.95rem}
+.thanh button,.thanh a{font:inherit;border:0;border-radius:8px;padding:6px 10px;background:#fff;color:#1e3a8a;cursor:pointer;text-decoration:none;font-weight:600}
+.thanh input{width:56px;padding:5px;border-radius:6px;border:0;text-align:center}
+#trang{display:flex;flex-direction:column;align-items:center;gap:10px;padding:12px 6px}
+.tr{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);position:relative;max-width:100%}
+.tr canvas{display:block;width:100%;height:auto}
+.tr span{position:absolute;top:4px;right:6px;font-size:11px;color:#94a3b8}
+#tb{color:#fff;padding:20px;text-align:center}
+</style>
+</head>
+<body>
+<div class="thanh"><b id="ten">Tài liệu</b>
+<span>Trang <input id="o" type="number" min="1" value="1"> / <span id="tong">…</span></span>
+<button id="tru">−</button><button id="cong">+</button>
+<a id="tai" download>⬇ Tải PDF</a></div>
+<div id="tb">Đang mở tài liệu…</div>
+<div id="trang"></div>
+<script>
+(function () {
+  const q = new URLSearchParams(location.search), f = q.get('f'), p0 = +(q.get('p') || 1);
+  document.getElementById('ten').textContent = q.get('t') || f.split('/').pop();
+  document.getElementById('tai').href = f;
+  if (!/^assets\/hk1\/pdf\/[\w.-]+\.pdf$/.test(f)) { document.getElementById('tb').textContent = 'Không mở được tài liệu này.'; return; }
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  let doc, tile = 1, divs = [];
+  const W = () => Math.min(900, innerWidth - 16) * tile;
+  const box = document.getElementById('trang');
+  async function ve(i) {
+    const d = divs[i - 1]; if (d.dataset.ok === String(tile)) return; d.dataset.ok = String(tile);
+    const page = await doc.getPage(i), v0 = page.getViewport({ scale: 1 });
+    const w = W(), sc = w / v0.width * (window.devicePixelRatio || 1);
+    const vp = page.getViewport({ scale: sc }), c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height;
+    d.style.width = w + 'px'; d.querySelector('canvas') && d.querySelector('canvas').remove(); d.prepend(c);
+    await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+  }
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { const i = +e.target.dataset.i; ve(i); document.getElementById('o').value = i; } }), { rootMargin: '600px 0px' });
+  pdfjsLib.getDocument(f).promise.then(async (d) => {
+    doc = d; document.getElementById('tb').remove(); document.getElementById('tong').textContent = d.numPages;
+    const v0 = (await d.getPage(1)).getViewport({ scale: 1 }), w = W();
+    for (let i = 1; i <= d.numPages; i++) { const x = document.createElement('div'); x.className = 'tr'; x.dataset.i = i; x.style.width = w + 'px'; x.style.aspectRatio = v0.width + '/' + v0.height; x.innerHTML = '<span>' + i + '</span>'; box.appendChild(x); divs.push(x); io.observe(x); }
+    const p = Math.min(Math.max(1, p0), d.numPages); await ve(p); divs[p - 1].scrollIntoView();
+  }).catch(() => { document.getElementById('tb').innerHTML = 'Không hiển thị được trên thiết bị này. <a style="color:#fde68a" href="' + f + '">Mở hoặc tải PDF</a>'; });
+  document.getElementById('o').onchange = (e) => { const i = Math.min(Math.max(1, +e.target.value), divs.length); divs[i - 1].scrollIntoView(); };
+  const zoom = (k) => { tile = Math.max(0.5, Math.min(2.5, tile * k)); divs.forEach((d) => { d.dataset.ok = ''; d.style.width = W() + 'px'; }); divs.forEach((d) => { const r = d.getBoundingClientRect(); if (r.bottom > -600 && r.top < innerHeight + 600) ve(+d.dataset.i); }); };
+  document.getElementById('cong').onclick = () => zoom(1.2); document.getElementById('tru').onclick = () => zoom(1 / 1.2);
+})();
+</script>
+</body>
+</html>
