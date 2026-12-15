@@ -1,0 +1,640 @@
+[
+  {
+    "id": "L6-B6a-01",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "26-27_6 - CK1_ĐỀ MINH HỌA_Toán 6.docx",
+      "vi_tri": "Phần 2 – Tự luận, Bài 6a, trang 2 (bản Word)"
+    },
+    "de": "Cường muốn mua một bộ Lego Technic giá 250 nghìn đồng. Hiện Cường chưa có tiền và đang nợ mẹ 60 nghìn đồng. Trong 3 tuần đầu, mỗi tuần Cường được thưởng 150 nghìn đồng. Trong 2 tuần cuối, mỗi tuần Cường tiêu 80 nghìn đồng. Sau 5 tuần và sau khi trả nợ, Cường còn bao nhiêu tiền? Số tiền đó có đủ mua bộ Lego Technic không và còn thiếu hay dư bao nhiêu?",
+    "hinh": "",
+    "tu_khoa": [
+      "đang nợ mẹ",
+      "mỗi tuần",
+      "sau khi trả nợ",
+      "thiếu hay dư"
+    ],
+    "cho_hoi": {
+      "cho": "Nợ 60 nghìn đồng, thu 150 nghìn đồng/tuần trong 3 tuần, chi 80 nghìn đồng/tuần trong 2 tuần.",
+      "hoi": "Tính số tiền còn lại và so với giá 250 nghìn đồng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Trong ba tuần đầu, Cường được thưởng $3\\cdot 150=450$ (nghìn đồng) và trong hai tuần cuối, Cường chi $2\\cdot 80=160$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Sau khi trả nợ, Cường còn $450-160-60=230$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Số tiền còn lại là 230 nghìn đồng, nhỏ hơn giá mua là 250 nghìn đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy Cường chưa đủ tiền mua bộ Lego Technic và còn thiếu $250-230=20$ (nghìn đồng).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Bỏ khoản nợ khi tính tiền còn lại: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-02",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "26-27_6 - CK1_ĐỀ MINH HỌA_Toán 6.docx",
+      "vi_tri": "Phần 2 – Tự luận, Bài 6a, trang 2 (bản Word) (bài song sinh đổi số)"
+    },
+    "de": "Mai muốn mua một bộ màu vẽ giá 180 nghìn đồng. Hiện Mai chưa có tiền và đang nợ mẹ 40 nghìn đồng. Trong 3 tuần đầu, mỗi tuần Mai được thưởng 120 nghìn đồng. Trong 2 tuần cuối, mỗi tuần Mai tiêu 50 nghìn đồng. Sau 5 tuần và sau khi trả nợ, Mai còn bao nhiêu tiền? Số tiền đó có đủ mua bộ màu vẽ không và còn thiếu hay dư bao nhiêu?",
+    "hinh": "",
+    "tu_khoa": [
+      "đang nợ mẹ",
+      "mỗi tuần",
+      "sau khi trả nợ",
+      "thiếu hay dư"
+    ],
+    "cho_hoi": {
+      "cho": "Nợ 40 nghìn đồng, thu 120 nghìn đồng/tuần trong 3 tuần, chi 50 nghìn đồng/tuần trong 2 tuần.",
+      "hoi": "Tính số tiền còn lại và so với giá 180 nghìn đồng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Trong ba tuần đầu, Mai được thưởng $3\\cdot 120=360$ (nghìn đồng) và trong hai tuần cuối, Mai chi $2\\cdot 50=100$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Sau khi trả nợ, Mai còn $360-100-40=220$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Số tiền còn lại là 220 nghìn đồng, lớn hơn giá mua là 180 nghìn đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy Mai đủ tiền mua bộ màu vẽ và còn dư $220-180=40$ (nghìn đồng).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Bỏ khoản nợ khi tính tiền còn lại: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-03",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 14. Cộng, trừ số nguyên, Bài 140, trang PDF 17"
+    },
+    "de": "Buổi sáng nhiệt độ tại một nơi chưa biết. Đến trưa tăng $8^\\circ\\mathrm{C}$, rồi đến tối giảm $13^\\circ\\mathrm{C}$ và đạt $-6^\\circ\\mathrm{C}$. Tìm nhiệt độ buổi trưa và buổi sáng.",
+    "hinh": "",
+    "tu_khoa": [
+      "Đến trưa tăng",
+      "đến tối giảm"
+    ],
+    "cho_hoi": {
+      "cho": "Từ sáng đến trưa tăng 8 °C, từ trưa đến tối giảm 13 °C, tối ở mức −6 °C.",
+      "hoi": "Tìm nhiệt độ trưa và sáng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Nhiệt độ buổi trưa cao hơn buổi tối 13 °C, nên buổi trưa nhiệt độ là $-6+13=7$ (°C).",
+            "d": 0.5
+          },
+          {
+            "t": "Buổi sáng lạnh hơn buổi trưa 8 °C. Vậy buổi sáng nhiệt độ là $7-8=-1$ (°C).",
+            "d": 0.5
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Tính ngược từ tối về trưa sai chiều thay đổi: trừ 0,5 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-04",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 14. Cộng, trừ số nguyên, Bài 143, trang PDF 17"
+    },
+    "de": "Một cửa hàng quy ước lãi là số dương, lỗ là số âm. Ba tháng liên tiếp có kết quả $+18$, $-25$, $+12$ triệu đồng.<br>a) Tính kết quả chung ba tháng.<br>b) Tháng thứ tư phải lãi bao nhiêu để tổng cả bốn tháng lãi $20$ triệu đồng?",
+    "hinh": "",
+    "tu_khoa": [
+      "lãi là số dương",
+      "lỗ là số âm",
+      "tổng cả bốn tháng"
+    ],
+    "cho_hoi": {
+      "cho": "Ba tháng có kết quả +18, −25, +12 triệu đồng.",
+      "hoi": "Tính kết quả ba tháng và mức lãi cần đạt tháng thứ tư."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "Hai tháng đầu có kết quả $18+(-25)=-7$ (triệu đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy cả ba tháng cửa hàng lãi $-7+12=5$ (triệu đồng).",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Để đạt mục tiêu, cửa hàng cần lãi thêm phần chênh lệch giữa 20 triệu đồng và khoản lãi ba tháng đầu.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tháng thứ tư cửa hàng phải lãi $20-5=15$ (triệu đồng).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghi khoản lỗ tháng thứ hai thành số dương: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-05",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 14. Cộng, trừ số nguyên, Bài 144, trang PDF 17"
+    },
+    "de": "Một người thợ lặn đang ở độ cao $-18\\,\\mathrm{m}$ so với mặt nước biển. Người đó nổi lên $7\\,\\mathrm{m}$, lặn xuống $12\\,\\mathrm{m}$ rồi nổi lên $5\\,\\mathrm{m}$.<br>a) Tính độ cao cuối cùng.<br>b) Từ vị trí cuối, cần nổi lên bao nhiêu mét để tới vị trí cách mặt nước $3\\,\\mathrm{m}$ phía dưới?",
+    "hinh": "",
+    "tu_khoa": [
+      "nổi lên",
+      "lặn xuống",
+      "phía dưới"
+    ],
+    "cho_hoi": {
+      "cho": "Độ cao ban đầu −18 m, ba lần thay đổi lần lượt +7, −12, +5 m.",
+      "hoi": "Tìm độ cao cuối và quãng đường cần nổi lên để đến độ cao −3 m."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "Sau hai lần di chuyển đầu, độ cao của thợ lặn là $-18+7-12=-23$ (m).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy độ cao cuối cùng của thợ lặn là $-23+5=-18$ (m).",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Vị trí cách mặt nước 3 m phía dưới có độ cao $-3$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy thợ lặn cần nổi lên $(-3)-(-18)=15$ (m).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghi độ cao đích là +3 m: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-06",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 16. Nhân số nguyên, Bài 165, trang PDF 19"
+    },
+    "de": "Một kho lạnh có nhiệt độ ban đầu $5^\\circ\\mathrm{C}$. Trong $4$ giờ đầu, nhiệt độ mỗi giờ giảm $3^\\circ\\mathrm{C}$. Trong $2$ giờ sau, mỗi giờ tăng $2^\\circ\\mathrm{C}$. Tính nhiệt độ sau $4$ giờ và sau $6$ giờ.",
+    "hinh": "",
+    "tu_khoa": [
+      "nhiệt độ ban đầu",
+      "mỗi giờ giảm",
+      "mỗi giờ tăng"
+    ],
+    "cho_hoi": {
+      "cho": "Ban đầu 5 °C, giảm 3 °C mỗi giờ trong 4 giờ rồi tăng 2 °C mỗi giờ trong 2 giờ.",
+      "hoi": "Tính nhiệt độ sau 4 giờ và sau 6 giờ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Sau 4 giờ, nhiệt độ kho là $5+4\\cdot(-3)=-7$ (°C).",
+            "d": 0.5
+          },
+          {
+            "t": "Trong 2 giờ tiếp theo, nhiệt độ tăng $2\\cdot2=4$ (°C). Vậy sau 6 giờ, nhiệt độ kho là $-7+4=-3$ (°C).",
+            "d": 0.5
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Tính nhiệt độ cuối từ mức ban đầu thay vì mức sau 4 giờ: trừ 0,5 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-07",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 16. Nhân số nguyên, Bài 166, trang PDF 19"
+    },
+    "de": "Một trò chơi có $15$ câu hỏi. Mỗi câu đúng được $5$ điểm, mỗi câu sai bị trừ $3$ điểm; không bỏ câu nào. An trả lời đúng $9$ câu.<br>a) Tính số điểm của An.<br>b) Nếu An đổi được hai câu sai thành hai câu đúng thì số điểm tăng bao nhiêu?",
+    "hinh": "",
+    "tu_khoa": [
+      "mỗi câu sai bị trừ",
+      "không bỏ câu nào",
+      "hai câu sai thành hai câu đúng"
+    ],
+    "cho_hoi": {
+      "cho": "15 câu, đúng 9 câu, mỗi câu đúng +5 điểm, mỗi câu sai −3 điểm.",
+      "hoi": "Tính điểm ban đầu và số điểm tăng khi sửa đúng hai câu."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "An trả lời sai $15-9=6$ (câu).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy số điểm của An là $9\\cdot5+6\\cdot(-3)=27$ (điểm).",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Mỗi câu chuyển từ sai thành đúng làm điểm tăng $5-(-3)=8$ (điểm).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy sửa đúng hai câu làm điểm tăng $2\\cdot8=16$ (điểm).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Bỏ qua 3 điểm bị trừ ban đầu khi tính mức tăng của mỗi câu: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-08",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 16. Nhân số nguyên, Bài 167, trang PDF 19"
+    },
+    "de": "Trong $5$ ngày đầu, một quầy hàng mỗi ngày lỗ $120\\,000$ đồng. Trong $4$ ngày tiếp theo, mỗi ngày lãi $180\\,000$ đồng.<br>a) Tính kết quả chung sau $9$ ngày.<br>b) Ngày thứ mười phải lãi bao nhiêu để cả $10$ ngày lãi $300\\,000$ đồng?",
+    "hinh": "",
+    "tu_khoa": [
+      "mỗi ngày lỗ",
+      "mỗi ngày lãi",
+      "cả $10$ ngày"
+    ],
+    "cho_hoi": {
+      "cho": "5 ngày lỗ 120 000 đồng/ngày, 4 ngày lãi 180 000 đồng/ngày.",
+      "hoi": "Tính kết quả 9 ngày và mức lãi ngày thứ mười để đạt mục tiêu."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "Trong 5 ngày đầu, tổng tiền lỗ là $5\\cdot120=600$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy sau 9 ngày, quầy lãi $4\\cdot180-600=120$ (nghìn đồng).",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Số tiền phải lãi thêm bằng mục tiêu 300 nghìn đồng trừ đi số tiền đã lãi trong 9 ngày.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy ngày thứ mười quầy phải lãi $300-120=180$ (nghìn đồng).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Cộng tiền lỗ vào tiền lãi khi tính kết quả chung: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-09",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần II – Bài 17. Chia hết. Ước và bội, Bài 186, trang PDF 21"
+    },
+    "de": "Nhiệt độ trong một buồng thử giảm đều từ $8^\\circ\\mathrm{C}$ xuống $-16^\\circ\\mathrm{C}$ trong $6$ giờ.<br>a) Mỗi giờ nhiệt độ thay đổi bao nhiêu độ?<br>b) Tính nhiệt độ sau $4$ giờ kể từ lúc bắt đầu.",
+    "hinh": "",
+    "tu_khoa": [
+      "giảm đều",
+      "Mỗi giờ",
+      "sau $4$ giờ"
+    ],
+    "cho_hoi": {
+      "cho": "Nhiệt độ giảm đều từ 8 °C xuống −16 °C trong 6 giờ.",
+      "hoi": "Tính mức thay đổi mỗi giờ và nhiệt độ sau 4 giờ."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "Trong 6 giờ, mức thay đổi nhiệt độ là $-16-8=-24$ (°C).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy mức thay đổi mỗi giờ là $(-24):6=-4$ (°C), tức là mỗi giờ giảm 4 °C.",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Trong 4 giờ, nhiệt độ giảm $4\\cdot4=16$ (°C).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy sau 4 giờ, nhiệt độ là $8-16=-8$ (°C).",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Nhầm mức thay đổi mỗi giờ với nhiệt độ sau 4 giờ: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-10",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần III – Bài tập luyện tập thêm, mục Số nguyên, Bài 234, chỉ lấy ý a, trang PDF 31"
+    },
+    "de": "Một thước đo mực nước lấy vạch chuẩn là $0$ cm, phía trên mang số dương, phía dưới mang số âm. Từ 6 giờ đến 9 giờ, mực nước tăng $18$ cm; từ 9 giờ đến 12 giờ giảm $25$ cm và lúc 12 giờ ở mức $-11$ cm. Tìm mức nước lúc 9 giờ và 6 giờ.",
+    "hinh": "",
+    "tu_khoa": [
+      "vạch chuẩn",
+      "mực nước tăng",
+      "mức nước lúc 9 giờ và 6 giờ"
+    ],
+    "cho_hoi": {
+      "cho": "Mực nước tăng 18 cm rồi giảm 25 cm, lúc 12 giờ ở mức −11 cm.",
+      "hoi": "Tìm mức nước lúc 9 giờ và 6 giờ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Lúc 9 giờ, trước khi giảm 25 cm, mực nước ở mức $-11+25=14$ (cm).",
+            "d": 0.5
+          },
+          {
+            "t": "Từ 6 giờ đến 9 giờ mực nước tăng 18 cm. Vậy lúc 6 giờ mực nước ở mức $14-18=-4$ (cm).",
+            "d": 0.5
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Lấy mức lúc 12 giờ trừ tiếp 25 cm khi tìm mức lúc 9 giờ: trừ 0,5 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-11",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "DeCuong6_v6_HocSinh.pdf",
+      "vi_tri": "Phần III – Bài tập luyện tập thêm, mục Số nguyên, Bài 255, trang PDF 33"
+    },
+    "de": "Ba chi nhánh của một công ty trong một năm có kết quả: A lỗ $270$ triệu đồng, B lãi $340$ triệu đồng, C lãi $188$ triệu đồng. Trung bình mỗi tháng công ty lãi hay lỗ bao nhiêu tiền?",
+    "hinh": "",
+    "tu_khoa": [
+      "trong một năm",
+      "A lỗ",
+      "Trung bình mỗi tháng"
+    ],
+    "cho_hoi": {
+      "cho": "Ba chi nhánh có kết quả −270, +340 và +188 triệu đồng trong năm.",
+      "hoi": "Tìm kết quả trung bình mỗi tháng của công ty."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Kết quả cả năm của công ty là $(-270)+340+188=258$ (triệu đồng).",
+            "d": 0.5
+          },
+          {
+            "t": "Một năm có 12 tháng. Vậy trung bình mỗi tháng công ty lãi $258:12=21{,}5$ (triệu đồng).",
+            "d": 0.5
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chia kết quả cả năm cho số chi nhánh khi tính trung bình tháng: trừ 0,5 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-12",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "ChuyenDe_ThucTe_SoNguyen_HinhHoc_Toan6.pdf",
+      "vi_tri": "Phần A – Dạng 5. Thời gian trước và sau Công nguyên, Bài 18, trang PDF 2"
+    },
+    "de": "Từ năm 179 TCN đến năm 938 sau Công nguyên là bao nhiêu năm? Biết rằng sau năm 1 TCN là năm 1 sau Công nguyên.",
+    "hinh": "",
+    "tu_khoa": [
+      "năm 179 TCN",
+      "năm 938 sau Công nguyên",
+      "sau năm 1 TCN"
+    ],
+    "cho_hoi": {
+      "cho": "Hai mốc thời gian nằm ở hai phía của đầu Công nguyên.",
+      "hoi": "Tính khoảng cách giữa hai năm."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Từ năm 179 TCN đến năm 1 TCN cách nhau $179-1=178$ năm.",
+            "d": 0.25
+          },
+          {
+            "t": "Từ năm 1 TCN đến năm 1 sau Công nguyên cách đúng $1$ năm.",
+            "d": 0.25
+          },
+          {
+            "t": "Từ năm 1 đến năm 938 sau Công nguyên cách nhau $938-1=937$ năm.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy hai mốc đã cho cách nhau $178+1+937=1\\,116$ năm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Tính thêm một năm 0 giữa hai mốc: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-13",
+    "slot": "L6-B6a",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "ChuyenDe_ThucTe_SoNguyen_HinhHoc_Toan6.pdf",
+      "vi_tri": "Phần A – Dạng 4. Điểm số, trò chơi, Bài 15, trang PDF 2"
+    },
+    "de": "Bài thi có 20 câu, không được bỏ câu nào. Mỗi câu đúng được 5 điểm, mỗi câu sai bị trừ 3 điểm. Nam được 60 điểm. Hỏi Nam làm đúng bao nhiêu câu?",
+    "hinh": "",
+    "tu_khoa": [
+      "không được bỏ câu nào",
+      "mỗi câu sai bị trừ",
+      "Nam được 60 điểm"
+    ],
+    "cho_hoi": {
+      "cho": "20 câu, mỗi câu đúng +5 điểm, mỗi câu sai −3 điểm, tổng 60 điểm.",
+      "hoi": "Tìm số câu đúng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Nếu đúng cả 20 câu thì Nam được $20\\cdot5=100$ điểm.",
+            "d": 0.25
+          },
+          {
+            "t": "Mỗi câu sai làm Nam mất $5-(-3)=8$ điểm so với trường hợp trả lời đúng.",
+            "d": 0.25
+          },
+          {
+            "t": "Số câu Nam trả lời sai là $(100-60):8=5$ (câu).",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy Nam trả lời đúng $20-5=15$ câu.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chỉ tính phần phạt khi so sánh một câu sai với một câu đúng: trừ 0,25 điểm."
+    ]
+  },
+  {
+    "id": "L6-B6a-14",
+    "slot": "L6-B6a",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "ChuyenDe_ThucTe_SoNguyen_HinhHoc_Toan6.pdf",
+      "vi_tri": "Phần C1 – Bài 2, chỉ lấy ý a, trang PDF 4"
+    },
+    "de": "Một cửa hàng thời trang bán mỗi áo lãi 40 nghìn đồng, mỗi quần lỗ 15 nghìn đồng, mỗi mũ lãi 12 nghìn đồng. Mỗi tháng cửa hàng phải trả 1 200 nghìn đồng tiền mặt bằng. Tháng 1 cửa hàng bán được 30 áo, 40 quần và 25 mũ. Sau khi trả tiền mặt bằng, tháng 1 cửa hàng lãi hay lỗ bao nhiêu?",
+    "hinh": "",
+    "tu_khoa": [
+      "mỗi quần lỗ",
+      "tiền mặt bằng",
+      "lãi hay lỗ"
+    ],
+    "cho_hoi": {
+      "cho": "Bán 30 áo, 40 quần, 25 mũ với kết quả lần lượt +40, −15, +12 nghìn đồng mỗi sản phẩm.",
+      "hoi": "Tính kết quả tháng 1 sau khi trả 1 200 nghìn đồng tiền mặt bằng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Bán áo đem lại khoản lãi $30\\cdot40=1\\,200$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Bán quần gây ra khoản lỗ $40\\cdot15=600$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Tính cả tiền lãi bán mũ, kết quả bán hàng là $1\\,200-600+25\\cdot12=900$ (nghìn đồng).",
+            "d": 0.25
+          },
+          {
+            "t": "Sau khi trả tiền mặt bằng, kết quả là $900-1\\,200=-300$ (nghìn đồng). Vậy tháng 1 cửa hàng lỗ 300 nghìn đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Quên trừ tiền mặt bằng khi kết luận: trừ 0,25 điểm."
+    ]
+  }
+]

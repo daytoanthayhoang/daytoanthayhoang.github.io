@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luyện đề cuối HK I · Dạy Toán Thầy Hoàng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="assets/hk1/engine.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="dau"><h1 id="ten">…</h1><div class="meta" id="meta"></div></div>
+
+  <div class="the khong-in">
+    <div class="dieu-huong">
+      <select id="chon"></select>
+      <div><button id="bt-truoc">← Bài trước</button> <button id="bt-sau" class="phu">Bài khác →</button></div>
+    </div>
+    <div class="thongke" id="thongke" style="margin-top:8px"></div>
+  </div>
+
+  <div class="the">
+    <h2><span class="so">1</span> Đọc đề</h2>
+    <div class="nguon" id="nguon"></div>
+    <div class="de-hinh"><div class="de" id="de"></div><div class="hinh" id="hinh"></div></div>
+    <div class="cong-cu khong-in">
+      <button id="bt-gach">✏️ Gạch chân từ khóa</button>
+      <button id="bt-chohoi">❓ Đề cho gì – hỏi gì</button>
+      <button id="bt-gio">⏱ Bấm giờ</button> <span class="dong-ho" id="gio">00:00</span>
+    </div>
+    <div class="chohoi" id="chohoi"></div>
+  </div>
+
+  <div class="the" id="khung-tn">
+    <h2><span class="so">2</span> Chọn đáp án</h2>
+    <div class="lc" id="lc"></div>
+    <div class="giaithich" id="giaithich"></div>
+  </div>
+
+  <div class="the" id="khung-tl">
+    <h2><span class="so">2</span> Tự làm ra giấy, rồi đối chiếu từng bước như hướng dẫn chấm</h2>
+    <div class="cong-cu khong-in" style="margin:0 0 10px">
+      <button id="bt-buoc" class="chinh">Hiện bước tiếp theo</button>
+      <button id="bt-het">Hiện tất cả</button>
+      <button id="bt-cham" class="phu">✅ Chấm điểm phần em đã tích</button>
+      <button id="bt-in">🖨 In lời giải</button>
+    </div>
+    <table class="hdc"><thead><tr><th>Ý</th><th>Lời giải (viết vào bài làm)</th><th>Điểm</th><th class="khong-in">Em có?</th></tr></thead><tbody id="hdc-body"></tbody></table>
+    <ul class="trudiem" id="trudiem"></ul>
+  </div>
+  <div class="ketqua" id="ketqua"></div>
+</div>
+<script src="assets/hk1/dau-vao.js"></script>
+<script src="assets/hk1/nam/2026-2027.js"></script>
+<script src="assets/hk1/sinh-chung.js"></script>
+<script src="assets/hk1/sinh-l6.js"></script>
+<script src="assets/hk1/sinh-l8.js"></script>
+<script src="assets/hk1/bank/tat-ca.js"></script>
+<script>window.addEventListener('load', function () { var s = document.createElement('script'); s.src = 'assets/hk1/luyen.js'; document.body.appendChild(s); });</script>
+</body>
+</html>

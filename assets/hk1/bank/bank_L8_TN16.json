@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "L8-TN1-01",
+    "slot": "L8-TN1",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 1. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6."
+    },
+    "de": "Để tìm hiểu thời gian tự học ở nhà mỗi ngày của các bạn lớp 8A, bạn Minh phát phiếu hỏi cho từng bạn rồi thu lại kết quả. Bạn Minh đã thu thập dữ liệu bằng cách nào?",
+    "hinh": "",
+    "tu_khoa": [
+      "phát phiếu hỏi",
+      "từng bạn"
+    ],
+    "cho_hoi": {
+      "cho": "Minh phát phiếu cho từng bạn để hỏi về thời gian tự học.",
+      "hoi": "Minh thu thập dữ liệu bằng cách nào?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Minh nhận câu trả lời trực tiếp từ từng bạn qua phiếu hỏi. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Thu thập gián tiếp từ sách, báo.",
+      "Thu thập trực tiếp bằng cách lập phiếu hỏi.",
+      "Thu thập gián tiếp từ Internet.",
+      "Thu thập trực tiếp bằng cách làm thí nghiệm."
+    ],
+    "giai_thich": "Minh nhận câu trả lời trực tiếp từ từng bạn qua phiếu hỏi."
+  },
+  {
+    "id": "L8-TN1-02",
+    "slot": "L8-TN1",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 1. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6. Bài song sinh, đổi tình huống hoặc số liệu."
+    },
+    "de": "Để biết thời gian đi học của 32 bạn lớp 8B, Lan gửi cho mỗi bạn một phiếu hỏi trực tuyến rồi tổng hợp các câu trả lời. Lan thu thập dữ liệu bằng cách nào?",
+    "hinh": "",
+    "tu_khoa": [
+      "mỗi bạn một phiếu hỏi trực tuyến"
+    ],
+    "cho_hoi": {
+      "cho": "Lan gửi phiếu trực tuyến cho 32 bạn.",
+      "hoi": "Đây là cách thu thập dữ liệu nào?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Các bạn tự trả lời phiếu do Lan gửi nên Lan thu thập trực tiếp, dù phiếu được gửi qua mạng. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Gián tiếp từ báo điện tử.",
+      "Trực tiếp bằng đo thời gian.",
+      "Gián tiếp từ sổ điểm.",
+      "Trực tiếp bằng phiếu hỏi."
+    ],
+    "giai_thich": "Các bạn tự trả lời phiếu do Lan gửi nên Lan thu thập trực tiếp, dù phiếu được gửi qua mạng."
+  },
+  {
+    "id": "L8-TN1-03",
+    "slot": "L8-TN1",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 1, trang PDF 1."
+    },
+    "de": "Bạn An đứng ở cổng trường đếm số xe máy đi qua trong 15 phút. Bạn An đã thu thập dữ liệu bằng cách:",
+    "hinh": "",
+    "tu_khoa": [
+      "đếm số xe máy",
+      "15 phút"
+    ],
+    "cho_hoi": {
+      "cho": "An đếm xe ở cổng trường.",
+      "hoi": "An dùng phương pháp nào?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "An quan sát xe đi qua và tự ghi số đếm nên đây là thu thập trực tiếp bằng quan sát. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "trực tiếp bằng quan sát.",
+      "gián tiếp từ sách, báo.",
+      "gián tiếp từ Internet.",
+      "trực tiếp bằng phỏng vấn."
+    ],
+    "giai_thich": "An quan sát xe đi qua và tự ghi số đếm nên đây là thu thập trực tiếp bằng quan sát."
+  },
+  {
+    "id": "L8-TN1-04",
+    "slot": "L8-TN1",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Khảo sát ôn tập cuối HK I lần 1 – Toán 8",
+      "vi_tri": "Phần I, Câu 3, trang PDF 1."
+    },
+    "de": "Để biết dân số các tỉnh, thành phố của Việt Nam năm 2025, cách thu thập dữ liệu nào phù hợp nhất?",
+    "hinh": "",
+    "tu_khoa": [
+      "dân số",
+      "phù hợp nhất"
+    ],
+    "cho_hoi": {
+      "cho": "Cần số liệu dân số từng tỉnh, thành phố năm 2025.",
+      "hoi": "Nên tìm dữ liệu ở đâu?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cơ quan thống kê công bố số liệu dân số theo địa phương và theo năm. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "Hỏi các bạn trong lớp.",
+      "Làm thí nghiệm.",
+      "Tra cứu niên giám hoặc trang web của cơ quan thống kê.",
+      "Đếm người trên một đường phố trong ngày."
+    ],
+    "giai_thich": "Cơ quan thống kê công bố số liệu dân số theo địa phương và theo năm."
+  },
+  {
+    "id": "L8-TN1-05",
+    "slot": "L8-TN1",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 1 – Trắc nghiệm, Câu 1, trang PDF 7."
+    },
+    "de": "Bạn Hoa đo chiều cao của $10$ cây đậu trong thí nghiệm rồi ghi lại. Bạn Hoa đã thu thập dữ liệu bằng cách:",
+    "hinh": "",
+    "tu_khoa": [
+      "đo chiều cao"
+    ],
+    "cho_hoi": {
+      "cho": "Hoa tự đo chiều cao cây đậu.",
+      "hoi": "Hoa dùng cách nào?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hoa tự đo cây để lấy số liệu nên đây là thu thập trực tiếp bằng đo đạc. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "gián tiếp từ sách báo.",
+      "trực tiếp bằng đo đạc.",
+      "gián tiếp từ Internet.",
+      "trực tiếp bằng phỏng vấn."
+    ],
+    "giai_thich": "Hoa tự đo cây để lấy số liệu nên đây là thu thập trực tiếp bằng đo đạc."
+  },
+  {
+    "id": "L8-TN1-06",
+    "slot": "L8-TN1",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 3 – Trắc nghiệm, Câu 1, trang PDF 9."
+    },
+    "de": "Cô giáo hỏi trực tiếp $20$ phụ huynh về giờ đón con. Cô giáo thu thập dữ liệu bằng cách:",
+    "hinh": "",
+    "tu_khoa": [
+      "hỏi trực tiếp"
+    ],
+    "cho_hoi": {
+      "cho": "Cô giáo hỏi phụ huynh về giờ đón con.",
+      "hoi": "Cô dùng phương pháp nào?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cô trực tiếp đặt câu hỏi và nhận câu trả lời từ phụ huynh nên đây là phỏng vấn. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "phỏng vấn.",
+      "làm thí nghiệm.",
+      "tra cứu Internet.",
+      "đọc sách báo."
+    ],
+    "giai_thich": "Cô trực tiếp đặt câu hỏi và nhận câu trả lời từ phụ huynh nên đây là phỏng vấn."
+  },
+  {
+    "id": "L8-TN2-01",
+    "slot": "L8-TN2",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 2. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6."
+    },
+    "de": "Dữ liệu nào sau đây là số liệu liên tục?",
+    "hinh": "",
+    "tu_khoa": [
+      "số liệu liên tục"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn nhóm dữ liệu về học sinh.",
+      "hoi": "Nhóm nào là số liệu liên tục?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cân nặng thu được bằng phép đo và có thể nhận giá trị thập phân nên là số liệu liên tục. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Số học sinh nữ của mỗi lớp khối 8.",
+      "Các môn thể thao yêu thích của học sinh lớp 8B.",
+      "Xếp loại học lực: Tốt, Khá, Đạt, Chưa đạt.",
+      "Cân nặng (kg) của các bạn học sinh lớp 8C."
+    ],
+    "giai_thich": "Cân nặng thu được bằng phép đo và có thể nhận giá trị thập phân nên là số liệu liên tục."
+  },
+  {
+    "id": "L8-TN2-02",
+    "slot": "L8-TN2",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 2. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6. Bài song sinh, đổi tình huống hoặc số liệu."
+    },
+    "de": "Khi khảo sát 35 học sinh lớp 8A, nhóm nghiên cứu ghi lại bốn loại dữ liệu. Dữ liệu nào là số liệu liên tục?",
+    "hinh": "",
+    "tu_khoa": [
+      "số liệu liên tục"
+    ],
+    "cho_hoi": {
+      "cho": "Khảo sát bốn đặc điểm của học sinh.",
+      "hoi": "Đặc điểm nào cho số liệu liên tục?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Thời gian chạy được đo bằng đồng hồ và có thể nhận giá trị lẻ giữa hai giây liên tiếp. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "Số huy chương của mỗi bạn.",
+      "Môn chạy yêu thích của mỗi bạn.",
+      "Thời gian chạy 60 m của mỗi bạn.",
+      "Xếp loại thể lực của mỗi bạn."
+    ],
+    "giai_thich": "Thời gian chạy được đo bằng đồng hồ và có thể nhận giá trị lẻ giữa hai giây liên tiếp."
+  },
+  {
+    "id": "L8-TN2-03",
+    "slot": "L8-TN2",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 3, trang PDF 1."
+    },
+    "de": "Dữ liệu nào sau đây là số liệu rời rạc?",
+    "hinh": "",
+    "tu_khoa": [
+      "số liệu rời rạc"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn đại lượng đếm hoặc đo được.",
+      "hoi": "Đại lượng nào cho số liệu rời rạc?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Số anh chị em ruột là số đếm, chỉ nhận các giá trị nguyên không âm. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Chiều cao của các bạn trong lớp.",
+      "Số anh chị em ruột của mỗi bạn.",
+      "Thời gian chạy $100$ m của các bạn.",
+      "Nhiệt độ trong ngày."
+    ],
+    "giai_thich": "Số anh chị em ruột là số đếm, chỉ nhận các giá trị nguyên không âm."
+  },
+  {
+    "id": "L8-TN2-04",
+    "slot": "L8-TN2",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 5, trang PDF 1."
+    },
+    "de": "Dữ liệu nào sau đây không phải là số liệu?",
+    "hinh": "",
+    "tu_khoa": [
+      "không phải"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn đặc điểm của học sinh.",
+      "hoi": "Đặc điểm nào cho dữ liệu định tính?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Màu sắc là tên gọi một đặc điểm nên là dữ liệu định tính. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "Màu sắc yêu thích của các bạn.",
+      "Điểm kiểm tra môn Toán.",
+      "Cân nặng của các bạn.",
+      "Tuổi của các thành viên CLB."
+    ],
+    "giai_thich": "Màu sắc là tên gọi một đặc điểm nên là dữ liệu định tính."
+  },
+  {
+    "id": "L8-TN2-05",
+    "slot": "L8-TN2",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 6, trang PDF 1."
+    },
+    "de": "Các mức đánh giá “Rất hài lòng, Hài lòng, Bình thường, Không hài lòng” là:",
+    "hinh": "",
+    "tu_khoa": [
+      "mức đánh giá"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn mức độ hài lòng.",
+      "hoi": "Đây là loại dữ liệu nào?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Các mức độ là dữ liệu định tính và có thể xếp từ ít hài lòng đến rất hài lòng. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "số liệu rời rạc.",
+      "số liệu liên tục.",
+      "dữ liệu không là số, không thể sắp thứ tự.",
+      "dữ liệu không là số, có thể sắp thứ tự."
+    ],
+    "giai_thich": "Các mức độ là dữ liệu định tính và có thể xếp từ ít hài lòng đến rất hài lòng."
+  },
+  {
+    "id": "L8-TN2-06",
+    "slot": "L8-TN2",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 2 – Trắc nghiệm, Câu 2, trang PDF 8."
+    },
+    "de": "Trong các dữ liệu về lượt xem, cân nặng, chiều dài và thời gian dưới đây, dữ liệu nào là số liệu rời rạc?",
+    "hinh": "",
+    "tu_khoa": [
+      "số liệu rời rạc"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn đại lượng trong các phương án.",
+      "hoi": "Đại lượng nào là số liệu rời rạc?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Số lượt xem là kết quả đếm lượt nên là số liệu rời rạc. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Cân nặng của học sinh.",
+      "Số lượt xem một video.",
+      "Chiều dài một chiếc lá.",
+      "Thời gian đi từ nhà đến trường."
+    ],
+    "giai_thich": "Số lượt xem là kết quả đếm lượt nên là số liệu rời rạc."
+  },
+  {
+    "id": "L8-TN3-01",
+    "slot": "L8-TN3",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 3. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6."
+    },
+    "de": "Lớp 8D có 40 học sinh, mỗi bạn đăng kí đúng một câu lạc bộ. Bóng đá có 15 bạn, cầu lông 12 bạn, bơi lội 9 bạn và cờ vua 8 bạn. Vì sao bảng đăng kí chưa hợp lí?",
+    "hinh": "",
+    "tu_khoa": [
+      "40 học sinh",
+      "đúng một câu lạc bộ"
+    ],
+    "cho_hoi": {
+      "cho": "Sĩ số là 40, số đăng kí lần lượt là 15, 12, 9, 8.",
+      "hoi": "Vì sao kết quả chưa hợp lí?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Tổng số đăng kí là $15+12+9+8=44$, vượt sĩ số 40 dù mỗi bạn chỉ đăng kí một lần. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "số học sinh đăng kí bóng đá nhiều nhất.",
+      "có câu lạc bộ có ít hơn $10$ học sinh đăng kí.",
+      "tổng số học sinh đăng kí lớn hơn sĩ số của lớp.",
+      "số học sinh đăng kí cầu lông không chia hết cho $5$."
+    ],
+    "giai_thich": "Tổng số đăng kí là $15+12+9+8=44$, vượt sĩ số 40 dù mỗi bạn chỉ đăng kí một lần."
+  },
+  {
+    "id": "L8-TN3-02",
+    "slot": "L8-TN3",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 3. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6. Bài song sinh, đổi tình huống hoặc số liệu."
+    },
+    "de": "Lớp 8C có 36 học sinh. Mỗi bạn chọn đúng một môn thi đấu. Bảng tổng hợp ghi bóng đá 14 bạn, cầu lông 9 bạn, bơi 6 bạn và cờ vua 5 bạn. Nhận xét nào đúng?",
+    "hinh": "",
+    "tu_khoa": [
+      "36 học sinh",
+      "đúng một môn"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn nhóm có 14, 9, 6 và 5 bạn.",
+      "hoi": "Kết quả có phù hợp với sĩ số không?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Có $14+9+6+5=34$ lượt chọn. Mỗi bạn chọn một môn nên bảng thiếu $36-34=2$ lượt. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "Tổng số lượt chọn thiếu 2 so với sĩ số.",
+      "Tổng số lượt chọn thừa 2 so với sĩ số.",
+      "Kết quả hợp lí vì từng nhóm có ít hơn 36 bạn.",
+      "Kết quả sai vì bốn nhóm phải bằng nhau."
+    ],
+    "giai_thich": "Có $14+9+6+5=34$ lượt chọn. Mỗi bạn chọn một môn nên bảng thiếu $36-34=2$ lượt."
+  },
+  {
+    "id": "L8-TN3-03",
+    "slot": "L8-TN3",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 7, trang PDF 1."
+    },
+    "de": "Bài kiểm tra có $10$ câu, mỗi câu đúng được $1$ điểm, câu sai được $0$ điểm. Điểm nào sau đây không hợp lí?",
+    "hinh": "",
+    "tu_khoa": [
+      "mỗi câu đúng",
+      "không hợp lí"
+    ],
+    "cho_hoi": {
+      "cho": "Bài có 10 câu, mỗi câu đúng được 1 điểm.",
+      "hoi": "Điểm nào không thể đạt được?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Điểm bằng số câu đúng nên phải là số nguyên từ 0 đến 10. Điểm $7{,}5$ không thuộc các giá trị đó. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "$0$.",
+      "$7$.",
+      "$10$.",
+      "$7{,}5$."
+    ],
+    "giai_thich": "Điểm bằng số câu đúng nên phải là số nguyên từ 0 đến 10. Điểm $7{,}5$ không thuộc các giá trị đó."
+  },
+  {
+    "id": "L8-TN3-04",
+    "slot": "L8-TN3",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 8, trang PDF 1."
+    },
+    "de": "Lớp 8A có $38$ học sinh. Số học sinh tham gia ba buổi ngoại khoá lần lượt là $35$; $40$; $38$. Số liệu của buổi nào không hợp lí?",
+    "hinh": "",
+    "tu_khoa": [
+      "38",
+      "không hợp lí"
+    ],
+    "cho_hoi": {
+      "cho": "Ba buổi có lần lượt 35, 40 và 38 bạn tham gia.",
+      "hoi": "Buổi nào có số liệu vượt sĩ số?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Buổi 2 ghi 40 bạn, nhiều hơn sĩ số 38 của lớp. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Buổi 1.",
+      "Buổi 2.",
+      "Buổi 3.",
+      "Không có buổi nào."
+    ],
+    "giai_thich": "Buổi 2 ghi 40 bạn, nhiều hơn sĩ số 38 của lớp."
+  },
+  {
+    "id": "L8-TN3-05",
+    "slot": "L8-TN3",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 1, Câu 9, trang PDF 1."
+    },
+    "de": "Khảo sát $50$ học sinh, mỗi bạn chọn đúng một món ăn sáng: phở $18$, bánh mì $15$, xôi $12$, cơm tấm $10$. Dữ liệu chưa hợp lí vì:",
+    "hinh": "",
+    "tu_khoa": [
+      "đúng một món ăn sáng"
+    ],
+    "cho_hoi": {
+      "cho": "Có 50 bạn, bốn món nhận lần lượt 18, 15, 12 và 10 lựa chọn.",
+      "hoi": "Vì sao kết quả chưa hợp lí?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Tổng số lựa chọn là $18+15+12+10=55$, vượt 50 dù mỗi bạn chỉ chọn một món. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "phở được chọn nhiều nhất.",
+      "cơm tấm được chọn ít nhất.",
+      "tổng số lựa chọn lớn hơn số học sinh được khảo sát.",
+      "số bạn chọn xôi không chia hết cho $5$."
+    ],
+    "giai_thich": "Tổng số lựa chọn là $18+15+12+10=55$, vượt 50 dù mỗi bạn chỉ chọn một món."
+  },
+  {
+    "id": "L8-TN3-06",
+    "slot": "L8-TN3",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Khảo sát ôn tập cuối HK I lần 1 – Toán 8",
+      "vi_tri": "Phần I, Câu 4, trang PDF 1."
+    },
+    "de": "Mỗi bạn lớp 8B ghi một cách đến trường thường dùng nhất. Hà thống kê xe đạp 35%, đi bộ 20%, xe buýt 30% và ba mẹ đưa 25%. Nhận xét nào đúng?",
+    "hinh": "",
+    "tu_khoa": [
+      "một cách đến trường",
+      "35%"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn nhóm lần lượt chiếm 35%, 20%, 30%, 25%.",
+      "hoi": "Bảng tỉ lệ có hợp lí không?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Mỗi bạn thuộc đúng một nhóm nên tổng phải là 100%. Bảng cho $35+20+30+25=110$ (%). Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Bảng hợp lí vì từng tỉ lệ đều dưới 100%.",
+      "Xe buýt bắt buộc phải chiếm tỉ lệ cao nhất.",
+      "Bốn nhóm phải chiếm tỉ lệ bằng nhau.",
+      "Tổng các tỉ lệ là 110% nên bảng chưa hợp lí."
+    ],
+    "giai_thich": "Mỗi bạn thuộc đúng một nhóm nên tổng phải là 100%. Bảng cho $35+20+30+25=110$ (%)."
+  },
+  {
+    "id": "L8-TN4-01",
+    "slot": "L8-TN4",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 4. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6."
+    },
+    "de": "Để biểu diễn tỉ lệ phần trăm số học sinh yêu thích mỗi loại trái cây so với tổng số học sinh của lớp 8B, loại biểu đồ thích hợp nhất là:",
+    "hinh": "",
+    "tu_khoa": [
+      "tỉ lệ phần trăm",
+      "so với tổng số"
+    ],
+    "cho_hoi": {
+      "cho": "Tỉ lệ học sinh yêu thích từng loại trái cây.",
+      "hoi": "Chọn biểu đồ thể hiện cơ cấu của lớp."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Mỗi loại trái cây chiếm một phần của tổng thể. Biểu đồ hình quạt tròn biểu diễn mỗi phần bằng một hình quạt. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "biểu đồ hình quạt tròn.",
+      "biểu đồ đoạn thẳng.",
+      "biểu đồ cột kép.",
+      "biểu đồ tranh."
+    ],
+    "giai_thich": "Mỗi loại trái cây chiếm một phần của tổng thể. Biểu đồ hình quạt tròn biểu diễn mỗi phần bằng một hình quạt."
+  },
+  {
+    "id": "L8-TN4-02",
+    "slot": "L8-TN4",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 4. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6. Bài song sinh, đổi tình huống hoặc số liệu."
+    },
+    "de": "Thư viện chia 600 quyển sách thành ba nhóm: truyện, sách khoa học và sách tham khảo. Để thể hiện tỉ lệ phần trăm của từng nhóm trong toàn bộ số sách, nên dùng biểu đồ nào?",
+    "hinh": "",
+    "tu_khoa": [
+      "tỉ lệ phần trăm",
+      "từng nhóm"
+    ],
+    "cho_hoi": {
+      "cho": "Có ba nhóm sách trong cùng một thư viện.",
+      "hoi": "Biểu đồ nào thể hiện cơ cấu số sách?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cả hình tròn biểu thị 100% số sách, mỗi hình quạt biểu thị tỉ lệ của một nhóm. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Biểu đồ đoạn thẳng.",
+      "Biểu đồ hình quạt tròn.",
+      "Biểu đồ cột kép.",
+      "Biểu đồ tranh."
+    ],
+    "giai_thich": "Cả hình tròn biểu thị 100% số sách, mỗi hình quạt biểu thị tỉ lệ của một nhóm."
+  },
+  {
+    "id": "L8-TN4-03",
+    "slot": "L8-TN4",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 1, trang PDF 1."
+    },
+    "de": "Để biểu diễn sự thay đổi nhiệt độ của một thành phố theo các giờ trong ngày, nên dùng:",
+    "hinh": "",
+    "tu_khoa": [
+      "sự thay đổi nhiệt độ",
+      "các giờ"
+    ],
+    "cho_hoi": {
+      "cho": "Nhiệt độ ghi theo giờ.",
+      "hoi": "Nên dùng biểu đồ nào để thấy sự thay đổi?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Biểu đồ đoạn thẳng nối các điểm nhiệt độ theo thứ tự thời gian nên cho thấy nhiệt độ tăng hay giảm. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "biểu đồ cột.",
+      "biểu đồ tranh.",
+      "biểu đồ hình quạt tròn.",
+      "biểu đồ đoạn thẳng."
+    ],
+    "giai_thich": "Biểu đồ đoạn thẳng nối các điểm nhiệt độ theo thứ tự thời gian nên cho thấy nhiệt độ tăng hay giảm."
+  },
+  {
+    "id": "L8-TN4-04",
+    "slot": "L8-TN4",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 2, trang PDF 1."
+    },
+    "de": "Để so sánh số học sinh nam và số học sinh nữ của bốn lớp khối 8, nên dùng:",
+    "hinh": "",
+    "tu_khoa": [
+      "so sánh",
+      "nam và số học sinh nữ"
+    ],
+    "cho_hoi": {
+      "cho": "Có hai dãy số liệu nam và nữ ở bốn lớp.",
+      "hoi": "Nên dùng biểu đồ nào để so sánh?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Biểu đồ cột kép đặt hai cột nam và nữ cạnh nhau ở từng lớp nên dễ so sánh. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "biểu đồ hình quạt tròn.",
+      "biểu đồ tranh.",
+      "biểu đồ cột kép.",
+      "biểu đồ đoạn thẳng."
+    ],
+    "giai_thich": "Biểu đồ cột kép đặt hai cột nam và nữ cạnh nhau ở từng lớp nên dễ so sánh."
+  },
+  {
+    "id": "L8-TN4-05",
+    "slot": "L8-TN4",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 3 – Trắc nghiệm, Câu 4, trang PDF 9."
+    },
+    "de": "Để biểu diễn sự thay đổi số dân của một xã từ năm 2020 đến năm 2025, nên dùng:",
+    "hinh": "",
+    "tu_khoa": [
+      "sự thay đổi số dân"
+    ],
+    "cho_hoi": {
+      "cho": "Số dân của một xã qua các năm.",
+      "hoi": "Biểu đồ nào cho thấy xu hướng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Nối các điểm biểu diễn số dân theo thứ tự năm trên biểu đồ đoạn thẳng sẽ cho thấy xu hướng thay đổi. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "biểu đồ đoạn thẳng.",
+      "biểu đồ tranh.",
+      "biểu đồ hình quạt tròn.",
+      "biểu đồ cột kép."
+    ],
+    "giai_thich": "Nối các điểm biểu diễn số dân theo thứ tự năm trên biểu đồ đoạn thẳng sẽ cho thấy xu hướng thay đổi."
+  },
+  {
+    "id": "L8-TN4-06",
+    "slot": "L8-TN4",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 5, trang PDF 1–2. Đổi yêu cầu sang chọn biểu đồ."
+    },
+    "de": "Lớp 8C muốn dùng chiều cao của các cột để so sánh số học sinh đạt điểm 10 giữa bốn tổ. Mỗi tổ có một số liệu. Nên dùng loại biểu đồ nào?",
+    "hinh": "",
+    "tu_khoa": [
+      "so sánh",
+      "Mỗi tổ có một số liệu"
+    ],
+    "cho_hoi": {
+      "cho": "Mỗi tổ có một số liệu về số học sinh đạt điểm 10.",
+      "hoi": "Loại biểu đồ nào dùng một cột cho mỗi tổ?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Mỗi tổ chỉ có một số liệu. Trên biểu đồ cột đơn, chiều cao của mỗi cột biểu thị số học sinh đạt điểm 10 của tổ đó. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Biểu đồ đoạn thẳng.",
+      "Biểu đồ cột đơn.",
+      "Biểu đồ cột kép.",
+      "Biểu đồ hình quạt tròn."
+    ],
+    "giai_thich": "Mỗi tổ chỉ có một số liệu. Trên biểu đồ cột đơn, chiều cao của mỗi cột biểu thị số học sinh đạt điểm 10 của tổ đó."
+  },
+  {
+    "id": "L8-TN5-01",
+    "slot": "L8-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 5. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6."
+    },
+    "de": "Biểu đồ tranh cho biết số sách quyên góp của bốn tổ lớp 8A. Tổng số sách bốn tổ quyên góp được là bao nhiêu?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 183\" role=\"img\" aria-label=\"Biểu đồ tranh\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Biểu đồ tranh</title><text x=\"12\" y=\"27\" text-anchor=\"start\">Tổ 1</text><circle cx=\"94\" cy=\"22\" r=\"9\"/><circle cx=\"121\" cy=\"22\" r=\"9\"/><circle cx=\"148\" cy=\"22\" r=\"9\"/><circle cx=\"175\" cy=\"22\" r=\"9\"/><circle cx=\"202\" cy=\"22\" r=\"9\"/><text x=\"12\" y=\"59\" text-anchor=\"start\">Tổ 2</text><circle cx=\"94\" cy=\"54\" r=\"9\"/><circle cx=\"121\" cy=\"54\" r=\"9\"/><circle cx=\"148\" cy=\"54\" r=\"9\"/><path d=\"M175,45 a9,9 0 0 0 0,18 Z\"/><text x=\"12\" y=\"91\" text-anchor=\"start\">Tổ 3</text><circle cx=\"94\" cy=\"86\" r=\"9\"/><circle cx=\"121\" cy=\"86\" r=\"9\"/><circle cx=\"148\" cy=\"86\" r=\"9\"/><circle cx=\"175\" cy=\"86\" r=\"9\"/><text x=\"12\" y=\"123\" text-anchor=\"start\">Tổ 4</text><circle cx=\"94\" cy=\"118\" r=\"9\"/><circle cx=\"121\" cy=\"118\" r=\"9\"/><circle cx=\"148\" cy=\"118\" r=\"9\"/><circle cx=\"175\" cy=\"118\" r=\"9\"/><circle cx=\"202\" cy=\"118\" r=\"9\"/><circle cx=\"229\" cy=\"118\" r=\"9\"/><circle cx=\"21\" cy=\"163\" r=\"9\"/><text x=\"40\" y=\"168\" text-anchor=\"start\">Mỗi biểu tượng = 10 quyển</text></svg>",
+    "tu_khoa": [
+      "Tổng số sách",
+      "bốn tổ"
+    ],
+    "cho_hoi": {
+      "cho": "Số sách của bốn tổ được biểu diễn bằng biểu tượng.",
+      "hoi": "Cả bốn tổ quyên góp bao nhiêu quyển?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Bốn tổ có số sách lần lượt là 50, 35, 40 và 60 quyển vì nửa biểu tượng ứng với 5 quyển. Tổng số sách là $50+35+40+60=185$ quyển. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "180 quyển",
+      "185 quyển",
+      "18,5 quyển",
+      "190 quyển"
+    ],
+    "giai_thich": "Bốn tổ có số sách lần lượt là 50, 35, 40 và 60 quyển vì nửa biểu tượng ứng với 5 quyển. Tổng số sách là $50+35+40+60=185$ quyển."
+  },
+  {
+    "id": "L8-TN5-02",
+    "slot": "L8-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 5. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6. Bài song sinh, đổi tình huống hoặc số liệu."
+    },
+    "de": "Biểu đồ tranh cho biết số vở bốn tổ lớp 8B quyên góp được. Cả bốn tổ quyên góp được bao nhiêu quyển vở?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 183\" role=\"img\" aria-label=\"Biểu đồ tranh\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Biểu đồ tranh</title><text x=\"12\" y=\"27\" text-anchor=\"start\">Tổ 1</text><circle cx=\"94\" cy=\"22\" r=\"9\"/><circle cx=\"121\" cy=\"22\" r=\"9\"/><circle cx=\"148\" cy=\"22\" r=\"9\"/><text x=\"12\" y=\"59\" text-anchor=\"start\">Tổ 2</text><circle cx=\"94\" cy=\"54\" r=\"9\"/><circle cx=\"121\" cy=\"54\" r=\"9\"/><circle cx=\"148\" cy=\"54\" r=\"9\"/><circle cx=\"175\" cy=\"54\" r=\"9\"/><path d=\"M202,45 a9,9 0 0 0 0,18 Z\"/><text x=\"12\" y=\"91\" text-anchor=\"start\">Tổ 3</text><circle cx=\"94\" cy=\"86\" r=\"9\"/><circle cx=\"121\" cy=\"86\" r=\"9\"/><text x=\"12\" y=\"123\" text-anchor=\"start\">Tổ 4</text><circle cx=\"94\" cy=\"118\" r=\"9\"/><circle cx=\"121\" cy=\"118\" r=\"9\"/><circle cx=\"148\" cy=\"118\" r=\"9\"/><circle cx=\"175\" cy=\"118\" r=\"9\"/><circle cx=\"202\" cy=\"118\" r=\"9\"/><circle cx=\"21\" cy=\"163\" r=\"9\"/><text x=\"40\" y=\"168\" text-anchor=\"start\">Mỗi biểu tượng = 8 quyển</text></svg>",
+    "tu_khoa": [
+      "Cả bốn tổ",
+      "quyên góp"
+    ],
+    "cho_hoi": {
+      "cho": "Số vở bốn tổ được biểu diễn theo cùng một quy ước.",
+      "hoi": "Tính tổng số vở."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Có 14 biểu tượng nguyên và nửa biểu tượng. Tổng số vở là $14\\times8+4=116$ quyển. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "112 quyển",
+      "120 quyển",
+      "116 quyển",
+      "104 quyển"
+    ],
+    "giai_thich": "Có 14 biểu tượng nguyên và nửa biểu tượng. Tổng số vở là $14\\times8+4=116$ quyển."
+  },
+  {
+    "id": "L8-TN5-03",
+    "slot": "L8-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 3, trang PDF 1."
+    },
+    "de": "Biểu đồ tranh cho biết số học sinh hai lớp tham gia câu lạc bộ Toán. Lớp 8B có bao nhiêu học sinh tham gia?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 119\" role=\"img\" aria-label=\"Biểu đồ tranh\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Biểu đồ tranh</title><text x=\"12\" y=\"27\" text-anchor=\"start\">8A</text><circle cx=\"94\" cy=\"22\" r=\"9\"/><circle cx=\"121\" cy=\"22\" r=\"9\"/><circle cx=\"148\" cy=\"22\" r=\"9\"/><circle cx=\"175\" cy=\"22\" r=\"9\"/><circle cx=\"202\" cy=\"22\" r=\"9\"/><text x=\"12\" y=\"59\" text-anchor=\"start\">8B</text><circle cx=\"94\" cy=\"54\" r=\"9\"/><circle cx=\"121\" cy=\"54\" r=\"9\"/><circle cx=\"148\" cy=\"54\" r=\"9\"/><circle cx=\"175\" cy=\"54\" r=\"9\"/><path d=\"M202,45 a9,9 0 0 0 0,18 Z\"/><circle cx=\"21\" cy=\"99\" r=\"9\"/><text x=\"40\" y=\"104\" text-anchor=\"start\">Mỗi biểu tượng = 4 học sinh</text></svg>",
+    "tu_khoa": [
+      "Lớp 8B",
+      "tham gia"
+    ],
+    "cho_hoi": {
+      "cho": "Biểu đồ có hai hàng 8A và 8B.",
+      "hoi": "Tính số học sinh ở hàng 8B."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hàng 8B có 4 biểu tượng nguyên và nửa biểu tượng, ứng với $4\\times4+2=18$ học sinh. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "18 học sinh",
+      "16 học sinh",
+      "20 học sinh",
+      "4,5 học sinh"
+    ],
+    "giai_thich": "Hàng 8B có 4 biểu tượng nguyên và nửa biểu tượng, ứng với $4\\times4+2=18$ học sinh."
+  },
+  {
+    "id": "L8-TN5-04",
+    "slot": "L8-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 2 – Trắc nghiệm, Câu 4, trang PDF 8."
+    },
+    "de": "Biểu đồ tranh biểu diễn số học sinh lớp 8A. Hàng của lớp 8A ứng với bao nhiêu học sinh?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 87\" role=\"img\" aria-label=\"Biểu đồ tranh\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Biểu đồ tranh</title><text x=\"12\" y=\"27\" text-anchor=\"start\">8A</text><circle cx=\"94\" cy=\"22\" r=\"9\"/><circle cx=\"121\" cy=\"22\" r=\"9\"/><circle cx=\"148\" cy=\"22\" r=\"9\"/><circle cx=\"175\" cy=\"22\" r=\"9\"/><circle cx=\"202\" cy=\"22\" r=\"9\"/><path d=\"M229,13 a9,9 0 0 0 0,18 Z\"/><circle cx=\"21\" cy=\"67\" r=\"9\"/><text x=\"40\" y=\"72\" text-anchor=\"start\">Mỗi biểu tượng = 6 học sinh</text></svg>",
+    "tu_khoa": [
+      "Hàng của lớp 8A"
+    ],
+    "cho_hoi": {
+      "cho": "Mỗi biểu tượng nguyên ứng với 6 học sinh.",
+      "hoi": "Đọc số học sinh lớp 8A."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Năm biểu tượng nguyên ứng với 30 học sinh, nửa biểu tượng ứng với 3 học sinh. Lớp có $30+3=33$ học sinh. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "30 học sinh",
+      "36 học sinh",
+      "5,5 học sinh",
+      "33 học sinh"
+    ],
+    "giai_thich": "Năm biểu tượng nguyên ứng với 30 học sinh, nửa biểu tượng ứng với 3 học sinh. Lớp có $30+3=33$ học sinh."
+  },
+  {
+    "id": "L8-TN5-05",
+    "slot": "L8-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 4, trang PDF 1. Chuyển sang đọc số sản phẩm từ số biểu tượng, chia thành ba ca."
+    },
+    "de": "Biểu đồ tranh ghi số sản phẩm làm được trong ba ca. Ca chiều làm nhiều hơn ca sáng bao nhiêu sản phẩm?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 151\" role=\"img\" aria-label=\"Biểu đồ tranh\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Biểu đồ tranh</title><text x=\"12\" y=\"27\" text-anchor=\"start\">Sáng</text><circle cx=\"94\" cy=\"22\" r=\"9\"/><circle cx=\"121\" cy=\"22\" r=\"9\"/><circle cx=\"148\" cy=\"22\" r=\"9\"/><circle cx=\"175\" cy=\"22\" r=\"9\"/><text x=\"12\" y=\"59\" text-anchor=\"start\">Chiều</text><circle cx=\"94\" cy=\"54\" r=\"9\"/><circle cx=\"121\" cy=\"54\" r=\"9\"/><circle cx=\"148\" cy=\"54\" r=\"9\"/><circle cx=\"175\" cy=\"54\" r=\"9\"/><circle cx=\"202\" cy=\"54\" r=\"9\"/><circle cx=\"229\" cy=\"54\" r=\"9\"/><text x=\"12\" y=\"91\" text-anchor=\"start\">Tối</text><circle cx=\"94\" cy=\"86\" r=\"9\"/><circle cx=\"121\" cy=\"86\" r=\"9\"/><circle cx=\"148\" cy=\"86\" r=\"9\"/><circle cx=\"175\" cy=\"86\" r=\"9\"/><circle cx=\"202\" cy=\"86\" r=\"9\"/><circle cx=\"21\" cy=\"131\" r=\"9\"/><text x=\"40\" y=\"136\" text-anchor=\"start\">Mỗi biểu tượng = 5 sản phẩm</text></svg>",
+    "tu_khoa": [
+      "Ca chiều",
+      "nhiều hơn ca sáng"
+    ],
+    "cho_hoi": {
+      "cho": "Biểu đồ cho số sản phẩm của từng ca.",
+      "hoi": "Tìm chênh lệch giữa ca chiều và ca sáng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Ca chiều nhiều hơn ca sáng $6-4=2$ biểu tượng, ứng với $2\\times5=10$ sản phẩm. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "2 sản phẩm",
+      "20 sản phẩm",
+      "10 sản phẩm",
+      "30 sản phẩm"
+    ],
+    "giai_thich": "Ca chiều nhiều hơn ca sáng $6-4=2$ biểu tượng, ứng với $2\\times5=10$ sản phẩm."
+  },
+  {
+    "id": "L8-TN5-06",
+    "slot": "L8-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 1 – Trắc nghiệm, Câu 5, trang PDF 7. Chuyển biểu đồ cột sang biểu đồ tranh và hỏi tổng hai tổ."
+    },
+    "de": "Biểu đồ tranh cho biết số học sinh đạt điểm 10 của bốn tổ. Tổ 1 và tổ 4 có tất cả bao nhiêu học sinh đạt điểm 10?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 183\" role=\"img\" aria-label=\"Biểu đồ tranh\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Biểu đồ tranh</title><text x=\"12\" y=\"27\" text-anchor=\"start\">Tổ 1</text><circle cx=\"94\" cy=\"22\" r=\"9\"/><circle cx=\"121\" cy=\"22\" r=\"9\"/><path d=\"M148,13 a9,9 0 0 0 0,18 Z\"/><text x=\"12\" y=\"59\" text-anchor=\"start\">Tổ 2</text><circle cx=\"94\" cy=\"54\" r=\"9\"/><circle cx=\"121\" cy=\"54\" r=\"9\"/><circle cx=\"148\" cy=\"54\" r=\"9\"/><circle cx=\"175\" cy=\"54\" r=\"9\"/><text x=\"12\" y=\"91\" text-anchor=\"start\">Tổ 3</text><circle cx=\"94\" cy=\"86\" r=\"9\"/><circle cx=\"121\" cy=\"86\" r=\"9\"/><circle cx=\"148\" cy=\"86\" r=\"9\"/><text x=\"12\" y=\"123\" text-anchor=\"start\">Tổ 4</text><circle cx=\"94\" cy=\"118\" r=\"9\"/><path d=\"M121,109 a9,9 0 0 0 0,18 Z\"/><circle cx=\"21\" cy=\"163\" r=\"9\"/><text x=\"40\" y=\"168\" text-anchor=\"start\">Mỗi biểu tượng = 2 học sinh</text></svg>",
+    "tu_khoa": [
+      "Tổ 1 và tổ 4",
+      "tất cả"
+    ],
+    "cho_hoi": {
+      "cho": "Mỗi biểu tượng nguyên ứng với hai học sinh.",
+      "hoi": "Tính tổng số học sinh đạt điểm 10 của tổ 1 và tổ 4."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Tổ 1 có 5 học sinh, tổ 4 có 3 học sinh đạt điểm 10. Hai tổ có $5+3=8$ học sinh đạt điểm 10. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "8 học sinh",
+      "4 học sinh",
+      "6 học sinh",
+      "11 học sinh"
+    ],
+    "giai_thich": "Tổ 1 có 5 học sinh, tổ 4 có 3 học sinh đạt điểm 10. Hai tổ có $5+3=8$ học sinh đạt điểm 10."
+  },
+  {
+    "id": "L8-TN6-01",
+    "slot": "L8-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 6. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6."
+    },
+    "de": "Biểu đồ đoạn thẳng cho biết số lượt khách tham quan bảo tàng trong 6 tháng đầu năm. Số lượt khách tăng nhiều nhất trong khoảng thời gian nào?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 242\" role=\"img\" aria-label=\"Nghìn lượt theo tháng\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Nghìn lượt theo tháng</title><text x=\"7\" y=\"18\" text-anchor=\"start\">Nghìn lượt</text><path d=\"M40 190.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"195.0\" text-anchor=\"end\">0</text><path d=\"M40 161.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"166.0\" text-anchor=\"end\">50</text><path d=\"M40 132.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"137.0\" text-anchor=\"end\">100</text><path d=\"M40 103.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"108.0\" text-anchor=\"end\">150</text><path d=\"M40 74.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"79.0\" text-anchor=\"end\">200</text><path d=\"M40 45.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50.0\" text-anchor=\"end\">250</text><path d=\"M40 28 V190 H405\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"65.0,120.4 128.0,103.0 191.0,108.8 254.0,85.6 317.0,68.2 380.0,74.0\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"65.0\" cy=\"120.4\" r=\"3.5\"/><text x=\"65.0\" y=\"113.4\" text-anchor=\"middle\">120</text><text x=\"65.0\" y=\"210\" text-anchor=\"middle\">1</text><circle cx=\"128.0\" cy=\"103.0\" r=\"3.5\"/><text x=\"128.0\" y=\"96.0\" text-anchor=\"middle\">150</text><text x=\"128.0\" y=\"210\" text-anchor=\"middle\">2</text><circle cx=\"191.0\" cy=\"108.8\" r=\"3.5\"/><text x=\"191.0\" y=\"101.8\" text-anchor=\"middle\">140</text><text x=\"191.0\" y=\"210\" text-anchor=\"middle\">3</text><circle cx=\"254.0\" cy=\"85.6\" r=\"3.5\"/><text x=\"254.0\" y=\"78.6\" text-anchor=\"middle\">180</text><text x=\"254.0\" y=\"210\" text-anchor=\"middle\">4</text><circle cx=\"317.0\" cy=\"68.2\" r=\"3.5\"/><text x=\"317.0\" y=\"61.2\" text-anchor=\"middle\">210</text><text x=\"317.0\" y=\"210\" text-anchor=\"middle\">5</text><circle cx=\"380.0\" cy=\"74.0\" r=\"3.5\"/><text x=\"380.0\" y=\"67.0\" text-anchor=\"middle\">200</text><text x=\"380.0\" y=\"210\" text-anchor=\"middle\">6</text><text x=\"216\" y=\"234\" text-anchor=\"middle\">Tháng</text></svg>",
+    "tu_khoa": [
+      "tăng nhiều nhất",
+      "6 tháng đầu năm"
+    ],
+    "cho_hoi": {
+      "cho": "Số lượt khách được ghi theo tháng, đơn vị nghìn lượt.",
+      "hoi": "Xác định hai tháng liên tiếp có mức tăng lớn nhất."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Từ tháng 3 đến tháng 4, số lượt khách tăng $180-140=40$ nghìn lượt. Hai lần tăng còn lại đều là 30 nghìn lượt. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Từ tháng 1 đến tháng 2.",
+      "Từ tháng 2 đến tháng 3.",
+      "Từ tháng 4 đến tháng 5.",
+      "Từ tháng 3 đến tháng 4."
+    ],
+    "giai_thich": "Từ tháng 3 đến tháng 4, số lượt khách tăng $180-140=40$ nghìn lượt. Hai lần tăng còn lại đều là 30 nghìn lượt."
+  },
+  {
+    "id": "L8-TN6-02",
+    "slot": "L8-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 8, THCS Nguyễn An Khương (2026–2027)",
+      "vi_tri": "Phần 1, Câu 6. Bản in đối chiếu: OnTap_CK1_Toan8_2026-2027.pdf, Phần luyện đề minh họa, trang 6. Bài song sinh, đổi tình huống hoặc số liệu."
+    },
+    "de": "Biểu đồ đoạn thẳng cho biết số lượt bạn đọc đến thư viện trong sáu tháng. Giữa hai tháng liên tiếp nào số lượt bạn đọc tăng nhiều nhất?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 242\" role=\"img\" aria-label=\"Số lượt theo tháng\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Số lượt theo tháng</title><text x=\"7\" y=\"18\" text-anchor=\"start\">Số lượt</text><path d=\"M40 190.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"195.0\" text-anchor=\"end\">0</text><path d=\"M40 161.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"166.0\" text-anchor=\"end\">30</text><path d=\"M40 132.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"137.0\" text-anchor=\"end\">60</text><path d=\"M40 103.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"108.0\" text-anchor=\"end\">90</text><path d=\"M40 74.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"79.0\" text-anchor=\"end\">120</text><path d=\"M40 45.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50.0\" text-anchor=\"end\">150</text><path d=\"M40 28 V190 H405\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"65.0,112.66666666666667 128.0,98.16666666666667 191.0,103.0 254.0,88.5 317.0,59.5 380.0,74.0\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"65.0\" cy=\"112.66666666666667\" r=\"3.5\"/><text x=\"65.0\" y=\"105.66666666666667\" text-anchor=\"middle\">80</text><text x=\"65.0\" y=\"210\" text-anchor=\"middle\">1</text><circle cx=\"128.0\" cy=\"98.16666666666667\" r=\"3.5\"/><text x=\"128.0\" y=\"91.16666666666667\" text-anchor=\"middle\">95</text><text x=\"128.0\" y=\"210\" text-anchor=\"middle\">2</text><circle cx=\"191.0\" cy=\"103.0\" r=\"3.5\"/><text x=\"191.0\" y=\"96.0\" text-anchor=\"middle\">90</text><text x=\"191.0\" y=\"210\" text-anchor=\"middle\">3</text><circle cx=\"254.0\" cy=\"88.5\" r=\"3.5\"/><text x=\"254.0\" y=\"81.5\" text-anchor=\"middle\">105</text><text x=\"254.0\" y=\"210\" text-anchor=\"middle\">4</text><circle cx=\"317.0\" cy=\"59.5\" r=\"3.5\"/><text x=\"317.0\" y=\"52.5\" text-anchor=\"middle\">135</text><text x=\"317.0\" y=\"210\" text-anchor=\"middle\">5</text><circle cx=\"380.0\" cy=\"74.0\" r=\"3.5\"/><text x=\"380.0\" y=\"67.0\" text-anchor=\"middle\">120</text><text x=\"380.0\" y=\"210\" text-anchor=\"middle\">6</text><text x=\"216\" y=\"234\" text-anchor=\"middle\">Tháng</text></svg>",
+    "tu_khoa": [
+      "hai tháng liên tiếp",
+      "tăng nhiều nhất"
+    ],
+    "cho_hoi": {
+      "cho": "Biểu đồ ghi số lượt bạn đọc từng tháng.",
+      "hoi": "Xác định khoảng có mức tăng lớn nhất."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Từ tháng 4 đến tháng 5, số lượt tăng $135-105=30$. Hai lần tăng khác chỉ tăng 15 lượt. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "Từ tháng 4 đến tháng 5.",
+      "Từ tháng 1 đến tháng 2.",
+      "Từ tháng 3 đến tháng 4.",
+      "Từ tháng 5 đến tháng 6."
+    ],
+    "giai_thich": "Từ tháng 4 đến tháng 5, số lượt tăng $135-105=30$. Hai lần tăng khác chỉ tăng 15 lượt."
+  },
+  {
+    "id": "L8-TN6-03",
+    "slot": "L8-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 5, trang PDF 1–2."
+    },
+    "de": "Biểu đồ cột cho biết số học sinh đạt điểm 10 môn Toán của bốn tổ lớp 8C. Cả lớp có bao nhiêu học sinh đạt điểm 10?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 242\" role=\"img\" aria-label=\"Số học sinh theo tổ\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Số học sinh theo tổ</title><text x=\"7\" y=\"18\" text-anchor=\"start\">Số học sinh</text><path d=\"M40 190.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"195.0\" text-anchor=\"end\">0</text><path d=\"M40 161.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"166.0\" text-anchor=\"end\">2</text><path d=\"M40 132.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"137.0\" text-anchor=\"end\">4</text><path d=\"M40 103.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"108.0\" text-anchor=\"end\">6</text><path d=\"M40 74.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"79.0\" text-anchor=\"end\">8</text><path d=\"M40 45.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50.0\" text-anchor=\"end\">10</text><path d=\"M40 28 V190 H405\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"52.0\" y=\"103.0\" width=\"26\" height=\"87.0\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"65.0\" y=\"96.0\" text-anchor=\"middle\">6</text><text x=\"65.0\" y=\"210\" text-anchor=\"middle\">Tổ 1</text><rect x=\"157.0\" y=\"59.5\" width=\"26\" height=\"130.5\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"170.0\" y=\"52.5\" text-anchor=\"middle\">9</text><text x=\"170.0\" y=\"210\" text-anchor=\"middle\">Tổ 2</text><rect x=\"262.0\" y=\"132.0\" width=\"26\" height=\"58.0\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"275.0\" y=\"125.0\" text-anchor=\"middle\">4</text><text x=\"275.0\" y=\"210\" text-anchor=\"middle\">Tổ 3</text><rect x=\"367.0\" y=\"88.5\" width=\"26\" height=\"101.5\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"380.0\" y=\"81.5\" text-anchor=\"middle\">7</text><text x=\"380.0\" y=\"210\" text-anchor=\"middle\">Tổ 4</text><text x=\"216\" y=\"234\" text-anchor=\"middle\">Tổ</text></svg>",
+    "tu_khoa": [
+      "Cả lớp",
+      "đạt điểm 10"
+    ],
+    "cho_hoi": {
+      "cho": "Có bốn cột ứng với bốn tổ.",
+      "hoi": "Tính tổng số học sinh đạt điểm 10."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cộng số học sinh của bốn tổ, ta được $6+9+4+7=26$ học sinh. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "24 học sinh.",
+      "9 học sinh.",
+      "26 học sinh.",
+      "4 học sinh."
+    ],
+    "giai_thich": "Cộng số học sinh của bốn tổ, ta được $6+9+4+7=26$ học sinh."
+  },
+  {
+    "id": "L8-TN6-04",
+    "slot": "L8-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Phần I – Dạng 2, Câu 6, trang PDF 2."
+    },
+    "de": "Biểu đồ đoạn thẳng cho biết doanh thu một cửa hàng trong năm tháng. Tháng nào doanh thu giảm so với tháng liền trước?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 242\" role=\"img\" aria-label=\"Triệu đồng theo tháng\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Triệu đồng theo tháng</title><text x=\"7\" y=\"18\" text-anchor=\"start\">Triệu đồng</text><path d=\"M40 190.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"195.0\" text-anchor=\"end\">0</text><path d=\"M40 165.83333333333334 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"170.83333333333334\" text-anchor=\"end\">10</text><path d=\"M40 141.66666666666666 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"146.66666666666666\" text-anchor=\"end\">20</text><path d=\"M40 117.5 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"122.5\" text-anchor=\"end\">30</text><path d=\"M40 93.33333333333333 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"98.33333333333333\" text-anchor=\"end\">40</text><path d=\"M40 69.16666666666667 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"74.16666666666667\" text-anchor=\"end\">50</text><path d=\"M40 45.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50.0\" text-anchor=\"end\">60</text><path d=\"M40 28 V190 H405\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"65.0,93.33333333333333 143.75,81.25 222.5,88.5 301.25,69.16666666666667 380.0,57.08333333333334\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"65.0\" cy=\"93.33333333333333\" r=\"3.5\"/><text x=\"65.0\" y=\"86.33333333333333\" text-anchor=\"middle\">40</text><text x=\"65.0\" y=\"210\" text-anchor=\"middle\">1</text><circle cx=\"143.75\" cy=\"81.25\" r=\"3.5\"/><text x=\"143.75\" y=\"74.25\" text-anchor=\"middle\">45</text><text x=\"143.75\" y=\"210\" text-anchor=\"middle\">2</text><circle cx=\"222.5\" cy=\"88.5\" r=\"3.5\"/><text x=\"222.5\" y=\"81.5\" text-anchor=\"middle\">42</text><text x=\"222.5\" y=\"210\" text-anchor=\"middle\">3</text><circle cx=\"301.25\" cy=\"69.16666666666667\" r=\"3.5\"/><text x=\"301.25\" y=\"62.16666666666667\" text-anchor=\"middle\">50</text><text x=\"301.25\" y=\"210\" text-anchor=\"middle\">4</text><circle cx=\"380.0\" cy=\"57.08333333333334\" r=\"3.5\"/><text x=\"380.0\" y=\"50.08333333333334\" text-anchor=\"middle\">55</text><text x=\"380.0\" y=\"210\" text-anchor=\"middle\">5</text><text x=\"216\" y=\"234\" text-anchor=\"middle\">Tháng</text></svg>",
+    "tu_khoa": [
+      "doanh thu giảm",
+      "tháng liền trước"
+    ],
+    "cho_hoi": {
+      "cho": "Doanh thu được ghi theo tháng, đơn vị triệu đồng.",
+      "hoi": "Xác định tháng có doanh thu giảm."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Doanh thu giảm từ 45 triệu đồng ở tháng 2 xuống 42 triệu đồng ở tháng 3. Các đoạn còn lại đều đi lên. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Tháng 2.",
+      "Tháng 4.",
+      "Tháng 5.",
+      "Tháng 3."
+    ],
+    "giai_thich": "Doanh thu giảm từ 45 triệu đồng ở tháng 2 xuống 42 triệu đồng ở tháng 3. Các đoạn còn lại đều đi lên."
+  },
+  {
+    "id": "L8-TN6-05",
+    "slot": "L8-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Khảo sát ôn tập cuối HK I lần 1 – Toán 8",
+      "vi_tri": "Phần I, Câu 5, trang PDF 1."
+    },
+    "de": "Biểu đồ cột cho biết số sách bốn lớp quyên góp được. Lớp nào quyên góp nhiều sách nhất?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 242\" role=\"img\" aria-label=\"Số quyển sách theo lớp\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Số quyển sách theo lớp</title><text x=\"7\" y=\"18\" text-anchor=\"start\">Số quyển sách</text><path d=\"M40 190.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"195.0\" text-anchor=\"end\">0</text><path d=\"M40 165.83333333333334 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"170.83333333333334\" text-anchor=\"end\">10</text><path d=\"M40 141.66666666666666 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"146.66666666666666\" text-anchor=\"end\">20</text><path d=\"M40 117.5 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"122.5\" text-anchor=\"end\">30</text><path d=\"M40 93.33333333333333 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"98.33333333333333\" text-anchor=\"end\">40</text><path d=\"M40 69.16666666666667 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"74.16666666666667\" text-anchor=\"end\">50</text><path d=\"M40 45.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50.0\" text-anchor=\"end\">60</text><path d=\"M40 28 V190 H405\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"52.0\" y=\"81.25\" width=\"26\" height=\"108.75\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"65.0\" y=\"74.25\" text-anchor=\"middle\">45</text><text x=\"65.0\" y=\"210\" text-anchor=\"middle\">8A1</text><rect x=\"157.0\" y=\"98.16666666666667\" width=\"26\" height=\"91.83333333333333\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"170.0\" y=\"91.16666666666667\" text-anchor=\"middle\">38</text><text x=\"170.0\" y=\"210\" text-anchor=\"middle\">8A2</text><rect x=\"262.0\" y=\"45.0\" width=\"26\" height=\"145.0\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"275.0\" y=\"38.0\" text-anchor=\"middle\">60</text><text x=\"275.0\" y=\"210\" text-anchor=\"middle\">8A3</text><rect x=\"367.0\" y=\"64.33333333333333\" width=\"26\" height=\"125.66666666666667\" stroke=\"black\" stroke-width=\"1.5\" fill=\"#ccc\"/><text x=\"380.0\" y=\"57.33333333333333\" text-anchor=\"middle\">52</text><text x=\"380.0\" y=\"210\" text-anchor=\"middle\">8A4</text><text x=\"216\" y=\"234\" text-anchor=\"middle\">Lớp</text></svg>",
+    "tu_khoa": [
+      "Lớp nào",
+      "nhiều sách nhất"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn cột ứng với bốn lớp.",
+      "hoi": "Xác định lớp có số sách lớn nhất."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cột của lớp 8A3 cao nhất, ứng với 60 quyển sách. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "8A1.",
+      "8A3.",
+      "8A2.",
+      "8A4."
+    ],
+    "giai_thich": "Cột của lớp 8A3 cao nhất, ứng với 60 quyển sách."
+  },
+  {
+    "id": "L8-TN6-06",
+    "slot": "L8-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Ôn tập cuối học kì I – Toán 8 (2026–2027)",
+      "vi_tri": "Đề rèn luyện số 4 – Trắc nghiệm, Câu 6, trang PDF 10."
+    },
+    "de": "Biểu đồ đoạn thẳng cho biết số cây một trường trồng được qua các năm. Năm nào số cây không thay đổi so với năm trước?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 242\" role=\"img\" aria-label=\"Số cây theo năm\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"14\"><title>Số cây theo năm</title><text x=\"7\" y=\"18\" text-anchor=\"start\">Số cây</text><path d=\"M40 190.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"195.0\" text-anchor=\"end\">0</text><path d=\"M40 165.83333333333334 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"170.83333333333334\" text-anchor=\"end\">25</text><path d=\"M40 141.66666666666666 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"146.66666666666666\" text-anchor=\"end\">50</text><path d=\"M40 117.5 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"122.5\" text-anchor=\"end\">75</text><path d=\"M40 93.33333333333333 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"98.33333333333333\" text-anchor=\"end\">100</text><path d=\"M40 69.16666666666667 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"74.16666666666667\" text-anchor=\"end\">125</text><path d=\"M40 45.0 h-4\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50.0\" text-anchor=\"end\">150</text><path d=\"M40 28 V190 H405\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"65.0,93.33333333333333 143.75,83.66666666666667 222.5,69.16666666666667 301.25,69.16666666666667 380.0,54.66666666666666\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"65.0\" cy=\"93.33333333333333\" r=\"3.5\"/><text x=\"65.0\" y=\"86.33333333333333\" text-anchor=\"middle\">100</text><text x=\"65.0\" y=\"210\" text-anchor=\"middle\">2021</text><circle cx=\"143.75\" cy=\"83.66666666666667\" r=\"3.5\"/><text x=\"143.75\" y=\"76.66666666666667\" text-anchor=\"middle\">110</text><text x=\"143.75\" y=\"210\" text-anchor=\"middle\">2022</text><circle cx=\"222.5\" cy=\"69.16666666666667\" r=\"3.5\"/><text x=\"222.5\" y=\"62.16666666666667\" text-anchor=\"middle\">125</text><text x=\"222.5\" y=\"210\" text-anchor=\"middle\">2023</text><circle cx=\"301.25\" cy=\"69.16666666666667\" r=\"3.5\"/><text x=\"301.25\" y=\"62.16666666666667\" text-anchor=\"middle\">125</text><text x=\"301.25\" y=\"210\" text-anchor=\"middle\">2024</text><circle cx=\"380.0\" cy=\"54.66666666666666\" r=\"3.5\"/><text x=\"380.0\" y=\"47.66666666666666\" text-anchor=\"middle\">140</text><text x=\"380.0\" y=\"210\" text-anchor=\"middle\">2025</text><text x=\"216\" y=\"234\" text-anchor=\"middle\">Năm</text></svg>",
+    "tu_khoa": [
+      "không thay đổi",
+      "so với năm trước"
+    ],
+    "cho_hoi": {
+      "cho": "Biểu đồ ghi số cây từng năm từ 2021 đến 2025.",
+      "hoi": "Xác định năm có số cây bằng năm liền trước."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hai điểm của năm 2023 và 2024 cùng ở mức 125 cây. Vậy năm 2024 có số cây bằng năm trước. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai, bỏ trống hoặc chọn nhiều phương án: 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "2022.",
+      "2023.",
+      "2024.",
+      "2025."
+    ],
+    "giai_thich": "Hai điểm của năm 2023 và 2024 cùng ở mức 125 cây. Vậy năm 2024 có số cây bằng năm trước."
+  }
+]

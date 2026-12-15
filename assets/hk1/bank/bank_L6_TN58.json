@@ -1,0 +1,962 @@
+[
+  {
+    "id": "L6-TN5-01",
+    "slot": "L6-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 5, trang 1. Biên tập câu mẫu."
+    },
+    "de": "Mô tả nào luôn đúng về một trục đối xứng của hình chữ nhật?",
+    "hinh": "",
+    "tu_khoa": [
+      "trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Một hình chữ nhật.",
+      "hoi": "Mô tả nào luôn đúng về một trục đối xứng của hình chữ nhật?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Gấp theo đường thẳng qua trung điểm hai cạnh đối diện thì hai nửa hình chữ nhật chồng khít. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Đường thẳng chứa một cạnh.",
+      "Đường thẳng qua trung điểm hai cạnh bất kì.",
+      "Đường thẳng bất kì vuông góc với một cạnh.",
+      "Đường thẳng qua trung điểm hai cạnh đối diện."
+    ],
+    "giai_thich": "Gấp theo đường thẳng qua trung điểm hai cạnh đối diện thì hai nửa hình chữ nhật chồng khít."
+  },
+  {
+    "id": "L6-TN5-02",
+    "slot": "L6-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 5, trang 1. Câu song sinh, đổi hình và số đo."
+    },
+    "de": "Hình thoi có hai đường chéo dài 6 cm và 8 cm. Phát biểu nào đúng về trục đối xứng của hình?",
+    "hinh": "",
+    "tu_khoa": [
+      "hai đường chéo"
+    ],
+    "cho_hoi": {
+      "cho": "Hình thoi có hai đường chéo khác nhau.",
+      "hoi": "Hình thoi có hai đường chéo dài 6 cm và 8 cm. Phát biểu nào đúng về trục đối xứng của hình?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Mỗi đường chéo là đường trung trực của đường chéo kia. Gấp theo một đường chéo thì hai đỉnh còn lại trùng nhau. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "Mỗi đường thẳng chứa một đường chéo là một trục đối xứng.",
+      "Hình có bốn trục đối xứng.",
+      "Mỗi cạnh nằm trên một trục đối xứng.",
+      "Hình chỉ có một trục đối xứng."
+    ],
+    "giai_thich": "Mỗi đường chéo là đường trung trực của đường chéo kia. Gấp theo một đường chéo thì hai đỉnh còn lại trùng nhau."
+  },
+  {
+    "id": "L6-TN5-03",
+    "slot": "L6-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 83, trang PDF 9 (biên tập theo dạng)."
+    },
+    "de": "Phát biểu nào sai về trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "sai"
+    ],
+    "cho_hoi": {
+      "cho": "Hình thang cân, hình vuông, hình bình hành và tam giác đều.",
+      "hoi": "Phát biểu nào sai về trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Một hình bình hành có hai cạnh kề khác nhau và có một góc 60° không có trục đối xứng. Do đó phát biểu về mọi hình bình hành là sai. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "Hình thang cân có trục đối xứng.",
+      "Hình vuông có bốn trục đối xứng.",
+      "Mọi hình bình hành đều có trục đối xứng.",
+      "Tam giác đều có ba trục đối xứng."
+    ],
+    "giai_thich": "Một hình bình hành có hai cạnh kề khác nhau và có một góc 60° không có trục đối xứng. Do đó phát biểu về mọi hình bình hành là sai."
+  },
+  {
+    "id": "L6-TN5-04",
+    "slot": "L6-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 79, trang PDF 9 (biên tập theo dạng)."
+    },
+    "de": "Tam giác đều có bao nhiêu trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "bao nhiêu trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Một tam giác đều.",
+      "hoi": "Tam giác đều có bao nhiêu trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Mỗi đường thẳng qua một đỉnh và trung điểm cạnh đối diện là một trục đối xứng. Có ba đỉnh nên có ba trục như vậy. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Một.",
+      "Ba.",
+      "Sáu.",
+      "Hai."
+    ],
+    "giai_thich": "Mỗi đường thẳng qua một đỉnh và trung điểm cạnh đối diện là một trục đối xứng. Có ba đỉnh nên có ba trục như vậy."
+  },
+  {
+    "id": "L6-TN5-05",
+    "slot": "L6-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 73, trang PDF 8 (biên tập theo dạng)."
+    },
+    "de": "Một tấm bìa hình chữ nhật dài 8 cm, rộng 5 cm. Phát biểu nào đúng về số trục đối xứng của tấm bìa?",
+    "hinh": "",
+    "tu_khoa": [
+      "số trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Tấm bìa hình chữ nhật có hai cạnh kề khác nhau.",
+      "hoi": "Một tấm bìa hình chữ nhật dài 8 cm, rộng 5 cm. Phát biểu nào đúng về số trục đối xứng của tấm bìa?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hai đường thẳng nối trung điểm từng cặp cạnh đối diện là hai trục đối xứng. Vì chiều dài khác chiều rộng nên hai đường chéo không phải là trục đối xứng. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "Tấm bìa có hai trục.",
+      "Tấm bìa có bốn trục.",
+      "Tấm bìa có một trục.",
+      "Tấm bìa có tám trục."
+    ],
+    "giai_thich": "Hai đường thẳng nối trung điểm từng cặp cạnh đối diện là hai trục đối xứng. Vì chiều dài khác chiều rộng nên hai đường chéo không phải là trục đối xứng."
+  },
+  {
+    "id": "L6-TN5-06",
+    "slot": "L6-TN5",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 88, trang PDF 10 (biên tập theo dạng)."
+    },
+    "de": "Phát biểu nào đúng về trục đối xứng của lục giác đều?",
+    "hinh": "",
+    "tu_khoa": [
+      "lục giác đều"
+    ],
+    "cho_hoi": {
+      "cho": "Một lục giác đều.",
+      "hoi": "Phát biểu nào đúng về trục đối xứng của lục giác đều?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Có ba trục qua các cặp đỉnh đối diện và ba trục qua trung điểm các cặp cạnh đối diện, tổng cộng sáu trục. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "Hình chỉ có ba trục đi qua các đỉnh.",
+      "Mỗi cạnh nằm trên một trục đối xứng.",
+      "Hình có sáu trục đối xứng.",
+      "Mỗi đường thẳng đi qua tâm đều là trục đối xứng."
+    ],
+    "giai_thich": "Có ba trục qua các cặp đỉnh đối diện và ba trục qua trung điểm các cặp cạnh đối diện, tổng cộng sáu trục."
+  },
+  {
+    "id": "L6-TN6-01",
+    "slot": "L6-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 6, trang 1. Biên tập câu mẫu."
+    },
+    "de": "Điểm nào là tâm đối xứng của hình bình hành?",
+    "hinh": "",
+    "tu_khoa": [
+      "tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Một hình bình hành.",
+      "hoi": "Điểm nào là tâm đối xứng của hình bình hành?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hai đường chéo hình bình hành cắt nhau tại trung điểm mỗi đường. Quay nửa vòng quanh giao điểm đó, mỗi đỉnh đến đúng đỉnh đối diện. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "Một đỉnh.",
+      "Trung điểm của một cạnh.",
+      "Giao điểm của hai đường chéo.",
+      "Một điểm bất kì bên trong hình."
+    ],
+    "giai_thich": "Hai đường chéo hình bình hành cắt nhau tại trung điểm mỗi đường. Quay nửa vòng quanh giao điểm đó, mỗi đỉnh đến đúng đỉnh đối diện."
+  },
+  {
+    "id": "L6-TN6-02",
+    "slot": "L6-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 6, trang 1. Câu song sinh, thay hình bình hành bằng hình thoi."
+    },
+    "de": "Hình thoi $ABCD$ có hai đường chéo cắt nhau tại $O$. Điểm nào là tâm đối xứng của hình thoi?",
+    "hinh": "",
+    "tu_khoa": [
+      "tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Hai đường chéo của hình thoi cắt nhau tại $O$.",
+      "hoi": "Hình thoi $ABCD$ có hai đường chéo cắt nhau tại $O$. Điểm nào là tâm đối xứng của hình thoi?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Điểm $O$ là trung điểm của cả $AC$ và $BD$. Khi quay nửa vòng quanh $O$, hai cặp đỉnh đối diện đổi chỗ cho nhau. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "$A$.",
+      "$O$.",
+      "Trung điểm của $AB$.",
+      "Trung điểm của $BC$."
+    ],
+    "giai_thich": "Điểm $O$ là trung điểm của cả $AC$ và $BD$. Khi quay nửa vòng quanh $O$, hai cặp đỉnh đối diện đổi chỗ cho nhau."
+  },
+  {
+    "id": "L6-TN6-03",
+    "slot": "L6-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 109, trang PDF 11 (biên tập theo dạng)."
+    },
+    "de": "Phát biểu nào sai về tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "sai"
+    ],
+    "cho_hoi": {
+      "cho": "Lục giác đều, hình thoi, hình tròn và hình vuông.",
+      "hoi": "Phát biểu nào sai về tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Lục giác đều có một tâm đối xứng. Đó là điểm chung của ba đường chéo nối các cặp đỉnh đối diện. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "Lục giác đều có sáu tâm đối xứng.",
+      "Hình thoi có tâm đối xứng tại giao điểm hai đường chéo.",
+      "Tâm hình tròn là tâm đối xứng của hình tròn.",
+      "Hình vuông có tâm đối xứng tại giao điểm hai đường chéo."
+    ],
+    "giai_thich": "Lục giác đều có một tâm đối xứng. Đó là điểm chung của ba đường chéo nối các cặp đỉnh đối diện."
+  },
+  {
+    "id": "L6-TN6-04",
+    "slot": "L6-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 114, trang PDF 11 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn hình sau, hình nào có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn hình phẳng.",
+      "hoi": "Trong bốn hình sau, hình nào có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Quay hình bình hành nửa vòng quanh giao điểm hai đường chéo thì hình trùng với chính nó. Hai đáy khác nhau của hình thang cân không thể đổi chỗ cho nhau. Tam giác đều và ngũ giác đều không có các cặp đỉnh đối diện qua tâm. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Hình thang cân có hai đáy khác nhau.",
+      "Tam giác đều.",
+      "Ngũ giác đều.",
+      "Hình bình hành."
+    ],
+    "giai_thich": "Quay hình bình hành nửa vòng quanh giao điểm hai đường chéo thì hình trùng với chính nó. Hai đáy khác nhau của hình thang cân không thể đổi chỗ cho nhau. Tam giác đều và ngũ giác đều không có các cặp đỉnh đối diện qua tâm."
+  },
+  {
+    "id": "L6-TN6-05",
+    "slot": "L6-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 119, trang PDF 12 (biên tập theo dạng)."
+    },
+    "de": "Phát biểu nào sai về hình chữ nhật hoặc hình vuông?",
+    "hinh": "",
+    "tu_khoa": [
+      "sai"
+    ],
+    "cho_hoi": {
+      "cho": "Tâm đối xứng của hình chữ nhật và hình vuông.",
+      "hoi": "Phát biểu nào sai về hình chữ nhật hoặc hình vuông?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hình chữ nhật chỉ có một tâm đối xứng là giao điểm hai đường chéo. Một điểm bên trong nhưng khác giao điểm này không phải là tâm đối xứng. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "Giao điểm hai đường chéo của hình vuông là tâm đối xứng.",
+      "Mọi điểm bên trong hình chữ nhật đều là tâm đối xứng của nó.",
+      "Tâm đối xứng của hình vuông là trung điểm một đường chéo.",
+      "Giao điểm hai đường chéo của hình chữ nhật là tâm đối xứng."
+    ],
+    "giai_thich": "Hình chữ nhật chỉ có một tâm đối xứng là giao điểm hai đường chéo. Một điểm bên trong nhưng khác giao điểm này không phải là tâm đối xứng."
+  },
+  {
+    "id": "L6-TN6-06",
+    "slot": "L6-TN6",
+    "muc": "NB",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 124, trang PDF 12 (biên tập theo dạng)."
+    },
+    "de": "Trong các hình sau, hình nào không có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "không có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn hình phẳng.",
+      "hoi": "Trong các hình sau, hình nào không có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Nếu tam giác đều có tâm đối xứng thì khi quay nửa vòng, một đỉnh phải đứng yên và là trung điểm của hai đỉnh kia. Ba đỉnh của tam giác không thẳng hàng nên điều đó không thể xảy ra. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "Hình chữ nhật.",
+      "Hình bình hành.",
+      "Hình thoi.",
+      "Tam giác đều."
+    ],
+    "giai_thich": "Nếu tam giác đều có tâm đối xứng thì khi quay nửa vòng, một đỉnh phải đứng yên và là trung điểm của hai đỉnh kia. Ba đỉnh của tam giác không thẳng hàng nên điều đó không thể xảy ra."
+  },
+  {
+    "id": "L6-TN7-01",
+    "slot": "L6-TN7",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 7, trang 1. Vẽ lại bốn biển báo theo hình mẫu."
+    },
+    "de": "Trong bốn biển báo dưới đây, hình nào có đúng hai trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có đúng hai trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn biển báo như hình vẽ.",
+      "hoi": "Trong bốn biển báo dưới đây, hình nào có đúng hai trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Biển có chữ H gấp trùng theo đường ngang và đường dọc qua tâm. Hai đường chéo của khung vuông không phải trục đối xứng của chữ H. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><rect x='9' y='9' width='82' height='82' fill='white'/><rect x='28' y='20' width='8' height='60' fill='black'/><rect x='64' y='20' width='8' height='60' fill='black'/><rect x='34' y='46' width='32' height='8' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='50,8 94,85 6,85' fill='white'/><rect x='48' y='37' width='4' height='26' fill='black'/><circle cx='50' cy='73' r='3' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><polygon points='28,74 28,40 51,40 51,29 72,46 51,63 51,52 40,52 40,74' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><polygon points='50,21 67,44 56,44 56,77 44,77 44,44 33,44' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Biển có chữ H gấp trùng theo đường ngang và đường dọc qua tâm. Hai đường chéo của khung vuông không phải trục đối xứng của chữ H."
+  },
+  {
+    "id": "L6-TN7-02",
+    "slot": "L6-TN7",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 7, trang 1. Câu song sinh, thay biển có chữ H bằng biển có thanh ngang."
+    },
+    "de": "Trong bốn biển báo dưới đây, hình nào có đúng hai trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có đúng hai trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn biển báo như hình vẽ.",
+      "hoi": "Trong bốn biển báo dưới đây, hình nào có đúng hai trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Biển có thanh ngang ở giữa có hai trục đối xứng là đường ngang và đường dọc qua tâm. Mỗi trục của toàn biển cũng phải là một trục của thanh hình chữ nhật. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><polygon points='50,21 67,44 56,44 56,77 44,77 44,44 33,44' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='50,8 94,85 6,85' fill='white'/><rect x='48' y='37' width='4' height='26' fill='black'/><circle cx='50' cy='73' r='3' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><rect x='27' y='43' width='46' height='14' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><polygon points='28,74 28,40 51,40 51,29 72,46 51,63 51,52 40,52 40,74' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Biển có thanh ngang ở giữa có hai trục đối xứng là đường ngang và đường dọc qua tâm. Mỗi trục của toàn biển cũng phải là một trục của thanh hình chữ nhật."
+  },
+  {
+    "id": "L6-TN7-03",
+    "slot": "L6-TN7",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 75, trang PDF 9 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn chữ in hoa dưới đây, hình nào có trục đối xứng thẳng đứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có trục đối xứng thẳng đứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn chữ in hoa như hình vẽ.",
+      "hoi": "Trong bốn chữ in hoa dưới đây, hình nào có trục đối xứng thẳng đứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Gấp chữ T theo đường thẳng đứng qua giữa nét dọc thì hai nửa chữ chồng khít. Các nét của ba chữ còn lại không ghép thành từng cặp qua đường thẳng đứng. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='28,20 38,20 38,70 72,70 72,80 28,80' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='26,80 26,20 35,20 65,62 65,20 74,20 74,80 65,80 35,38 35,80' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='28,20 74,20 74,29 38,29 38,45 65,45 65,54 38,54 38,80 28,80' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='22,20 78,20 78,29 55,29 55,80 45,80 45,29 22,29' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Gấp chữ T theo đường thẳng đứng qua giữa nét dọc thì hai nửa chữ chồng khít. Các nét của ba chữ còn lại không ghép thành từng cặp qua đường thẳng đứng."
+  },
+  {
+    "id": "L6-TN7-04",
+    "slot": "L6-TN7",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 78, trang PDF 9 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn hoa văn dưới đây, hình nào có đúng hai trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có đúng hai trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn hoa văn như hình vẽ.",
+      "hoi": "Trong bốn hoa văn dưới đây, hình nào có đúng hai trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hoa văn có hai cánh đối diện gấp trùng theo đường qua cả hai cánh và đường vuông góc với nó qua nhụy. Các hoa văn còn lại lần lượt có ba, bốn và năm trục. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(120 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(240 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(180 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(90 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(180 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(270 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(72 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(144 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(216 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(288 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>"
+    ],
+    "giai_thich": "Hoa văn có hai cánh đối diện gấp trùng theo đường qua cả hai cánh và đường vuông góc với nó qua nhụy. Các hoa văn còn lại lần lượt có ba, bốn và năm trục."
+  },
+  {
+    "id": "L6-TN7-05",
+    "slot": "L6-TN7",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 76, trang PDF 9 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn biểu trưng dưới đây, hình nào không có trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "không có trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn biểu trưng như hình vẽ.",
+      "hoi": "Trong bốn biểu trưng dưới đây, hình nào không có trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Ba chấm trong biểu trưng C tạo thành một tam giác có ba cạnh khác nhau. Không có nếp gấp nào làm cả ba chấm và vòng tròn chồng khít. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='50' cy='32' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='50' cy='65' r='5' fill='black'/><circle cx='50' cy='35' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='33' cy='36' r='5' fill='black'/><circle cx='69' cy='43' r='5' fill='black'/><circle cx='54' cy='72' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='34' cy='59' r='5' fill='black'/><circle cx='66' cy='59' r='5' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Ba chấm trong biểu trưng C tạo thành một tam giác có ba cạnh khác nhau. Không có nếp gấp nào làm cả ba chấm và vòng tròn chồng khít."
+  },
+  {
+    "id": "L6-TN7-06",
+    "slot": "L6-TN7",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Trục đối xứng, câu 81, trang PDF 9 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn chữ in hoa dưới đây, hình nào có đúng hai trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có đúng hai trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn chữ in hoa như hình vẽ.",
+      "hoi": "Trong bốn chữ in hoa dưới đây, hình nào có đúng hai trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Chữ H có hai trục qua giữa chữ, một trục ngang và một trục dọc. Chữ T và chữ M chỉ có trục dọc, còn chữ Z không có trục đối xứng. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><rect x='28' y='20' width='8' height='60' fill='black'/><rect x='64' y='20' width='8' height='60' fill='black'/><rect x='34' y='46' width='32' height='8' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='22,20 78,20 78,29 55,29 55,80 45,80 45,29 22,29' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='22,80 22,20 30,20 50,47 70,20 78,20 78,80 69,80 69,37 50,63 31,37 31,80' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='25,20 75,20 75,29 38,71 75,71 75,80 25,80 25,71 62,29 25,29' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Chữ H có hai trục qua giữa chữ, một trục ngang và một trục dọc. Chữ T và chữ M chỉ có trục dọc, còn chữ Z không có trục đối xứng."
+  },
+  {
+    "id": "L6-TN8-01",
+    "slot": "L6-TN8",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 8, trang 2. Vẽ lại lá, bướm, cá và hoa sáu cánh theo hình mẫu."
+    },
+    "de": "Trong bốn hình mô phỏng sinh vật dưới đây, hình nào có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn hình mô phỏng sinh vật như hình vẽ.",
+      "hoi": "Trong bốn hình mô phỏng sinh vật dưới đây, hình nào có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Quay bông hoa sáu cánh nửa vòng quanh nhụy thì mỗi cánh trùng với cánh đối diện. Gân lá, cánh bướm và đuôi cá không có sự ghép cặp như vậy. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='50' rx='40' ry='21' transform='rotate(0 50 50)'/><path d='M9 50H91 M28 50l12 -13 M28 50l12 13 M48 50l12 -13 M48 50l12 13' stroke='white' fill='none'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='30' cy='37' rx='16' ry='18' transform='rotate(0 50 50)'/><ellipse cx='70' cy='37' rx='16' ry='18' transform='rotate(0 50 50)'/><ellipse cx='36' cy='65' rx='11' ry='12' transform='rotate(0 50 50)'/><ellipse cx='64' cy='65' rx='11' ry='12' transform='rotate(0 50 50)'/><ellipse cx='50' cy='52' rx='4' ry='23' transform='rotate(0 50 50)'/><path d='M50 35L40 17M50 35L60 17'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='42' cy='50' rx='28' ry='16' transform='rotate(0 50 50)'/><polygon points='68,50 86,35 86,65' fill='black'/><circle cx='26' cy='47' r='2' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(60 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(120 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(180 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(240 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(300 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>"
+    ],
+    "giai_thich": "Quay bông hoa sáu cánh nửa vòng quanh nhụy thì mỗi cánh trùng với cánh đối diện. Gân lá, cánh bướm và đuôi cá không có sự ghép cặp như vậy."
+  },
+  {
+    "id": "L6-TN8-02",
+    "slot": "L6-TN8",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề minh họa cuối HK I Toán 6, THCS Nguyễn An Khương, 2026–2027",
+      "vi_tri": "Phần 1, câu 8, trang 2. Câu song sinh, thay số cánh hoa."
+    },
+    "de": "Trong bốn bông hoa dưới đây, hình nào có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn bông hoa như hình vẽ.",
+      "hoi": "Trong bốn bông hoa dưới đây, hình nào có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Bông hoa tám cánh có bốn cặp cánh đối diện qua nhụy. Mỗi bông còn lại có số cánh lẻ nên khi quay nửa vòng, một cánh rơi vào khoảng trống giữa hai cánh. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(120 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(240 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(45 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(90 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(135 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(180 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(225 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(270 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(315 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(72 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(144 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(216 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(288 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(51.4286 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(102.857 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(154.286 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(205.714 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(257.143 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(308.571 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>"
+    ],
+    "giai_thich": "Bông hoa tám cánh có bốn cặp cánh đối diện qua nhụy. Mỗi bông còn lại có số cánh lẻ nên khi quay nửa vòng, một cánh rơi vào khoảng trống giữa hai cánh."
+  },
+  {
+    "id": "L6-TN8-03",
+    "slot": "L6-TN8",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 116, trang PDF 12 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn chữ in hoa dưới đây, hình nào không có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "không có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn chữ in hoa như hình vẽ.",
+      "hoi": "Trong bốn chữ in hoa dưới đây, hình nào không có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Quay nửa vòng thì đỉnh lõm ở giữa chữ M đổi hướng, chữ không trùng với hình ban đầu. Các chữ Z, X và N trong hình đều trùng lại sau khi quay nửa vòng. Vậy chọn D.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "D",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='25,20 75,20 75,29 38,71 75,71 75,80 25,80 25,71 62,29 25,29' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='24,20 35,20 50,42 65,20 76,20 56,50 76,80 65,80 50,58 35,80 24,80 44,50' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='26,80 26,20 35,20 65,62 65,20 74,20 74,80 65,80 35,38 35,80' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='22,80 22,20 30,20 50,47 70,20 78,20 78,80 69,80 69,37 50,63 31,37 31,80' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Quay nửa vòng thì đỉnh lõm ở giữa chữ M đổi hướng, chữ không trùng với hình ban đầu. Các chữ Z, X và N trong hình đều trùng lại sau khi quay nửa vòng."
+  },
+  {
+    "id": "L6-TN8-04",
+    "slot": "L6-TN8",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 118, trang PDF 12 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn biểu trưng dưới đây, hình nào có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn biểu trưng như hình vẽ.",
+      "hoi": "Trong bốn biểu trưng dưới đây, hình nào có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Tâm đối xứng phải là tâm vòng tròn. Ở hình B, hai chấm nằm đối diện và cách đều tâm nên đổi chỗ cho nhau khi quay nửa vòng. Vậy chọn B.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "B",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='50' cy='32' r='5' fill='black'/><circle cx='50' cy='62' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='32' cy='42' r='5' fill='black'/><circle cx='68' cy='58' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='50' cy='70' r='5' fill='black'/><circle cx='68' cy='50' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='50' cy='31' r='5' fill='black'/><circle cx='64' cy='50' r='5' fill='black'/><circle cx='36' cy='50' r='5' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Tâm đối xứng phải là tâm vòng tròn. Ở hình B, hai chấm nằm đối diện và cách đều tâm nên đổi chỗ cho nhau khi quay nửa vòng."
+  },
+  {
+    "id": "L6-TN8-05",
+    "slot": "L6-TN8",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 120, trang PDF 12 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn biển báo dưới đây, hình nào có tâm đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "có tâm đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn biển báo như hình vẽ.",
+      "hoi": "Trong bốn biển báo dưới đây, hình nào có tâm đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Ở biển có thanh dọc ở giữa, cả thanh chữ nhật và vành tròn đều trùng với chính nó khi quay nửa vòng quanh tâm biển. Vậy chọn C.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "C",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><polygon points='50,8 94,85 6,85' fill='white'/><rect x='48' y='37' width='4' height='26' fill='black'/><circle cx='50' cy='73' r='3' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><polygon points='28,74 28,40 51,40 51,29 72,46 51,63 51,52 40,52 40,74' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><rect x='43' y='25' width='14' height='50' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><polygon points='50,21 67,44 56,44 56,77 44,77 44,44 33,44' fill='black'/></g></svg>"
+    ],
+    "giai_thich": "Ở biển có thanh dọc ở giữa, cả thanh chữ nhật và vành tròn đều trùng với chính nó khi quay nửa vòng quanh tâm biển."
+  },
+  {
+    "id": "L6-TN8-06",
+    "slot": "L6-TN8",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập cuối HK I Toán 6 (DeCuong6_v6_HocSinh.pdf)",
+      "vi_tri": "Phần trắc nghiệm – Tâm đối xứng, câu 112, trang PDF 11 (biên tập theo dạng)."
+    },
+    "de": "Trong bốn hoa văn dưới đây, hình nào vừa có tâm đối xứng vừa có trục đối xứng?",
+    "hinh": "",
+    "tu_khoa": [
+      "vừa có tâm đối xứng vừa có trục đối xứng"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn hoa văn như hình vẽ.",
+      "hoi": "Trong bốn hoa văn dưới đây, hình nào vừa có tâm đối xứng vừa có trục đối xứng?"
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Bốn chấm ở hình A ghép thành hai cặp qua tâm vòng tròn. Đường thẳng đứng qua tâm cũng là một trục đối xứng của hình này. Vậy chọn A.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn sai hoặc chọn nhiều phương án được 0 điểm."
+    ],
+    "dap_an": "A",
+    "lua_chon": [
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='32' cy='50' r='5' fill='black'/><circle cx='68' cy='50' r='5' fill='black'/><circle cx='50' cy='32' r='5' fill='black'/><circle cx='50' cy='68' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(72 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(144 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(216 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(288 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><circle cx='50' cy='50' r='40' fill='white'/><circle cx='50' cy='28' r='5' fill='black'/><circle cx='50' cy='60' r='5' fill='black'/></g></svg>",
+      "<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g stroke='black' stroke-width='1.5' stroke-linejoin='round' fill='black'><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(0 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(120 50 50)'/><ellipse cx='50' cy='29' rx='8' ry='17' transform='rotate(240 50 50)'/><circle cx='50' cy='50' r='8' fill='white'/></g></svg>"
+    ],
+    "giai_thich": "Bốn chấm ở hình A ghép thành hai cặp qua tâm vòng tròn. Đường thẳng đứng qua tâm cũng là một trục đối xứng của hình này."
+  }
+]

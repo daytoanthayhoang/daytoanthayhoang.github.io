@@ -1,0 +1,930 @@
+[
+  {
+    "id": "L8-B3-01",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 3. Hướng dẫn chấm, dòng Bài 3, trang 1."
+    },
+    "de": "Hai điểm $B$ và $C$ nằm hai bên một hồ nước. Từ điểm $A$ trên bờ hồ, người ta xác định $M$ là trung điểm của $AB$ và $N$ là trung điểm của $AC$. Biết $MN=48$ m. Tính khoảng cách giữa $B$ và $C$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">48 m</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "trung điểm",
+      "khoảng cách"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $MN=48$ m.",
+      "hoi": "Tính khoảng cách giữa $B$ và $C$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $BC=2MN=2\\cdot 48=96$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy khoảng cách giữa $B$ và $C$ là $96$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-02",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 3. Hướng dẫn chấm, dòng Bài 3, trang 1. Bài song sinh đổi số liệu."
+    },
+    "de": "Hai điểm $B$ và $C$ nằm hai bên một hồ nước. Từ điểm $A$ trên bờ hồ, người ta xác định $M$ là trung điểm của $AB$ và $N$ là trung điểm của $AC$. Biết $MN=56$ m. Tính khoảng cách giữa $B$ và $C$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">56 m</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "trung điểm",
+      "khoảng cách"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $MN=56$ m.",
+      "hoi": "Tính khoảng cách giữa $B$ và $C$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $BC=2MN=2\\cdot 56=112$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy khoảng cách giữa $B$ và $C$ là $112$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-03",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 1, trang PDF 4."
+    },
+    "de": "Hai điểm $B$ và $C$ nằm hai bên một hồ nước. Từ điểm $A$ trên bờ hồ, người ta xác định $M$ là trung điểm của $AB$ và $N$ là trung điểm của $AC$. Biết $MN=35$ m. Tính khoảng cách giữa $B$ và $C$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">35 m</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "trung điểm",
+      "khoảng cách"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $MN=35$ m.",
+      "hoi": "Tính khoảng cách giữa $B$ và $C$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $BC=2MN=2\\cdot 35=70$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy khoảng cách giữa $B$ và $C$ là $70$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-04",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 3, trang PDF 4."
+    },
+    "de": "Một chiếc thang gấp có bản lề tại $A$ và hai chân tại $B$, $C$. Thanh ngang $MN$ nối trung điểm $M$ của $AB$ với trung điểm $N$ của $AC$. Biết $BC=80$ cm. Tính độ dài thanh ngang $MN$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">80 cm</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "Thanh ngang",
+      "trung điểm"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $BC=80$ cm.",
+      "hoi": "Tính độ dài thanh ngang $MN$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $MN=\\dfrac{80}{2}=40$ cm.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy độ dài thanh ngang là $40$ cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-05",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 4, trang PDF 4–5."
+    },
+    "de": "Một chiếc thang gấp có bản lề tại $A$ và hai chân tại $B$, $C$. Thanh ngang $MN$ nối trung điểm $M$ của $AB$ với trung điểm $N$ của $AC$. Biết $MN=36$ cm. Tính khoảng cách giữa hai chân thang.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">36 cm</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "Thanh ngang",
+      "trung điểm"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $MN=36$ cm.",
+      "hoi": "Tính khoảng cách giữa hai chân thang."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $BC=2MN=2\\cdot 36=72$ cm.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy khoảng cách giữa hai chân thang là $72$ cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-06",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 5, trang PDF 5."
+    },
+    "de": "Mặt tiền một căn nhà có dạng tam giác $CDE$ với đáy $DE$. Thanh ngang $PQ$ nối trung điểm $P$ của $CD$ với trung điểm $Q$ của $CE$. Biết $PQ=1{,}5$ m. Tính chiều dài đáy $DE$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>PQ nối trung điểm hai cạnh của tam giác CDE.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">1,5 m</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">P</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">Q</text></svg>",
+    "tu_khoa": [
+      "trung điểm",
+      "chiều dài đáy"
+    ],
+    "cho_hoi": {
+      "cho": "$P$ và $Q$ lần lượt là trung điểm của $CD$ và $CE$, $PQ=1{,}5$ m.",
+      "hoi": "Tính chiều dài đáy $DE$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $P$ và $Q$ lần lượt là trung điểm của $CD$ và $CE$ nên $PQ$ là đường trung bình của tam giác $CDE$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $PQ=\\dfrac{DE}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $DE=2PQ=2\\cdot 1{,}5=3$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chiều dài đáy $DE$ là $3$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-07",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 7, trang PDF 5."
+    },
+    "de": "Hai điểm $B$ và $C$ nằm hai bên một đầm lầy. Từ điểm $A$ trên đất khô, người ta xác định $D$ là trung điểm của $AB$ và $E$ là trung điểm của $AC$. Biết $DE=350$ m. Tính khoảng cách giữa $B$ và $C$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>DE nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">350 m</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text></svg>",
+    "tu_khoa": [
+      "trung điểm",
+      "khoảng cách"
+    ],
+    "cho_hoi": {
+      "cho": "$D$ và $E$ lần lượt là trung điểm của $AB$ và $AC$, $DE=350$ m.",
+      "hoi": "Tính khoảng cách giữa $B$ và $C$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $D$ và $E$ lần lượt là trung điểm của $AB$ và $AC$ nên $DE$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $DE=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $BC=2DE=2\\cdot 350=700$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy khoảng cách giữa $B$ và $C$ là $700$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-08",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 8, trang PDF 5."
+    },
+    "de": "Khung xích đu có dạng chữ A với đỉnh $A$ và hai chân $B$, $C$. Thanh giằng $MN$ nối trung điểm $M$ của $AB$ với trung điểm $N$ của $AC$. Biết $BC=1{,}6$ m. Tính độ dài thanh giằng.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"143.000\" y1=\"28.000\" x2=\"45.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"143.000\" y1=\"28.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"45.000\" y1=\"153.000\" x2=\"265.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"94.000\" y1=\"90.500\" x2=\"204.000\" y2=\"90.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"115.746\" y1=\"57.091\" x2=\"121.254\" y2=\"61.409\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"66.746\" y1=\"119.591\" x2=\"72.254\" y2=\"123.909\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"169.319\" y1=\"59.977\" x2=\"174.328\" y2=\"55.088\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"172.672\" y1=\"63.412\" x2=\"177.681\" y2=\"58.523\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.319\" y1=\"122.477\" x2=\"235.328\" y2=\"117.588\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"233.672\" y1=\"125.912\" x2=\"238.681\" y2=\"121.023\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"149.000\" y=\"83.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">1,6 m</text><circle cx=\"143.000\" cy=\"28.000\" r=\"2.25\" fill=\"black\" /><text x=\"143.000\" y=\"19.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"45.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"36.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"265.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"274.000\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"94.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"83.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"204.000\" cy=\"90.500\" r=\"2.25\" fill=\"black\" /><text x=\"215.000\" y=\"90.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "Thanh giằng",
+      "trung điểm"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $BC=1{,}6$ m.",
+      "hoi": "Tính độ dài thanh giằng."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $MN=\\dfrac{1{,}6}{2}=0{,}8$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy độ dài thanh giằng là $0{,}8$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-09",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 9, trang PDF 5."
+    },
+    "de": "Một biển báo có dạng tam giác đều $ABC$. Vạch phản quang $MN$ nối trung điểm $M$ của $AB$ với trung điểm $N$ của $AC$. Biết $BC=70$ cm. Tính độ dài vạch phản quang.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>MN nối trung điểm hai cạnh của tam giác ABC.</title><line x1=\"155.000\" y1=\"27.000\" x2=\"82.254\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"155.000\" y1=\"27.000\" x2=\"227.746\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"82.254\" y1=\"153.000\" x2=\"227.746\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"118.627\" y1=\"90.000\" x2=\"191.373\" y2=\"90.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"133.782\" y1=\"56.750\" x2=\"139.845\" y2=\"60.250\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"97.409\" y1=\"119.750\" x2=\"103.471\" y2=\"123.250\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"168.955\" y1=\"58.172\" x2=\"175.018\" y2=\"54.672\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"171.355\" y1=\"62.328\" x2=\"177.418\" y2=\"58.828\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"205.329\" y1=\"121.172\" x2=\"211.391\" y2=\"117.672\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"207.729\" y1=\"125.328\" x2=\"213.791\" y2=\"121.828\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"155.000\" y=\"83.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"155.000\" y=\"172.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">70 cm</text><circle cx=\"155.000\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"155.000\" y=\"18.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"82.254\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"73.254\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"227.746\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"236.746\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"118.627\" cy=\"90.000\" r=\"2.25\" fill=\"black\" /><text x=\"107.627\" y=\"90.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"191.373\" cy=\"90.000\" r=\"2.25\" fill=\"black\" /><text x=\"202.373\" y=\"90.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "tam giác đều",
+      "trung điểm"
+    ],
+    "cho_hoi": {
+      "cho": "$M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$, $BC=70$ cm.",
+      "hoi": "Tính độ dài vạch phản quang."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ và $N$ lần lượt là trung điểm của $AB$ và $AC$ nên $MN$ là đường trung bình của tam giác $ABC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Theo tính chất đường trung bình của tam giác, ta có $MN=\\dfrac{BC}{2}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $MN=\\dfrac{70}{2}=35$ cm.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy độ dài vạch phản quang là $35$ cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chưa chỉ ra đoạn nối hai trung điểm là đường trung bình của tam giác, trừ 0,25 điểm ở bước nhận dạng.",
+      "Thiếu đơn vị trong kết luận, trừ 0,25 điểm ở bước kết luận."
+    ]
+  },
+  {
+    "id": "L8-B3-10",
+    "slot": "L8-B3",
+    "muc": "TH",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 10, trang PDF 5."
+    },
+    "de": "Một mảnh đất hình tam giác $ABC$ có $M$, $N$, $P$ lần lượt là trung điểm của $AB$, $AC$, $BC$. Ba đường trung bình có độ dài $NP=30$ m, $MP=40$ m và $MN=50$ m. Tính chu vi mảnh đất.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>Ba đường trung bình của mảnh đất hình tam giác.</title><line x1=\"123.500\" y1=\"45.000\" x2=\"42.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"123.500\" y1=\"45.000\" x2=\"267.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"42.500\" y1=\"153.000\" x2=\"267.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"83.000\" y1=\"99.000\" x2=\"195.500\" y2=\"99.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"83.000\" y1=\"99.000\" x2=\"155.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"195.500\" y1=\"99.000\" x2=\"155.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"198.250\" y=\"127.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">30 m</text><text x=\"97.000\" y=\"132.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">40 m</text><text x=\"139.250\" y=\"92.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">50 m</text><circle cx=\"123.500\" cy=\"45.000\" r=\"2.25\" fill=\"black\" /><text x=\"123.500\" y=\"36.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"42.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"33.500\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"267.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"276.500\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"83.000\" cy=\"99.000\" r=\"2.25\" fill=\"black\" /><text x=\"72.000\" y=\"99.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"195.500\" cy=\"99.000\" r=\"2.25\" fill=\"black\" /><text x=\"206.500\" y=\"99.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text><circle cx=\"155.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"155.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">P</text></svg>",
+    "tu_khoa": [
+      "trung điểm",
+      "đường trung bình",
+      "chu vi"
+    ],
+    "cho_hoi": {
+      "cho": "$NP=30$ m, $MP=40$ m, $MN=50$ m là độ dài ba đường trung bình.",
+      "hoi": "Tính chu vi tam giác $ABC$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $NP$ nối trung điểm của $AC$ và $BC$ nên $AB=2NP=60$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Tương tự, $MP$ là đường trung bình song song với $AC$ nên $AC=2MP=80$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Đường trung bình $MN$ song song với $BC$ nên $BC=2MN=100$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chu vi mảnh đất là $60+80+100=240$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai một đường trung bình với cạnh tương ứng, trừ 0,25 điểm ở bước tính cạnh đó.",
+      "Thiếu đơn vị khi kết luận chu vi, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-01",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 4. Hướng dẫn chấm, dòng Bài 4, trang 2."
+    },
+    "de": "Trên mặt đất phẳng, cây $AB$ và cọc $CD$ cùng vuông góc với mặt đất. Bóng của ngọn cây $B$ và đỉnh cọc $D$ có chung đầu mút $E$. Chân cọc $C$ nằm giữa $E$ và gốc cây $A$. Biết $EC=2$ m, $CA=6$ m và $CD=1{,}5$ m. Tính chiều cao của cây.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>E, C, A thẳng hàng và E, D, B thẳng hàng.</title><line x1=\"34.000\" y1=\"153.000\" x2=\"202.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"34.000\" y1=\"153.000\" x2=\"202.000\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"202.000\" y1=\"153.000\" x2=\"202.000\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"76.000\" y1=\"153.000\" x2=\"76.000\" y2=\"121.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"196.000\" y1=\"153.000\" x2=\"196.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"196.000\" y1=\"147.000\" x2=\"202.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70.000\" y1=\"153.000\" x2=\"70.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70.000\" y1=\"147.000\" x2=\"76.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"34.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"26.000\" y=\"166.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"76.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"76.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"76.000\" cy=\"121.500\" r=\"2.25\" fill=\"black\" /><text x=\"69.000\" y=\"114.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"202.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"202.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"202.000\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"210.000\" y=\"21.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><text x=\"55.000\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">2 m</text><text x=\"139.000\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">6 m</text><text x=\"99.000\" y=\"141.250\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">1,5 m</text><text x=\"223.000\" y=\"94.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text></svg>",
+    "tu_khoa": [
+      "vuông góc",
+      "nằm giữa",
+      "chiều cao của cây"
+    ],
+    "cho_hoi": {
+      "cho": "$C$ nằm giữa $E$ và $A$, $D$ thuộc $EB$, $CD$ và $AB$ vuông góc với $EA$. Biết $EC=2$ m, $CA=6$ m và $CD=1{,}5$ m.",
+      "hoi": "Tính chiều cao của cây."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $CD$ và $AB$ cùng vuông góc với $EA$ nên $CD\\parallel AB$.",
+            "d": 0.25
+          },
+          {
+            "t": "Vì $C$ nằm giữa $E$ và $A$ nên $EA=EC+CA=2+6=8$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $EAB$, theo hệ quả của định lí Thalès với $CD\\parallel AB$, ta có $\\dfrac{CD}{AB}=\\dfrac{EC}{EA}$, hay $\\dfrac{1{,}5}{AB}=\\dfrac{2}{8}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $AB=\\dfrac{1{,}5\\cdot 8}{2}=6$ m. Vậy chiều cao của cây là $6$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-02",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 4. Hướng dẫn chấm, dòng Bài 4, trang 2. Bài song sinh đổi số liệu."
+    },
+    "de": "Trên mặt đất phẳng, cây $AB$ và cọc $CD$ cùng vuông góc với mặt đất. Bóng của ngọn cây $B$ và đỉnh cọc $D$ có chung đầu mút $E$. Chân cọc $C$ nằm giữa $E$ và gốc cây $A$. Biết $EC=3$ m, $CA=9$ m và $CD=1{,}8$ m. Tính chiều cao của cây.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>E, C, A thẳng hàng và E, D, B thẳng hàng.</title><line x1=\"34.000\" y1=\"153.000\" x2=\"244.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"34.000\" y1=\"153.000\" x2=\"244.000\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"244.000\" y1=\"153.000\" x2=\"244.000\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"86.500\" y1=\"153.000\" x2=\"86.500\" y2=\"121.500\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"238.000\" y1=\"153.000\" x2=\"238.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"238.000\" y1=\"147.000\" x2=\"244.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"80.500\" y1=\"153.000\" x2=\"80.500\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"80.500\" y1=\"147.000\" x2=\"86.500\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"34.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"26.000\" y=\"166.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"86.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"86.500\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"86.500\" cy=\"121.500\" r=\"2.25\" fill=\"black\" /><text x=\"79.500\" y=\"114.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"244.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"244.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"244.000\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"252.000\" y=\"21.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><text x=\"60.250\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">3 m</text><text x=\"165.250\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">9 m</text><text x=\"109.500\" y=\"141.250\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">1,8 m</text><text x=\"265.000\" y=\"94.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text></svg>",
+    "tu_khoa": [
+      "vuông góc",
+      "nằm giữa",
+      "chiều cao của cây"
+    ],
+    "cho_hoi": {
+      "cho": "$C$ nằm giữa $E$ và $A$, $D$ thuộc $EB$, $CD$ và $AB$ vuông góc với $EA$. Biết $EC=3$ m, $CA=9$ m và $CD=1{,}8$ m.",
+      "hoi": "Tính chiều cao của cây."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $CD$ và $AB$ cùng vuông góc với $EA$ nên $CD\\parallel AB$.",
+            "d": 0.25
+          },
+          {
+            "t": "Vì $C$ nằm giữa $E$ và $A$ nên $EA=EC+CA=3+9=12$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $EAB$, theo hệ quả của định lí Thalès với $CD\\parallel AB$, ta có $\\dfrac{CD}{AB}=\\dfrac{EC}{EA}$, hay $\\dfrac{1{,}8}{AB}=\\dfrac{3}{12}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $AB=\\dfrac{1{,}8\\cdot 12}{3}=7{,}2$ m. Vậy chiều cao của cây là $7{,}2$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-03",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 4. Hướng dẫn chấm, dòng Bài 4, trang 2. Biến thể đo bằng dây căng, đổi số liệu."
+    },
+    "de": "Để đo chiều cao tháp $AB$, người ta căng một sợi dây thẳng từ điểm $E$ trên sân phẳng tới đỉnh tháp $B$. Đỉnh $D$ của một cọc chạm sợi dây. Tháp và cọc đều vuông góc với mặt sân. Chân cọc $C$ nằm giữa $E$ và chân tháp $A$. Biết $EC=2{,}5$ m, $CA=10$ m và $CD=1{,}6$ m. Tính chiều cao của tháp.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>E, C, A thẳng hàng và E, D, B thẳng hàng.</title><line x1=\"34.000\" y1=\"153.000\" x2=\"230.875\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"34.000\" y1=\"153.000\" x2=\"230.875\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230.875\" y1=\"153.000\" x2=\"230.875\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"73.375\" y1=\"153.000\" x2=\"73.375\" y2=\"127.800\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"224.875\" y1=\"153.000\" x2=\"224.875\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"224.875\" y1=\"147.000\" x2=\"230.875\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"67.375\" y1=\"153.000\" x2=\"67.375\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"67.375\" y1=\"147.000\" x2=\"73.375\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"34.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"26.000\" y=\"166.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"73.375\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"73.375\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"73.375\" cy=\"127.800\" r=\"2.25\" fill=\"black\" /><text x=\"66.375\" y=\"120.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"230.875\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"230.875\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"230.875\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"238.875\" y=\"21.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><text x=\"53.688\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">2,5 m</text><text x=\"152.125\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">10 m</text><text x=\"96.375\" y=\"144.400\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">1,6 m</text><text x=\"251.875\" y=\"94.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text></svg>",
+    "tu_khoa": [
+      "vuông góc",
+      "nằm giữa",
+      "chiều cao của tháp"
+    ],
+    "cho_hoi": {
+      "cho": "$C$ nằm giữa $E$ và $A$, $D$ thuộc $EB$, $CD$ và $AB$ vuông góc với $EA$. Biết $EC=2{,}5$ m, $CA=10$ m và $CD=1{,}6$ m.",
+      "hoi": "Tính chiều cao của tháp."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $CD$ và $AB$ cùng vuông góc với $EA$ nên $CD\\parallel AB$.",
+            "d": 0.25
+          },
+          {
+            "t": "Vì $C$ nằm giữa $E$ và $A$ nên $EA=EC+CA=2{,}5+10=12{,}5$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $EAB$, theo hệ quả của định lí Thalès với $CD\\parallel AB$, ta có $\\dfrac{CD}{AB}=\\dfrac{EC}{EA}$, hay $\\dfrac{1{,}6}{AB}=\\dfrac{2{,}5}{12{,}5}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $AB=\\dfrac{1{,}6\\cdot 12{,}5}{2{,}5}=8$ m. Vậy chiều cao của tháp là $8$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-04",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 4. Hướng dẫn chấm, dòng Bài 4, trang 2. Biến thể đổi số liệu và tìm chiều cao vật gần."
+    },
+    "de": "Cột cờ $AB$ và cọc $CD$ cùng vuông góc với mặt sân phẳng. Bóng của đỉnh cột cờ và đỉnh cọc có chung đầu mút $E$. Chân cọc $C$ nằm giữa $E$ và chân cột cờ $A$. Biết $EC=2$ m, $CA=8$ m và $AB=9$ m. Tính chiều cao của cọc.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>E, C, A thẳng hàng và E, D, B thẳng hàng.</title><line x1=\"34.000\" y1=\"153.000\" x2=\"174.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"34.000\" y1=\"153.000\" x2=\"174.000\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"174.000\" y1=\"153.000\" x2=\"174.000\" y2=\"27.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"62.000\" y1=\"153.000\" x2=\"62.000\" y2=\"127.800\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"168.000\" y1=\"153.000\" x2=\"168.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"168.000\" y1=\"147.000\" x2=\"174.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"56.000\" y1=\"153.000\" x2=\"56.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"56.000\" y1=\"147.000\" x2=\"62.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"34.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"26.000\" y=\"166.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"62.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"62.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"62.000\" cy=\"127.800\" r=\"2.25\" fill=\"black\" /><text x=\"55.000\" y=\"120.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"174.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"174.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"174.000\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"182.000\" y=\"21.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><text x=\"48.000\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">2 m</text><text x=\"118.000\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">8 m</text><text x=\"85.000\" y=\"144.400\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"195.000\" y=\"94.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">9 m</text></svg>",
+    "tu_khoa": [
+      "vuông góc",
+      "nằm giữa",
+      "chiều cao của cọc"
+    ],
+    "cho_hoi": {
+      "cho": "$C$ nằm giữa $E$ và $A$, $D$ thuộc $EB$, $CD$ và $AB$ vuông góc với $EA$. Biết $EC=2$ m, $CA=8$ m và $AB=9$ m.",
+      "hoi": "Tính chiều cao của cọc."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $CD$ và $AB$ cùng vuông góc với $EA$ nên $CD\\parallel AB$.",
+            "d": 0.25
+          },
+          {
+            "t": "Vì $C$ nằm giữa $E$ và $A$ nên $EA=EC+CA=2+8=10$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $EAB$, theo hệ quả của định lí Thalès với $CD\\parallel AB$, ta có $\\dfrac{CD}{AB}=\\dfrac{EC}{EA}$, hay $\\dfrac{CD}{9}=\\dfrac{2}{10}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $CD=\\dfrac{9\\cdot 2}{10}=1{,}8$ m. Vậy chiều cao của cọc là $1{,}8$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-05",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 4. Hướng dẫn chấm, dòng Bài 4, trang 2. Bài biên soạn theo hệ quả Thalès, đổi sang đo bề rộng sông. Sơ đồ tham khảo lệnh RiverW trong tệp TeX của đề cương."
+    },
+    "de": "Hai bờ sông thẳng và song song. Cọc $A$ ở bờ bên kia đối diện điểm $B$ ở bờ bên này, $AB$ vuông góc với hai bờ. Trên tia đối của tia $BA$ lấy $D$ sao cho $BD=10$ m. Lấy $C$ trên bờ qua $B$ sao cho $BC=15$ m. Đường thẳng qua $D$ song song với $BC$ cắt tia $AC$ tại $F$ và $DF=22{,}5$ m. Tính bề rộng $AB$ của sông.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>Hai bờ sông song song, BC và DF là hai đoạn đo trên đất liền.</title><line x1=\"22.000\" y1=\"24.000\" x2=\"285.000\" y2=\"24.000\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><line x1=\"22.000\" y1=\"104.000\" x2=\"285.000\" y2=\"104.000\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><text x=\"228.000\" y=\"69.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">Sông</text><line x1=\"82.000\" y1=\"24.000\" x2=\"82.000\" y2=\"144.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"82.000\" y1=\"24.000\" x2=\"172.000\" y2=\"144.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"82.000\" y1=\"104.000\" x2=\"142.000\" y2=\"104.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"82.000\" y1=\"144.000\" x2=\"172.000\" y2=\"144.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"88.000\" y1=\"104.000\" x2=\"88.000\" y2=\"98.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"88.000\" y1=\"98.000\" x2=\"82.000\" y2=\"98.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"88.000\" y1=\"144.000\" x2=\"88.000\" y2=\"138.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"88.000\" y1=\"138.000\" x2=\"82.000\" y2=\"138.000\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"82.000\" cy=\"24.000\" r=\"2.25\" fill=\"black\" /><text x=\"72.000\" y=\"18.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"82.000\" cy=\"104.000\" r=\"2.25\" fill=\"black\" /><text x=\"70.000\" y=\"98.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"142.000\" cy=\"104.000\" r=\"2.25\" fill=\"black\" /><text x=\"152.000\" y=\"101.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"82.000\" cy=\"144.000\" r=\"2.25\" fill=\"black\" /><text x=\"72.000\" y=\"157.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"172.000\" cy=\"144.000\" r=\"2.25\" fill=\"black\" /><text x=\"182.000\" y=\"157.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">F</text><text x=\"64.000\" y=\"67.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"55.000\" y=\"127.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">10 m</text><text x=\"112.000\" y=\"120.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">15 m</text><text x=\"127.000\" y=\"164.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">22,5 m</text></svg>",
+    "tu_khoa": [
+      "vuông góc",
+      "song song với",
+      "bề rộng"
+    ],
+    "cho_hoi": {
+      "cho": "$B$ nằm giữa $A$ và $D$, $C$ thuộc $AF$, $BC\\parallel DF$, $BD=10$ m, $BC=15$ m, $DF=22{,}5$ m.",
+      "hoi": "Tính bề rộng $AB$ của sông."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Gọi $x$ (m) là bề rộng $AB$, với $x>0$. Vì $B$ nằm giữa $A$ và $D$ nên $AD=x+10$ (m).",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $ADF$, do $BC\\parallel DF$ nên $\\dfrac{AB}{AD}=\\dfrac{BC}{DF}$ theo hệ quả của định lí Thalès.",
+            "d": 0.25
+          },
+          {
+            "t": "Thay số, ta có $\\dfrac{x}{x+10}=\\dfrac{15}{22{,}5}$, suy ra $22{,}5x=15(x+10)$.",
+            "d": 0.25
+          },
+          {
+            "t": "Do đó $7{,}5x=150$, suy ra $x=20$ (thỏa mãn). Vậy bề rộng của sông là $20$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-06",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 11, Câu 2, trang PDF 5. Biến thể ý b, dùng tỉ số 4 : 6 để đo khung mái, bổ sung chiều dài đáy."
+    },
+    "de": "Khung mái nhà là tam giác $MNP$ có đáy $NP=8$ m. Thanh giằng $KE$ song song với đáy, với $K$ thuộc $MN$ và $E$ thuộc $MP$. Đo được $MK=2$ m và $KN=3$ m. Tính độ dài thanh giằng $KE$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>Sơ đồ MNP với KE song song với NP.</title><line x1=\"155.000\" y1=\"68.625\" x2=\"42.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"155.000\" y1=\"68.625\" x2=\"267.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"42.500\" y1=\"153.000\" x2=\"267.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110.000\" y1=\"102.375\" x2=\"200.000\" y2=\"102.375\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"118.500\" y=\"81.500\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">2 m</text><text x=\"62.250\" y=\"123.688\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">3 m</text><text x=\"155.000\" y=\"96.375\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"155.000\" y=\"173.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">8 m</text><circle cx=\"155.000\" cy=\"68.625\" r=\"2.25\" fill=\"black\" /><text x=\"155.000\" y=\"59.625\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"42.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"33.500\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text><circle cx=\"267.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"276.500\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">P</text><circle cx=\"110.000\" cy=\"102.375\" r=\"2.25\" fill=\"black\" /><text x=\"99.000\" y=\"102.375\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">K</text><circle cx=\"200.000\" cy=\"102.375\" r=\"2.25\" fill=\"black\" /><text x=\"211.000\" y=\"102.375\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text></svg>",
+    "tu_khoa": [
+      "Thanh giằng",
+      "song song với đáy"
+    ],
+    "cho_hoi": {
+      "cho": "$KE\\parallel NP$, $MK=2$ m, $KN=3$ m, $NP=8$ m.",
+      "hoi": "Tính độ dài thanh giằng $KE$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $K$ nằm giữa $M$ và $N$ nên $MN=MK+KN=2+3=5$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $MNP$, do $KE\\parallel NP$ nên $\\dfrac{KE}{NP}=\\dfrac{MK}{MN}$ theo hệ quả của định lí Thalès.",
+            "d": 0.25
+          },
+          {
+            "t": "Thay số, ta được $\\dfrac{KE}{8}=\\dfrac{2}{5}$, suy ra $KE=\\dfrac{8\\cdot2}{5}=3{,}2$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy thanh giằng dài $3{,}2$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-07",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 10, Câu 3, trang PDF 4. Biến thể thang gấp với thanh ngang song song, đổi vị trí thanh và số liệu."
+    },
+    "de": "Một chiếc thang gấp có bản lề $A$ và hai chân $B$, $C$. Thanh ngang $MN$ dài $36$ cm và song song với mặt đất $BC$, với $M$ trên $AB$ và $N$ trên $AC$. Biết $AM=90$ cm và $MB=60$ cm. Tính khoảng cách giữa hai chân thang.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>Sơ đồ ABC với MN song song với BC.</title><line x1=\"155.000\" y1=\"27.000\" x2=\"129.280\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"155.000\" y1=\"27.000\" x2=\"180.720\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"129.280\" y1=\"153.000\" x2=\"180.720\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"139.568\" y1=\"102.600\" x2=\"170.432\" y2=\"102.600\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"120.284\" y=\"64.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">90 cm</text><text x=\"107.424\" y=\"127.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">60 cm</text><text x=\"155.000\" y=\"131.600\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">36 cm</text><text x=\"155.000\" y=\"171.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"155.000\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"155.000\" y=\"18.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"129.280\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"120.280\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"180.720\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"189.720\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"139.568\" cy=\"102.600\" r=\"2.25\" fill=\"black\" /><text x=\"128.568\" y=\"102.600\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">M</text><circle cx=\"170.432\" cy=\"102.600\" r=\"2.25\" fill=\"black\" /><text x=\"181.432\" y=\"102.600\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">N</text></svg>",
+    "tu_khoa": [
+      "song song với mặt đất",
+      "hai chân"
+    ],
+    "cho_hoi": {
+      "cho": "$MN\\parallel BC$, $MN=36$ cm, $AM=90$ cm, $MB=60$ cm.",
+      "hoi": "Tính khoảng cách giữa hai chân thang."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $M$ nằm giữa $A$ và $B$ nên $AB=AM+MB=90+60=150$ cm.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $ABC$, do $MN\\parallel BC$ nên $\\dfrac{MN}{BC}=\\dfrac{AM}{AB}$ theo hệ quả của định lí Thalès.",
+            "d": 0.25
+          },
+          {
+            "t": "Thay số, ta được $\\dfrac{36}{BC}=\\dfrac{90}{150}$, suy ra $BC=\\dfrac{36\\cdot150}{90}=60$ cm.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy khoảng cách giữa hai chân thang là $60$ cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-08",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 11, Câu 8, trang PDF 5. Biến thể ý a, đo đoạn giữa hai bờ kênh theo sơ đồ Rays của bản TeX, đổi số liệu."
+    },
+    "de": "Từ mốc $A$ trên đất liền, người ta ngắm theo hai tia. Tia thứ nhất cắt bờ gần tại $D$ rồi cắt bờ xa tại $B$. Tia thứ hai cắt bờ gần tại $E$ rồi cắt bờ xa tại $C$. Hai bờ kênh thẳng và song song. Biết $AD=15$ m, $DB=10$ m và $AE=12$ m. Tính độ dài đoạn $EC$ giữa hai bờ theo tia thứ hai.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>Sơ đồ ABC với DE song song với BC.</title><line x1=\"189.924\" y1=\"27.000\" x2=\"86.548\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"189.924\" y1=\"27.000\" x2=\"223.452\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"86.548\" y1=\"153.000\" x2=\"223.452\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"127.899\" y1=\"102.600\" x2=\"210.041\" y2=\"102.600\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"139.912\" y=\"62.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">15 m</text><text x=\"88.223\" y=\"125.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">10 m</text><text x=\"220.983\" y=\"64.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">12 m</text><text x=\"230.746\" y=\"127.800\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"189.924\" cy=\"27.000\" r=\"2.25\" fill=\"black\" /><text x=\"189.924\" y=\"18.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"86.548\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"77.548\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"223.452\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"232.452\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"127.899\" cy=\"102.600\" r=\"2.25\" fill=\"black\" /><text x=\"116.899\" y=\"102.600\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"210.041\" cy=\"102.600\" r=\"2.25\" fill=\"black\" /><text x=\"221.041\" y=\"102.600\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text></svg>",
+    "tu_khoa": [
+      "bờ gần",
+      "song song",
+      "đoạn $EC$"
+    ],
+    "cho_hoi": {
+      "cho": "$DE\\parallel BC$, $AD=15$ m, $DB=10$ m, $AE=12$ m.",
+      "hoi": "Tính độ dài đoạn $EC$ giữa hai bờ theo tia thứ hai."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $D$, $E$ nằm trên bờ gần và $B$, $C$ nằm trên bờ xa nên $DE\\parallel BC$.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $ABC$, áp dụng định lí Thalès cho $DE\\parallel BC$, ta có $\\dfrac{AD}{DB}=\\dfrac{AE}{EC}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Thay số, ta được $\\dfrac{15}{10}=\\dfrac{12}{EC}$, suy ra $EC=\\dfrac{12\\cdot10}{15}=8$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy đoạn giữa hai bờ theo tia thứ hai dài $8$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-09",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương Ôn tập cuối học kì I – Toán 8, năm học 2026–2027",
+      "vi_tri": "Phần I – Ôn tập theo dạng bài – Dạng 11, Câu 6, trang PDF 5. Chuyển ý a sang bối cảnh cánh buồm, dùng đơn vị mét và chỉ hỏi AF."
+    },
+    "de": "Một cánh buồm hình tam giác $ABC$ có cạnh $AB=6$ m và cạnh $AC=9$ m. Người thợ may đặt điểm $E$ trên $AB$ sao cho $AE=2$ m. Đường may từ $E$ song song với mép $BC$ và cắt $AC$ tại $F$. Tính độ dài đoạn mép buồm $AF$.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>Sơ đồ ABC với EF song song với BC.</title><line x1=\"104.375\" y1=\"33.015\" x2=\"42.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"104.375\" y1=\"33.015\" x2=\"267.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"42.500\" y1=\"153.000\" x2=\"267.500\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"83.750\" y1=\"73.010\" x2=\"158.750\" y2=\"73.010\" stroke=\"black\" stroke-width=\"1.5\" /><text x=\"74.062\" y=\"55.012\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">2 m</text><text x=\"143.562\" y=\"50.012\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><circle cx=\"104.375\" cy=\"33.015\" r=\"2.25\" fill=\"black\" /><text x=\"104.375\" y=\"24.015\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"42.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"33.500\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><circle cx=\"267.500\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"276.500\" y=\"167.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"83.750\" cy=\"73.010\" r=\"2.25\" fill=\"black\" /><text x=\"72.750\" y=\"73.010\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"158.750\" cy=\"73.010\" r=\"2.25\" fill=\"black\" /><text x=\"169.750\" y=\"73.010\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">F</text></svg>",
+    "tu_khoa": [
+      "song song với mép",
+      "đoạn mép buồm"
+    ],
+    "cho_hoi": {
+      "cho": "$AB=6$ m, $AC=9$ m, $AE=2$ m, $EF\\parallel BC$.",
+      "hoi": "Tính độ dài đoạn mép buồm $AF$."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $E$ thuộc $AB$, $F$ thuộc $AC$ và $EF\\parallel BC$ nên theo định lí Thalès trong tam giác $ABC$, ta có $\\dfrac{AF}{AC}=\\dfrac{AE}{AB}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Thay $AC=9$ m, $AE=2$ m và $AB=6$ m, ta được $\\dfrac{AF}{9}=\\dfrac{2}{6}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $AF=\\dfrac{9\\cdot2}{6}=3$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy đoạn mép buồm $AF$ dài $3$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  },
+  {
+    "id": "L8-B4-10",
+    "slot": "L8-B4",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa kiểm tra cuối học kì I – Toán 8, năm học 2026–2027 và hướng dẫn chấm",
+      "vi_tri": "Phần 2 – Tự luận, Bài 4. Hướng dẫn chấm, dòng Bài 4, trang 2. Biến thể tìm chiều cao trụ đỡ của một sàn dốc, đổi số liệu."
+    },
+    "de": "Mặt cắt của một sàn dốc là tam giác $EAB$, trong đó $EA$ là mặt đất nằm ngang và $EB$ là mép sàn thẳng. Thanh $AB$ ở đầu cao và trụ đỡ $CD$ đều vuông góc với mặt đất. Chân trụ $C$ nằm giữa $E$ và $A$, đầu trụ $D$ chạm mép sàn $EB$. Biết $EC=3$ m, $CA=2$ m và $AB=1{,}5$ m. Tính chiều cao của trụ đỡ.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" role=\"img\"><title>E, C, A thẳng hàng và E, D, B thẳng hàng.</title><line x1=\"34.000\" y1=\"153.000\" x2=\"272.000\" y2=\"153.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"34.000\" y1=\"153.000\" x2=\"272.000\" y2=\"81.600\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"272.000\" y1=\"153.000\" x2=\"272.000\" y2=\"81.600\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"176.800\" y1=\"153.000\" x2=\"176.800\" y2=\"110.160\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"266.000\" y1=\"153.000\" x2=\"266.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"266.000\" y1=\"147.000\" x2=\"272.000\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"170.800\" y1=\"153.000\" x2=\"170.800\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"170.800\" y1=\"147.000\" x2=\"176.800\" y2=\"147.000\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"34.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"26.000\" y=\"166.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">E</text><circle cx=\"176.800\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"176.800\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">C</text><circle cx=\"176.800\" cy=\"110.160\" r=\"2.25\" fill=\"black\" /><text x=\"169.800\" y=\"103.160\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">D</text><circle cx=\"272.000\" cy=\"153.000\" r=\"2.25\" fill=\"black\" /><text x=\"272.000\" y=\"170.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">A</text><circle cx=\"272.000\" cy=\"81.600\" r=\"2.25\" fill=\"black\" /><text x=\"280.000\" y=\"75.600\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"italic\">B</text><text x=\"105.400\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">3 m</text><text x=\"224.400\" y=\"183.000\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">2 m</text><text x=\"199.800\" y=\"135.580\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">?</text><text x=\"293.000\" y=\"121.300\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"14\" font-style=\"normal\">1,5 m</text></svg>",
+    "tu_khoa": [
+      "vuông góc",
+      "nằm giữa",
+      "chiều cao của trụ đỡ"
+    ],
+    "cho_hoi": {
+      "cho": "$C$ nằm giữa $E$ và $A$, $D$ thuộc $EB$, $CD$ và $AB$ vuông góc với $EA$. Biết $EC=3$ m, $CA=2$ m và $AB=1{,}5$ m.",
+      "hoi": "Tính chiều cao của trụ đỡ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Vì $CD$ và $AB$ cùng vuông góc với $EA$ nên $CD\\parallel AB$.",
+            "d": 0.25
+          },
+          {
+            "t": "Vì $C$ nằm giữa $E$ và $A$ nên $EA=EC+CA=3+2=5$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Trong tam giác $EAB$, theo hệ quả của định lí Thalès với $CD\\parallel AB$, ta có $\\dfrac{CD}{AB}=\\dfrac{EC}{EA}$, hay $\\dfrac{CD}{1{,}5}=\\dfrac{3}{5}$.",
+            "d": 0.25
+          },
+          {
+            "t": "Suy ra $CD=\\dfrac{1{,}5\\cdot 3}{5}=0{,}9$ m. Vậy chiều cao của trụ đỡ là $0{,}9$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Ghép sai các đoạn tương ứng khi lập tỉ lệ, trừ 0,25 điểm ở bước lập tỉ lệ.",
+      "Thiếu đơn vị khi kết luận, trừ 0,25 điểm ở bước cuối."
+    ]
+  }
+]

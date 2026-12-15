@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "L6-B6b-01",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 6, 2026–2027",
+      "vi_tri": "Phần 2, Bài 6b, trang 2 (bản Word)"
+    },
+    "de": "Khu vườn hình chữ nhật dài 34 m, rộng 20 m. Đáy lớn của hồ nước hình thang nằm trên một cạnh dài của vườn, hai đoạn còn lại trên cạnh ấy dài 14 m và 8 m. Đáy bé dài 6 m, chiều cao hồ là 8 m. Phần còn lại trồng cỏ với giá 65 000 đồng/m². Tính chi phí trồng cỏ.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 218\"><polygon points=\"65.00,32.00 323.40,32.00 323.40,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"171.40,184.00 171.40,123.20 217.00,123.20 262.60,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"194.20\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">34 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">20 m</text><text x=\"118.20\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">14 m</text><text x=\"293.00\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text><text x=\"194.20\" y=\"118.20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">6 m</text><text x=\"150.40\" y=\"157.60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text></svg>",
+    "tu_khoa": [
+      "Đáy lớn",
+      "hai đoạn còn lại",
+      "chi phí trồng cỏ"
+    ],
+    "cho_hoi": {
+      "cho": "Vườn 34 m × 20 m, hồ hình thang và đơn giá trồng cỏ.",
+      "hoi": "Tính tiền trồng cỏ ngoài hồ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích vườn là $34\\cdot 20=680$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Đáy lớn của hồ dài $34-14-8=12$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích hồ là $(12+6)\\cdot 8:2=72$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chi phí trồng cỏ là $(680-72)\\cdot 65000=39\\,520\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chỉ trừ một đoạn khi tính đáy lớn (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-02",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 6, 2026–2027",
+      "vi_tri": "Phần 2, Bài 6b, trang 2 (bản Word) – bài song sinh đổi số"
+    },
+    "de": "Khu vườn hình chữ nhật dài 40 m, rộng 24 m. Đáy lớn của hồ nước hình thang nằm trên một cạnh dài của vườn, hai đoạn còn lại trên cạnh ấy dài 16 m và 10 m. Đáy bé dài 8 m, chiều cao hồ là 8 m. Phần còn lại trồng cỏ với giá 72 000 đồng/m². Tính chi phí trồng cỏ.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 383 218\"><polygon points=\"65.00,32.00 318.33,32.00 318.33,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"166.33,184.00 166.33,133.33 217.00,133.33 255.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"191.67\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">40 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">24 m</text><text x=\"115.67\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">16 m</text><text x=\"286.67\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">10 m</text><text x=\"191.67\" y=\"128.33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text><text x=\"145.33\" y=\"162.67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text></svg>",
+    "tu_khoa": [
+      "Đáy lớn",
+      "hai đoạn còn lại",
+      "chi phí trồng cỏ"
+    ],
+    "cho_hoi": {
+      "cho": "Vườn 40 m × 24 m, hồ hình thang và đơn giá trồng cỏ.",
+      "hoi": "Tính tiền trồng cỏ ngoài hồ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích vườn là $40\\cdot 24=960$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Đáy lớn của hồ dài $40-16-10=14$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích hồ là $(14+8)\\cdot 8:2=88$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chi phí trồng cỏ là $(960-88)\\cdot 72000=62\\,784\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chỉ trừ một đoạn khi tính đáy lớn (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-03",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Chu vi và diện tích – Bài 95, trang PDF 6"
+    },
+    "de": "Mảnh đất gồm hình chữ nhật rộng 40 m, cao 54 m ghép với một tam giác vuông ở phía dưới cạnh phải như hình. Đáy dưới của cả mảnh dài 60 m. Đoạn cạnh phải phía trên tam giác dài 25 m. Tính tiền mua cả mảnh đất với giá 2 triệu đồng/m².",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 299 218\"><polygon points=\"65.00,32.00 177.59,32.00 177.59,102.37 233.89,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"177.59,102.37 177.59,184.00\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"121.30\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">40 m</text><text x=\"40.00\" y=\"111.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">54 m</text><text x=\"202.59\" y=\"67.78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">25 m</text><text x=\"149.44\" y=\"203.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">60 m</text></svg>",
+    "tu_khoa": [
+      "tam giác vuông",
+      "cả mảnh đất"
+    ],
+    "cho_hoi": {
+      "cho": "Đất gồm hai hình, giá 2 triệu đồng/m².",
+      "hoi": "Tính tiền mua đất."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích hình chữ nhật là $40\\cdot 54=2\\,160$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Hai cạnh góc vuông dài $60-40=20$ m và $54-25=29$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích cả mảnh đất là $2160+20\\cdot 29:2=2\\,450$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy số tiền mua đất là $2450\\cdot 2=4\\,900$ triệu đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Quên chia hai khi tính diện tích tam giác (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-04",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Chu vi và diện tích – Bài 97, trang PDF 6–7 – gộp ý a, b"
+    },
+    "de": "Mảnh đất hình chữ nhật dài 12 m. Luống hoa hình bình hành có đáy 8 m, diện tích 80 m² và chiều cao bằng chiều rộng mảnh đất. Phần còn lại trồng cỏ. Công trồng hoa là 50 000 đồng/m², trồng cỏ là 40 000 đồng/m². Tính tổng tiền công.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 218\"><polygon points=\"65.00,32.00 247.40,32.00 247.40,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,32.00 186.60,32.00 247.40,184.00 125.80,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"156.20\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">?</text><text x=\"125.80\" y=\"49.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text></svg>",
+    "tu_khoa": [
+      "hình bình hành",
+      "Phần còn lại",
+      "tổng tiền công"
+    ],
+    "cho_hoi": {
+      "cho": "Luống hoa và phần cỏ có đơn giá khác nhau.",
+      "hoi": "Tính tổng tiền công hoa và cỏ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Chiều rộng mảnh đất là $80:8=10$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích đất là $12\\cdot 10=120$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích trồng cỏ là $12\\cdot 10-80=40$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tổng tiền công là $80\\cdot 50000+40\\cdot 40000=5\\,600\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Dùng cùng đơn giá cho cả hai phần (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-05",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 286, trang PDF 37 – gộp ý a, b"
+    },
+    "de": "Mảnh đất hình chữ nhật dài 12 m, rộng 8 m. Luống hoa hình bình hành có đáy bằng nửa cạnh dài và chiều cao bằng chiều rộng mảnh đất. Phần còn lại trồng cỏ. Công trồng hoa là 40 000 đồng/m², trồng cỏ là 30 000 đồng/m². Tính tổng tiền công.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,32.00 179.00,32.00 293.00,184.00 179.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text><text x=\"122.00\" y=\"49.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">½ cạnh dài</text></svg>",
+    "tu_khoa": [
+      "hình bình hành",
+      "Phần còn lại",
+      "tổng tiền công"
+    ],
+    "cho_hoi": {
+      "cho": "Luống hoa và phần cỏ có đơn giá khác nhau.",
+      "hoi": "Tính tổng tiền công hoa và cỏ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Đáy luống hoa dài $12:2=6$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích luống hoa là $6\\cdot 8=48$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích trồng cỏ là $12\\cdot 8-48=48$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tổng tiền công là $48\\cdot 40000+48\\cdot 30000=3\\,360\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Dùng cùng đơn giá cho cả hai phần (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-06",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Chu vi và diện tích – Bài 108, trang PDF 8 – gộp ý a, b"
+    },
+    "de": "Vườn hình chữ nhật dài 25 m, rộng 20 m. Ở bốn góc có bốn bồn hoa hồng hình vuông cạnh 5 m. Phần còn lại trồng hoa cúc. Công trồng mỗi mét vuông hoa hồng là 50 000 đồng, hoa cúc là 40 000 đồng. Tính tổng tiền công.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 218\"><polygon points=\"65.00,32.00 255.00,32.00 255.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,32.00 103.00,32.00 103.00,70.00 65.00,70.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,146.00 103.00,146.00 103.00,184.00 65.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"217.00,32.00 255.00,32.00 255.00,70.00 217.00,70.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"217.00,146.00 255.00,146.00 255.00,184.00 217.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"160.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">25 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">20 m</text><text x=\"84.00\" y=\"86.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">5 m</text></svg>",
+    "tu_khoa": [
+      "bốn bồn",
+      "Phần còn lại",
+      "tổng tiền công"
+    ],
+    "cho_hoi": {
+      "cho": "Bốn bồn cạnh 5 m trong vườn 25 m × 20 m và hai đơn giá.",
+      "hoi": "Tính tiền công cả vườn."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích bốn bồn hoa hồng là $4\\cdot 5\\cdot 5=100$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích trồng hoa cúc là $25\\cdot 20-100=400$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Tiền công trồng hoa hồng là $100\\cdot 50000=5\\,000\\,000$ đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tổng tiền công là $5000000+400\\cdot 40000=21\\,000\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chỉ tính diện tích một bồn (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-07",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Chuyên đề thực tế số nguyên và hình học Toán 6",
+      "vi_tri": "Phần B, Dạng 1, Ví dụ mẫu, trang PDF 2"
+    },
+    "de": "Vườn hình chữ nhật dài 30 m, rộng 18 m. Ở giữa là bồn hoa hình thoi có hai đường chéo dài 12 m và 8 m. Phần còn lại trồng cỏ với giá 60 000 đồng/m². Tính chi phí trồng cỏ.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 383 218\"><polygon points=\"65.00,32.00 318.33,32.00 318.33,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"141.00,108.00 191.67,74.22 242.33,108.00 191.67,141.78\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"141.00,108.00 242.33,108.00\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><polyline points=\"191.67,74.22 191.67,141.78\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"191.67\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">30 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">18 m</text><text x=\"125.44\" y=\"103.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"217.67\" y=\"69.22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text></svg>",
+    "tu_khoa": [
+      "hình thoi",
+      "hai đường chéo",
+      "Phần còn lại"
+    ],
+    "cho_hoi": {
+      "cho": "Vườn 30 m × 18 m, bồn hoa có hai đường chéo 12 m và 8 m.",
+      "hoi": "Tính tiền trồng cỏ."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích vườn là $30\\cdot 18=540$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích bồn hoa là $12\\cdot 8:2=48$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích trồng cỏ là $540-48=492$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chi phí trồng cỏ là $492\\cdot 60000=29\\,520\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Quên chia hai khi tính diện tích hình thoi (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-08",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Chuyên đề thực tế số nguyên và hình học Toán 6",
+      "vi_tri": "Phần B, Dạng 1, Bài 1 (đổi tiền thu thành chi phí trồng rau), trang PDF 2–3"
+    },
+    "de": "Mảnh đất hình thang cân có hai đáy 40 m và 24 m, chiều cao 15 m. Trong mảnh đất có ao hình chữ nhật dài 12 m, rộng 8 m. Phần còn lại trồng rau với chi phí 25 000 đồng/m². Tính chi phí trồng rau.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 165\"><polygon points=\"118.00,32.00 277.00,32.00 330.00,131.38 65.00,131.38\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"157.75,58.50 237.25,58.50 237.25,111.50 157.75,111.50\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"118.00,32.00 118.00,131.38\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"197.50\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">24 m</text><text x=\"197.50\" y=\"150.38\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">40 m</text><text x=\"118.00\" y=\"81.69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\" dx=\"20\">15 m</text><text x=\"197.50\" y=\"54.50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"257.25\" y=\"89.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text></svg>",
+    "tu_khoa": [
+      "hai đáy",
+      "ao hình chữ nhật",
+      "Phần còn lại"
+    ],
+    "cho_hoi": {
+      "cho": "Đất hình thang, ao 12 m × 8 m và đơn giá trồng rau.",
+      "hoi": "Tính tiền trồng rau."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích đất là $(40+24)\\cdot 15:2=480$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích ao là $12\\cdot 8=96$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích trồng rau là $480-96=384$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chi phí trồng rau là $384\\cdot 25000=9\\,600\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Tính chi phí trên cả phần ao (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-09",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Chuyên đề thực tế số nguyên và hình học Toán 6",
+      "vi_tri": "Phần C2, Bài 8, ý b, trang PDF 4–5"
+    },
+    "de": "Khu đất gồm hình chữ nhật 24 m × 15 m ghép với hình thang cân theo cạnh chung dài 24 m. Đáy kia dài 12 m, mỗi cạnh bên dài 10 m. Người ta rào quanh khu đất, chừa một cổng rộng 4 m. Tính tiền mua lưới với giá 55 000 đồng/m.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 289 218\"><polygon points=\"65.00,84.87 223.61,84.87 223.61,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,84.87 104.65,32.00 183.96,32.00 223.61,84.87\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"144.30\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">24 m</text><text x=\"41.00\" y=\"135.13\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">15 m</text><text x=\"144.30\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"60.83\" y=\"58.43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">10 m</text><text x=\"144.30\" y=\"177.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">Cổng 4 m</text><path d=\"M131.09 184 H157.52\" stroke=\"white\" stroke-width=\"3\"/></svg>",
+    "tu_khoa": [
+      "cạnh chung",
+      "rào quanh",
+      "chừa một cổng"
+    ],
+    "cho_hoi": {
+      "cho": "Hai hình chung cạnh 24 m, cổng rộng 4 m.",
+      "hoi": "Tính tiền mua lưới."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Ba cạnh ngoài của hình chữ nhật dài tổng cộng $24+2\\cdot 15=54$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Ba cạnh ngoài của hình thang dài tổng cộng $12+2\\cdot 10=32$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Chiều dài lưới cần mua là $54+32-4=82$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tiền mua lưới là $82\\cdot 55000=4\\,510\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Tính cả cạnh chung vào chiều dài rào (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-10",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 274, trang PDF 35 – ý a, b và tiền công ở ý e"
+    },
+    "de": "Bồn hoa hình chữ nhật dài 18 m, rộng 10 m. Lối đi rộng 2 m nằm phía ngoài, dọc một cạnh dài và một cạnh rộng kề nhau. Ô vuông nối hai dải ở góc cũng được lát. Công lát là 40 000 đồng/m². Tính tiền công lát lối đi.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 383 218\"><polygon points=\"65.00,32.00 318.33,32.00 318.33,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,57.33 293.00,57.33 293.00,184.00 65.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">18 m</text><text x=\"41.00\" y=\"124.67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">10 m</text><text x=\"305.67\" y=\"25.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">2 m</text></svg>",
+    "tu_khoa": [
+      "phía ngoài",
+      "Ô vuông nối hai dải",
+      "tiền công"
+    ],
+    "cho_hoi": {
+      "cho": "Bồn 18 m × 10 m và hai dải rộng 2 m có lát cả góc.",
+      "hoi": "Tính tiền công lát."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Hình chữ nhật bao ngoài dài $18+2=20$ m, rộng $10+2=12$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích hình chữ nhật bao ngoài là $20\\cdot 12=240$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích lối đi là $240-18\\cdot 10=60$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tiền công lát là $60\\cdot 40000=2\\,400\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Bỏ sót ô vuông ở góc nối (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-11",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 277, trang PDF 36 – ý a, c, d"
+    },
+    "de": "Vườn hình vuông có chu vi 104 m. Lối đi nằm sát bốn cạnh phía trong, bao quanh khu hoa hình vuông có chu vi 88 m. Tính tiền lát toàn bộ lối đi với giá 110 000 đồng/m².",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 218\"><polygon points=\"65.00,32.00 217.00,32.00 217.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"76.69,43.69 205.31,43.69 205.31,172.31 76.69,172.31\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"141.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">Chu vi ngoài 104 m</text><text x=\"141.00\" y=\"108.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">Chu vi 88 m</text></svg>",
+    "tu_khoa": [
+      "chu vi 104 m",
+      "chu vi 88 m",
+      "toàn bộ lối đi"
+    ],
+    "cho_hoi": {
+      "cho": "Hai hình vuông có chu vi 104 m và 88 m.",
+      "hoi": "Tính chi phí lát phần giữa hai hình vuông."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Cạnh vườn dài $104:4=26$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Cạnh khu hoa dài $88:4=22$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích lối đi là $26\\cdot 26-22\\cdot 22=192$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy số tiền lát lối đi là $192\\cdot 110000=21\\,120\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Lấy hiệu hai chu vi làm diện tích lối đi (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B6b-12",
+    "slot": "L6-B6b",
+    "muc": "VD",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 279, trang PDF 36 – ý c–e, cho trước kích thước sân ở ý b"
+    },
+    "de": "Sân hình chữ nhật dài 24 m, rộng 16 m. Một góc sân là bồn hoa hình tam giác vuông có hai cạnh góc vuông 8 m và 6 m. Phần còn lại trồng cỏ. Mỗi bao phân đủ bón 28 m² cỏ, giá 125 000 đồng. Chỉ mua bao nguyên. Tính chi phí thấp nhất để mua đủ phân.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,184.00 141.00,184.00 65.00,127.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">24 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">16 m</text><text x=\"103.00\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text><text x=\"45.00\" y=\"159.50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">6 m</text></svg>",
+    "tu_khoa": [
+      "tam giác vuông",
+      "Phần còn lại",
+      "bao nguyên"
+    ],
+    "cho_hoi": {
+      "cho": "Sân 24 m × 16 m, bồn tam giác và định mức 28 m²/bao.",
+      "hoi": "Tính chi phí mua đủ phân."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích bồn hoa là $8\\cdot 6:2=24$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích cỏ là $24\\cdot 16-24=360$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vì 12 bao chỉ đủ cho $12\\cdot 28=336$ m² còn 13 bao đủ cho $13\\cdot 28=364$ m² nên cần ít nhất 13 bao.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy số tiền mua phân là $13\\cdot 125000=1\\,625\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Làm tròn số bao xuống (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-01",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 6, 2026–2027",
+      "vi_tri": "Phần 2, Bài 7, trang 3 (bản Word)"
+    },
+    "de": "Trường THCS Nguyễn An Khương dành khu đất hình chữ nhật có diện tích 240 m², dài 20 m để làm hồ bơi và lối đi. Lối đi rộng đều 1 m nằm trong khu đất, dọc hai cạnh dài và một cạnh rộng của hồ.<br>a) Tính diện tích lối đi.<br>b) Gạch vuông lát vừa đủ lối đi, bỏ qua mạch vữa và hao hụt. Tiền mua gạch là 4 800 000 đồng, mỗi thùng giá 120 000 đồng và có 5 viên. Tính cạnh viên gạch theo xăng-ti-mét.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 383 218\"><polygon points=\"65.00,32.00 318.33,32.00 318.33,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"77.67,44.67 318.33,44.67 318.33,171.33 77.67,171.33\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"191.67\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">20 m</text><text x=\"206.87\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">Hồ bơi</text><text x=\"71.33\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">1 m</text></svg>",
+    "tu_khoa": [
+      "hai cạnh dài và một cạnh rộng",
+      "lát vừa đủ",
+      "5 viên"
+    ],
+    "cho_hoi": {
+      "cho": "Khu đất 240 m², dài 20 m, lối đi rộng 1 m ở ba phía và dữ kiện mua gạch.",
+      "hoi": "Tính diện tích lối đi và cạnh viên gạch."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "Chiều rộng khu đất là $240:20=12$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Hồ dài $20-1=19$ m, rộng $12-2\\cdot 1=10$ m. Vậy diện tích lối đi là $240-19\\cdot 10=50$ m².",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Số viên gạch là $4800000:120000\\cdot 5=200$ viên.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích mỗi viên là $50\\cdot 10000:200=2\\,500$ cm². Ta có $50\\cdot 50=2\\,500$. Vậy cạnh mỗi viên gạch dài 50 cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Trừ hai lần bề rộng lối đi ở cả hai chiều của hồ (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-02",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề minh họa CK I Toán 6, 2026–2027",
+      "vi_tri": "Phần 2, Bài 7, trang 3 (bản Word) – bài song sinh đổi số (bộ số ở Chuyên đề, Phần B, Dạng 6, Bài 20, trang PDF 3–4)"
+    },
+    "de": "Trường THCS Nguyễn An Khương dành khu đất hình chữ nhật có diện tích 600 m², dài 30 m để làm hồ bơi và lối đi. Lối đi rộng đều 2 m nằm trong khu đất, dọc hai cạnh dài và một cạnh rộng của hồ.<br>a) Tính diện tích lối đi.<br>b) Gạch vuông lát vừa đủ lối đi, bỏ qua mạch vữa và hao hụt. Tiền mua gạch là 22 800 000 đồng, mỗi thùng giá 120 000 đồng và có 5 viên. Tính cạnh viên gạch theo xăng-ti-mét.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"80.20,47.20 293.00,47.20 293.00,168.80 80.20,168.80\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">30 m</text><text x=\"192.68\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">Hồ bơi</text><text x=\"72.60\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">2 m</text></svg>",
+    "tu_khoa": [
+      "hai cạnh dài và một cạnh rộng",
+      "lát vừa đủ",
+      "5 viên"
+    ],
+    "cho_hoi": {
+      "cho": "Khu đất 600 m², dài 30 m, lối đi rộng 2 m ở ba phía và dữ kiện mua gạch.",
+      "hoi": "Tính diện tích lối đi và cạnh viên gạch."
+    },
+    "y": [
+      {
+        "nhan": "a)",
+        "buoc": [
+          {
+            "t": "Chiều rộng khu đất là $600:30=20$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Hồ dài $30-2=28$ m, rộng $20-2\\cdot 2=16$ m. Vậy diện tích lối đi là $600-28\\cdot 16=152$ m².",
+            "d": 0.25
+          }
+        ]
+      },
+      {
+        "nhan": "b)",
+        "buoc": [
+          {
+            "t": "Số viên gạch là $22800000:120000\\cdot 5=950$ viên.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích mỗi viên là $152\\cdot 10000:950=1\\,600$ cm². Ta có $40\\cdot 40=1\\,600$. Vậy cạnh mỗi viên gạch dài 40 cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Trừ hai lần bề rộng lối đi ở cả hai chiều của hồ (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-03",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 268, trang PDF 34 – ý a–c, gộp thành bài tìm diện tích từ chu vi"
+    },
+    "de": "Một sân được tạo từ hình chữ nhật 24 m × 16 m bằng cách khoét vào giữa cạnh dài một rãnh hình chữ nhật rộng 8 m. Chu vi sân sau khi khoét là 90 m. Tính diện tích sân còn lại.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 141.00,32.00 141.00,79.50 217.00,79.50 217.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">24 m</text><text x=\"40.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">16 m</text><text x=\"179.00\" y=\"24.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">8 m</text><text x=\"179.00\" y=\"63.50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">?</text></svg>",
+    "tu_khoa": [
+      "khoét vào giữa cạnh dài",
+      "Chu vi sân sau khi khoét",
+      "diện tích sân còn lại"
+    ],
+    "cho_hoi": {
+      "cho": "Kích thước ban đầu, bề rộng rãnh và chu vi mới.",
+      "hoi": "Tìm diện tích sau khi khoét."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Chu vi ban đầu là $2\\cdot (24+16)=80$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Đáy rãnh thay cho một đoạn bằng nó trên cạnh dài, nên chu vi tăng thêm hai lần độ sâu.",
+            "d": 0.25
+          },
+          {
+            "t": "Độ sâu rãnh là $(90-80):2=5$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy diện tích sân còn lại là $24\\cdot 16-8\\cdot 5=344$ m².",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Lấy toàn bộ độ tăng chu vi làm độ sâu (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-04",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 270, trang PDF 34 – rút ý a–d"
+    },
+    "de": "Vườn hình chữ nhật dài 30 m, rộng 22 m. Hai lối đi rộng 2 m cắt nhau vuông góc ở giữa vườn, mỗi lối chạy suốt một chiều. Phần còn lại trồng rau, mỗi mét vuông thu 5 kg. Người trồng giữ lại 80 kg và bán số còn lại với giá 12 000 đồng/kg. Tính tiền bán rau.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 337 218\"><polygon points=\"65.00,32.00 272.27,32.00 272.27,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,32.00 161.73,32.00 161.73,101.09 65.00,101.09\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,114.91 161.73,114.91 161.73,184.00 65.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"175.55,32.00 272.27,32.00 272.27,101.09 175.55,101.09\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"175.55,114.91 272.27,114.91 272.27,184.00 175.55,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"168.64\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">30 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">22 m</text><text x=\"168.64\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">2 m</text></svg>",
+    "tu_khoa": [
+      "cắt nhau vuông góc",
+      "giữ lại 80 kg",
+      "tiền bán rau"
+    ],
+    "cho_hoi": {
+      "cho": "Hai dải rộng 2 m, năng suất, lượng giữ lại và giá bán.",
+      "hoi": "Tính số tiền thu được."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích hai lối đi là $30\\cdot 2+22\\cdot 2-2\\cdot 2=100$ m² vì ô vuông ở giao điểm đã được tính hai lần.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích trồng rau là $30\\cdot 22-100=560$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Khối lượng rau bán là $560\\cdot 5-80=2\\,720$ kg.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tiền bán rau là $2720\\cdot 12000=32\\,640\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Tính hai lần diện tích phần giao của hai lối (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-05",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 273, trang PDF 35 – ý a, b"
+    },
+    "de": "Sân chữ L được tạo từ hình chữ nhật 20 m × 14 m bằng cách bỏ một góc hình chữ nhật sâu 4 m. Lát phần còn lại hết 20 480 000 đồng với giá 80 000 đồng/m². Tìm chiều dài phần góc đã bỏ.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 347 218\"><polygon points=\"65.00,32.00 217.00,32.00 217.00,75.43 282.14,75.43 282.14,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"173.57\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">20 m</text><text x=\"41.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">14 m</text><text x=\"239.00\" y=\"57.71\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">4 m</text><text x=\"249.57\" y=\"90.43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">?</text></svg>",
+    "tu_khoa": [
+      "bỏ một góc",
+      "phần còn lại",
+      "chiều dài phần góc"
+    ],
+    "cho_hoi": {
+      "cho": "Chi phí và đơn giá lát sân chữ L, kích thước ngoài và độ sâu góc khuyết.",
+      "hoi": "Tìm chiều dài góc khuyết."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích phần đã lát là $20480000:80000=256$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích hình chữ nhật ban đầu là $20\\cdot 14=280$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích góc đã bỏ là $280-256=24$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy chiều dài góc đã bỏ là $24:4=6$ m.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Dùng diện tích sân đã lát để chia cho độ sâu (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-06",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 275, trang PDF 36 – ý a, c, d"
+    },
+    "de": "Tiền công trải kín nền phòng hình chữ nhật dài 12 m là 960 000 đồng, đơn giá công 10 000 đồng/m². Thảm bán nguyên cuộn, mỗi cuộn rộng 2 m, dài 15 m, giá 320 000 đồng. Có thể cắt ghép và tận dụng mọi mảnh. Tính số tiền ít nhất để mua thảm và trả công.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">?</text></svg>",
+    "tu_khoa": [
+      "bán nguyên cuộn",
+      "tận dụng mọi mảnh",
+      "mua thảm và trả công"
+    ],
+    "cho_hoi": {
+      "cho": "Tiền công, đơn giá công, kích thước và giá một cuộn.",
+      "hoi": "Tìm tổng chi phí nhỏ nhất."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích nền là $960000:10000=96$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích một cuộn thảm là $2\\cdot 15=30$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Ba cuộn chỉ phủ $3\\cdot 30=90$ m², bốn cuộn phủ $4\\cdot 30=120$ m² nên cần ít nhất 4 cuộn vì được cắt ghép.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tổng tiền ít nhất là $4\\cdot 320000+960000=2\\,240\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Làm tròn xuống số cuộn phải mua (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-07",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Hình học – Bài 300, trang PDF 38"
+    },
+    "de": "Sân chơi hình chữ nhật dài 20 m, rộng 12 m. Phương án 1 dùng gạch vuông cạnh 80 cm, giá 200 000 đồng/viên, công lát 20 000 đồng/m². Phương án 2 dùng gạch vuông cạnh 50 cm, giá 50 000 đồng/viên, công lát 25 000 đồng/m². Bỏ qua mạch vữa và hao hụt. Phương án nào ít tốn tiền hơn và ít hơn bao nhiêu?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 383 218\"><polygon points=\"65.00,32.00 318.33,32.00 318.33,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"191.67\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">20 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text></svg>",
+    "tu_khoa": [
+      "giá 200 000 đồng/viên",
+      "công lát",
+      "ít tốn tiền hơn"
+    ],
+    "cho_hoi": {
+      "cho": "Hai phương án khác cả kích thước gạch, giá gạch và công lát.",
+      "hoi": "So sánh tổng tiền và tính chênh lệch."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích sân là $20\\cdot 12=240$ m². Số viên của hai phương án lần lượt là $240\\cdot 10000:(80\\cdot 80)=375$ và $240\\cdot 10000:(50\\cdot 50)=960$ viên.",
+            "d": 0.25
+          },
+          {
+            "t": "Tổng tiền phương án 1 là $375\\cdot 200000+240\\cdot 20000=79\\,800\\,000$ đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Tổng tiền phương án 2 là $960\\cdot 50000+240\\cdot 25000=54\\,000\\,000$ đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy phương án 2 ít tốn hơn $79800000-54000000=25\\,800\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chỉ so sánh tiền vật liệu mà bỏ tiền công (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-08",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Thử thách tổng hợp – Bài 319, trang PDF 40 – ý b, c, cho kích thước vườn từ ý a"
+    },
+    "de": "Vườn hình chữ nhật dài 30 m, rộng 20 m. Hai lối đi chạy suốt hai chiều, vuông góc và cắt nhau ở giữa vườn. Chúng có cùng bề rộng, bằng một trong ba giá trị 1 m, 2 m, 3 m. Phần còn lại trồng rau, thu 4 kg/m² và bán hết với giá 12 000 đồng/kg, được 24 192 000 đồng. Tìm bề rộng mỗi lối đi.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,32.00 171.40,32.00 171.40,100.40 65.00,100.40\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"65.00,115.60 171.40,115.60 171.40,184.00 65.00,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"186.60,32.00 293.00,32.00 293.00,100.40 186.60,100.40\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"186.60,115.60 293.00,115.60 293.00,184.00 186.60,184.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">30 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">20 m</text><text x=\"179.00\" y=\"202.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">?</text></svg>",
+    "tu_khoa": [
+      "cùng bề rộng",
+      "một trong ba giá trị",
+      "bán hết"
+    ],
+    "cho_hoi": {
+      "cho": "Ba bề rộng có thể có, tiền bán rau, giá và năng suất.",
+      "hoi": "Xác định bề rộng lối đi."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích trồng rau là $24192000:12000:4=504$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích lối đi là $30\\cdot 20-504=96$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Nếu rộng $x$ mét, diện tích hai lối là $30x+20x-x^2$ (m²) vì phải trừ ô vuông chung.",
+            "d": 0.25
+          },
+          {
+            "t": "Thử lần lượt 1, 2, 3 m được $50\\cdot 1-1\\cdot 1=49$, $50\\cdot 2-2\\cdot 2=96$, $50\\cdot 3-3\\cdot 3=141$ m². Vậy chỉ bề rộng 2 m cho đúng 96 m².",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Bỏ phần diện tích chung khi thử bề rộng (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-09",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Đề cương ôn tập CK I Toán 6 (DeCuong6_v6_HocSinh)",
+      "vi_tri": "Thử thách tổng hợp – Bài 322, trang PDF 41 – ý b–d, cho diện tích cỏ từ ý a"
+    },
+    "de": "Vườn hình chữ nhật dài 14 m, rộng 10 m. Ngoài bồn hoa hình thoi, phần đất trồng cỏ có diện tích 100 m². Cần mua hạt để gieo đủ phần cỏ này. Túi A gieo đủ 6 m², giá 80 000 đồng. Túi B gieo đủ 10 m², giá 125 000 đồng. Chỉ mua nguyên túi, có thể phối hợp hai loại. Cửa hàng còn nhiều túi A nhưng chỉ có 6 túi B. Hỏi cách mua ít tiền nhất và số tiền phải trả.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 343 218\"><polygon points=\"65.00,32.00 277.80,32.00 277.80,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"95.40,108.00 171.40,47.20 247.40,108.00 171.40,168.80\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"171.40\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">14 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">10 m</text><text x=\"171.40\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">Bồn hoa</text></svg>",
+    "tu_khoa": [
+      "nguyên túi",
+      "chỉ có 6 túi B",
+      "ít tiền nhất"
+    ],
+    "cho_hoi": {
+      "cho": "Cần phủ 100 m², có hai loại túi và nhiều nhất 6 túi B.",
+      "hoi": "Tìm cách mua ít tiền nhất."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Với mỗi số túi B, chọn số túi A nhỏ nhất sao cho tổng diện tích gieo được ít nhất 100 m².",
+            "d": 0.25
+          },
+          {
+            "t": "Nếu mua 0, 1, 2, 3 túi B, lần lượt cần 17, 15, 14, 12 túi A. Tổng tiền tương ứng là 1360, 1325, 1370, 1335 nghìn đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Nếu mua 4, 5, 6 túi B, lần lượt cần 10, 9, 7 túi A. Tổng tiền tương ứng là 1300, 1345, 1310 nghìn đồng.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy trong bảy trường hợp, mua 10 túi A và 4 túi B ít tiền nhất, hết $10\\cdot 80000+4\\cdot 125000=1\\,300\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Chọn phương án mà chưa kiểm tra các số túi B còn lại (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-10",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Chuyên đề thực tế số nguyên và hình học Toán 6",
+      "vi_tri": "Phần C2, Bài 10, ý b–c (lấy dữ kiện khung và câu hỏi tối đa), trang PDF 5"
+    },
+    "de": "Một biển quảng cáo hình vuông cạnh 120 cm có hình thoi nối bốn trung điểm các cạnh. Khung thép gồm bốn cạnh hình vuông và hai đường chéo của hình thoi. Có 20 cây thép dài 6 m mỗi cây. Mỗi đoạn làm khung phải liền một thanh, bỏ qua hao hụt cắt và mối hàn. Làm được nhiều nhất bao nhiêu khung hoàn chỉnh?",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 218\"><polygon points=\"65.00,32.00 217.00,32.00 217.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"141.00,32.00 217.00,108.00 141.00,184.00 65.00,108.00\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"141.00,32.00 141.00,184.00\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><polyline points=\"65.00,108.00 217.00,108.00\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"141.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">120 cm</text></svg>",
+    "tu_khoa": [
+      "hai đường chéo",
+      "liền một thanh",
+      "nhiều nhất"
+    ],
+    "cho_hoi": {
+      "cho": "Mỗi cây thép dài 6 m, mỗi cạnh vuông và đường chéo hình thoi dài 120 cm.",
+      "hoi": "Tìm số khung hoàn chỉnh tối đa."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Mỗi đường chéo hình thoi nối trung điểm hai cạnh đối diện nên dài 120 cm. Một khung cần $4+2=6$ đoạn dài 120 cm.",
+            "d": 0.25
+          },
+          {
+            "t": "Mỗi cây thép dài 600 cm cắt vừa đủ $600:120=5$ đoạn.",
+            "d": 0.25
+          },
+          {
+            "t": "Có tất cả $20\\cdot 5=100$ đoạn. Làm 16 khung cần $16\\cdot 6=96$ đoạn, còn 17 khung cần $17\\cdot 6=102$ đoạn.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy có thể ghép đủ 16 khung và không đủ thép cho khung thứ 17, nên nhiều nhất là 16 khung.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Làm tròn lên khi chia số đoạn thép cho số đoạn mỗi khung (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-11",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Chuyên đề thực tế số nguyên và hình học Toán 6",
+      "vi_tri": "Phần B, Dạng 3, Bài 9, trang PDF 3"
+    },
+    "de": "Để lát kín một sân hình chữ nhật dài 6 m, rộng 4 m, người ta mua vừa đủ gạch vuông với tổng giá 5 000 000 đồng. Mỗi hộp giá 200 000 đồng và có 6 viên. Bỏ qua mạch vữa và hao hụt. Tính cạnh mỗi viên gạch theo xăng-ti-mét.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 218\"><polygon points=\"65.00,32.00 293.00,32.00 293.00,184.00 65.00,184.00\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"179.00\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">6 m</text><text x=\"36.00\" y=\"112.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">4 m</text></svg>",
+    "tu_khoa": [
+      "vừa đủ",
+      "6 viên",
+      "cạnh mỗi viên"
+    ],
+    "cho_hoi": {
+      "cho": "Sân 6 m × 4 m, tiền mua gạch và quy cách hộp.",
+      "hoi": "Tính cạnh viên gạch."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Diện tích sân là $6\\cdot 4\\cdot 10000=240\\,000$ cm².",
+            "d": 0.25
+          },
+          {
+            "t": "Số viên gạch là $5000000:200000\\cdot 6=150$ viên.",
+            "d": 0.25
+          },
+          {
+            "t": "Diện tích một viên là $240000:150=1\\,600$ cm².",
+            "d": 0.25
+          },
+          {
+            "t": "Vì $40\\cdot 40=1\\,600$. Vậy cạnh mỗi viên gạch dài 40 cm.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Lấy diện tích viên làm độ dài cạnh (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  },
+  {
+    "id": "L6-B7-12",
+    "slot": "L6-B7",
+    "muc": "VDC",
+    "nguon": {
+      "tai_lieu": "Chuyên đề thực tế số nguyên và hình học Toán 6",
+      "vi_tri": "Phần B, Dạng 2, Bài 6, trang PDF 3"
+    },
+    "de": "Khu đất hình chữ nhật có diện tích 300 m², rộng 12 m. Lối đi rộng 1 m chạy sát phía trong cả bốn cạnh. Người ta lát vừa đủ lối đi bằng gạch vuông cạnh 50 cm. Mỗi hộp có 4 viên, giá 180 000 đồng. Bỏ qua mạch vữa và hao hụt. Tính tiền mua gạch.",
+    "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 193\"><polygon points=\"65.00,32.00 330.00,32.00 330.00,159.20 65.00,159.20\" fill=\"#ddd\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"75.60,42.60 319.40,42.60 319.40,148.60 75.60,148.60\" fill=\"white\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"197.50\" y=\"23.00\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">?</text><text x=\"36.00\" y=\"99.60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">12 m</text><text x=\"70.30\" y=\"177.20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"black\">1 m</text></svg>",
+    "tu_khoa": [
+      "phía trong cả bốn cạnh",
+      "lát vừa đủ",
+      "4 viên"
+    ],
+    "cho_hoi": {
+      "cho": "Đất rộng 12 m, diện tích 300 m², lối đi 1 m và quy cách hộp gạch.",
+      "hoi": "Tính tiền gạch lát lối đi."
+    },
+    "y": [
+      {
+        "nhan": "",
+        "buoc": [
+          {
+            "t": "Chiều dài khu đất là $300:12=25$ m.",
+            "d": 0.25
+          },
+          {
+            "t": "Phần đất bên trong lối đi dài $25-2=23$ m, rộng $12-2=10$ m. Diện tích lối đi là $300-23\\cdot 10=70$ m².",
+            "d": 0.25
+          },
+          {
+            "t": "Số viên gạch là $70\\cdot 10000:(50\\cdot 50)=280$ viên, ứng với $280:4=70$ hộp.",
+            "d": 0.25
+          },
+          {
+            "t": "Vậy tiền mua gạch là $70\\cdot 180000=12\\,600\\,000$ đồng.",
+            "d": 0.25
+          }
+        ]
+      }
+    ],
+    "tru_diem": [
+      "Trừ bề rộng lối đi một lần thay vì hai lần ở mỗi chiều (trừ 0,25 điểm ở bước tương ứng)."
+    ]
+  }
+]

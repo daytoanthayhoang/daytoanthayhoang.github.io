@@ -1,0 +1,56 @@
+:root{--xanh:#1d4ed8;--xanh2:#dbeafe;--cam:#ea580c;--xam:#64748b;--vien:#e2e8f0;--nen:#f8fafc;--dung:#15803d;--sai:#b91c1c}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--nen);color:#0f172a;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:14px}
+.dau{background:linear-gradient(120deg,#1e3a8a,#2563eb);color:#fff;border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.dau h1{margin:0;font-size:1.25rem}
+.dau .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;font-size:.85rem}
+.chip{background:rgba(255,255,255,.18);border-radius:999px;padding:2px 10px}
+.chip.muc{background:#facc15;color:#422006;font-weight:700}
+.the{background:#fff;border:1px solid var(--vien);border-radius:14px;padding:14px 16px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.the h2{margin:0 0 8px;font-size:1rem;color:var(--xanh);display:flex;align-items:center;gap:8px}
+.so{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--xanh);color:#fff;align-items:center;justify-content:center;font-size:.8rem}
+.nguon{font-size:.85rem;color:var(--xam);background:#f1f5f9;border-left:4px solid #94a3b8;padding:6px 10px;border-radius:6px;margin-bottom:10px}
+.de{font-size:1.08rem}
+.de-hinh{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.de-hinh .de{flex:1 1 380px}
+.hinh{flex:0 1 330px;text-align:center}
+.hinh svg,.hinh-svg{max-width:100%;height:auto}
+.hinh-svg{display:block;margin:6px auto;max-width:380px}
+mark.kw{background:#fde68a;border-bottom:3px solid #f59e0b;padding:0 2px;border-radius:3px}
+.cong-cu{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--vien);background:#fff;padding:7px 12px}
+button:hover{border-color:var(--xanh)}
+button.chinh{background:var(--xanh);color:#fff;border-color:var(--xanh);font-weight:600}
+button.phu{background:var(--xanh2);border-color:#bfdbfe;color:#1e3a8a}
+button:disabled{opacity:.5;cursor:default}
+.chohoi{margin-top:10px;background:#ecfeff;border:1px dashed #06b6d4;border-radius:10px;padding:8px 12px;display:none}
+.dong-ho{font-variant-numeric:tabular-nums;font-weight:700;color:var(--cam)}
+.lc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:10px}
+.lc button{text-align:left;display:flex;gap:8px;align-items:center}
+.lc button b{color:var(--xanh)}
+.lc button.dung{background:#dcfce7;border-color:var(--dung)}
+.lc button.sai{background:#fee2e2;border-color:var(--sai)}
+.lc svg{max-width:110px;height:auto}
+.giaithich{margin-top:10px;padding:10px;border-radius:10px;background:#f0fdf4;border:1px solid #bbf7d0;display:none}
+table.hdc{width:100%;border-collapse:collapse}
+table.hdc td,table.hdc th{border:1px solid #cbd5e1;padding:6px 8px;vertical-align:top}
+table.hdc th{background:#eff6ff}
+table.hdc td.d{width:64px;text-align:center;font-weight:700;color:var(--xanh)}
+table.hdc td.y{width:46px;text-align:center;font-weight:700}
+table.hdc td.ck{width:34px;text-align:center}
+tr.an{display:none}
+tr.moi td{animation:hien .35s}
+@keyframes hien{from{background:#fef9c3}to{background:transparent}}
+.note{display:block;font-size:.85rem;color:#7c2d12;font-style:italic;margin-top:2px}
+.ketqua{font-size:1.1rem;font-weight:700;margin-top:10px}
+.trudiem{margin:8px 0 0;padding-left:20px;color:#7c2d12;font-size:.92rem}
+.dieu-huong{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+select{font:inherit;padding:6px 8px;border-radius:10px;border:1px solid var(--vien);max-width:100%}
+.thongke{display:flex;gap:10px;flex-wrap:wrap;font-size:.85rem;color:var(--xam)}
+.thongke b{color:#0f172a}
+table.bang{border-collapse:collapse;margin:8px 0}
+table.bang td,table.bang th{border:1px solid #94a3b8;padding:4px 10px;text-align:center}
+table.bang th{background:#f1f5f9;font-style:italic}
+@media print{.khong-in{display:none!important}body{background:#fff}.the{border:none;box-shadow:none;padding:0}}
+.lc button{white-space:normal;line-height:1.4}
