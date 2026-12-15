@@ -28,6 +28,11 @@ HK1.nam['2026-2027'] = {
           { slot: 'L6-B6a', ten: 'Bài 6a · Thực tế số nguyên', diem: 1, phut: 10, muc: 'VD' },
           { slot: 'L6-B6b', ten: 'Bài 6b · Thực tế chu vi, diện tích', diem: 1, phut: 10, muc: 'VD' },
           { slot: 'L6-B7', ten: 'Bài 7 · Thực tế hình học (VDC)', diem: 1, phut: 12, muc: 'VDC' }
+        ]},
+        { ten: 'Phần 3 · Luyện thêm cho đủ dạng (ngoài ma trận)', ngoai: true, cau: [
+          { slot: 'L6-BT-SO', ten: 'Trắc nghiệm số học (cộng, trừ, nhân, chia, ước, bội)', diem: 0.25, phut: 1, muc: 'TH' },
+          { slot: 'L6-BT-HINH', ten: 'Nhận biết hình phẳng và tính chất', diem: 0.25, phut: 2, muc: 'NB' },
+          { slot: 'L6-BT-UB', ten: 'Ước, bội, chia hết (tự luận)', diem: 1, phut: 8, muc: 'TH' }
         ]}
       ],
       khoCu: { ten: 'Kho bài luyện 2025 – 2026', ds: [
@@ -58,6 +63,9 @@ HK1.nam['2026-2027'] = {
           { slot: 'L8-B3', ten: 'Bài 3 · Đường trung bình trong thực tế', diem: 1, phut: 8, muc: 'VD' },
           { slot: 'L8-B4', ten: 'Bài 4 · Định lí Thalès trong thực tế', diem: 1, phut: 8, muc: 'VD' },
           { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a, b, c)', diem: 2, phut: 20, muc: 'VDC' }
+        ]},
+        { ten: 'Phần 3 · Luyện thêm cho đủ dạng (ngoài ma trận)', ngoai: true, cau: [
+          { slot: 'L8-BT-RG', ten: 'Rút gọn biểu thức bằng hằng đẳng thức (Dạng 4)', diem: 0.75, phut: 5, muc: 'TH' }
         ]}
       ],
       khoCu: { ten: 'Bài luyện khác', ds: [ ['Lí thuyết tứ giác', '8_tugiac_lythuyet.html'], ['Học hằng đẳng thức', 'hoc-hang-dang-thuc.html'], ['Ôn KTTX 1 đại số 8', 'on-tap-kttx1-dai-so-8.html'] ] }
