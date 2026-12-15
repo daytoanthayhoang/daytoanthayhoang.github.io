@@ -82,8 +82,8 @@
   /* ---------- Toán 8 · Bổ trợ: rút gọn biểu thức bằng hằng đẳng thức ---------- */
   const mono = (c, v, dau) => { if (c === 0) return ''; const a = Math.abs(c); const cs = (a === 1 && v) ? '' : String(a); return (c < 0 ? '-' : (dau ? '+' : '')) + cs + v; };
   const poly = (ts) => { const t = ts.filter((x) => x[0] !== 0); return t.length ? t.map((x, i) => mono(x[0], x[1], i > 0)).join('') : '0'; };
-  G['L8-BT-RG'] = () => {
-    const a = R(1, 6), b = R(1, 6), k = R(0, 4);
+  const rg = (k) => {
+    const a = R(1, 6), b = R(1, 6);
     let de, b1, b2, kq;
     if (k === 0) { // (x+a)^2 - (x-b)(x+b) = 2ax + a^2 + b^2
       de = `(x+${a})^2-(x-${b})(x+${b})`; b1 = `x^2+${2 * a}x+${a * a}-(x^2-${b * b})`; b2 = `x^2+${2 * a}x+${a * a}-x^2+${b * b}`; kq = poly([[2 * a, 'x'], [a * a + b * b, '']]);
@@ -96,11 +96,22 @@
     } else { // (x+a)^2 + (x-a)^2 - 2x^2 = 2a^2
       de = `(x+${a})^2+(x-${a})^2-2x^2`; b1 = `x^2+${2 * a}x+${a * a}+x^2-${2 * a}x+${a * a}-2x^2`; b2 = `(x^2+x^2-2x^2)+(${2 * a}x-${2 * a}x)+(${a * a}+${a * a})`; kq = String(2 * a * a);
     }
-    const kn = !/x/.test(kq);
+    return { de, b1, b2, kq, kn: !/x/.test(kq) };
+  };
+  G['L8-BT-RG'] = () => {
+    const { de, b1, b2, kq, kn } = rg(R(0, 4));
     return { slot: 'L8-BT-RG', muc: 'TH', nguon: MH8('Dạng 4: Rút gọn biểu thức bằng hằng đẳng thức'), hinh: '',
       de: `Rút gọn biểu thức $A=${de}$.` + (kn ? ' Chứng tỏ giá trị của $A$ không phụ thuộc vào giá trị của biến $x$.' : ''),
       tu_khoa: kn ? ['Rút gọn', 'không phụ thuộc'] : ['Rút gọn'], cho_hoi: { cho: 'Biểu thức có hằng đẳng thức', hoi: kn ? 'Rút gọn, kết luận không phụ thuộc x' : 'Biểu thức thu gọn' },
       y: [{ nhan: '', buoc: [{ t: `$A=${b1}$`, d: 0.25, note: 'Khai triển từng hằng đẳng thức, giữ ngoặc khi phía trước có dấu “−”.' }, { t: `$A=${b2}$`, d: 0.25 }, { t: `$A=${kq}$` + (kn ? `. Vậy giá trị của $A$ không phụ thuộc vào giá trị của biến $x$.` : ''), d: 0.25 }] }],
       tru_diem: ['Bỏ ngoặc có dấu “−” đằng trước mà không đổi dấu: sai kết quả.'] };
+  };
+  G['L8-B1'] = () => {
+    const ks = shuffle([0, 1, 2, 3, 4]).slice(0, 3), Y = ks.map(rg);
+    return { slot: 'L8-B1', muc: 'TH', nguon: { tai_lieu: 'Bài sinh tự động theo dạng đề minh họa', vi_tri: 'Đối chiếu: Đề minh họa Toán 8 – Bài 1' }, hinh: '',
+      de: 'Rút gọn các biểu thức sau:<br>' + Y.map((y, i) => `${'abc'[i]}) $${y.de}$`).join(' &nbsp;&nbsp;&nbsp; '),
+      tu_khoa: ['Rút gọn'], cho_hoi: { cho: 'Ba biểu thức có hằng đẳng thức', hoi: 'Biểu thức thu gọn' },
+      y: Y.map((y, i) => ({ nhan: 'abc'[i] + ')', buoc: [{ t: `$${y.de}=${y.b1}$`, d: 0.25, note: 'Khai triển hằng đẳng thức và nhân đơn thức với đa thức; giữ ngoặc khi phía trước có dấu “−”.' }, { t: `$=${y.b2}=${y.kq}$`, d: 0.25 }] })),
+      tru_diem: ['Bỏ ngoặc có dấu “−” đằng trước mà không đổi dấu: sai kết quả.', 'Thu gọn chưa hết các hạng tử đồng dạng: chưa đủ điểm.'] };
   };
 })(HK1.sinh);

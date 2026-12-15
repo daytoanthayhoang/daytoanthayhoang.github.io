@@ -88,10 +88,19 @@
     if (loai === 3) { const a = R(1, 4), c = R(1, 6); return [poly([[a, 'x^3'], [-a * c * c, 'x']]), [`${a === 1 ? '' : a}x(x^2-${c * c})`, `${a === 1 ? '' : a}x(x^2-${c}^2)`, `${a === 1 ? '' : a}x(x-${c})(x+${c})`]]; }
     return [poly([[1, 'x^2'], [-2, 'xy'], [1, 'y^2'], [-m * m, '']]), [`(x^2-2xy+y^2)-${m * m}`, `(x-y)^2-${m}^2`, `(x-y-${m})(x-y+${m})`]];
   }
-  G['L8-B1'] = () => {
+  G['L8-B2'] = () => {
+    const a = yA(), b = Math.random() < 0.6 ? yC() : yB(), c = yD();
+    const hai = (de, st, note) => (st.length === 2 ? [{ t: `$${de}=${st[0]}$`, d: 0.25, note }, { t: `$=${st[1]}$`, d: 0.25 }] : [{ t: `$${de}=${st[0]}$<br>$=${st[1]}$`, d: 0.25, note }, { t: `$=${st[2]}$`, d: 0.25 }]);
+    return { slot: 'L8-B2', muc: 'TH', nguon: MH('Bài 2'), hinh: '',
+      de: `Phân tích các đa thức sau thành nhân tử:<br>a) $${a[0]}$ &nbsp;&nbsp;&nbsp; b) $${b[0]}$<br>c) $${c[0]}$`,
+      tu_khoa: ['Phân tích các đa thức sau thành nhân tử'], cho_hoi: { cho: 'Ba đa thức', hoi: 'Viết mỗi đa thức thành tích' },
+      y: [{ nhan: 'a)', buoc: hai(a[0], a[1], 'Đặt nhân tử chung.') }, { nhan: 'b)', buoc: hai(b[0], b[1], b[2] || 'Nhóm các hạng tử để xuất hiện nhân tử chung.') }, { nhan: 'c)', buoc: hai(c[0], c[1], 'Phối hợp: nhóm để có hằng đẳng thức, rồi dùng hiệu hai bình phương (hoặc đặt nhân tử chung trước).') }],
+      tru_diem: ['Nhóm có dấu “−” trước ngoặc phải đổi dấu các hạng tử trong ngoặc.', 'Chưa phân tích triệt để: chưa đủ điểm.'] };
+  };
+  G['L8-B2-4y'] = () => {
     const a = yA(), b = yB(), c = yC(), d = yD();
     const bA = [{ t: `$${a[0]}=${a[1][0]}$`, d: 0.25 }, { t: `$=${a[1][1]}$`, d: 0.25 }];
-    return { slot: 'L8-B1', muc: 'TH', nguon: MH('Bài 1'), hinh: '',
+    return { slot: 'L8-B2', muc: 'TH', nguon: MH('Bài 2'), hinh: '',
       de: `Phân tích các đa thức sau thành nhân tử:<br>a) $${a[0]}$ &nbsp;&nbsp;&nbsp; b) $${b[0]}$<br>c) $${c[0]}$ &nbsp;&nbsp;&nbsp; d) $${d[0]}$`,
       tu_khoa: ['Phân tích các đa thức sau thành nhân tử'], cho_hoi: { cho: 'Bốn đa thức', hoi: 'Viết mỗi đa thức thành tích' },
       y: [{ nhan: 'a)', buoc: bA },
@@ -115,7 +124,7 @@
     });
     return s + '</svg>';
   };
-  G['L8-B2'] = () => {
+  G['L8-B3'] = () => {
     const chuDe = pick([
       { ten: 'môn thể thao yêu thích nhất', ds: ['Bóng đá', 'Cầu lông', 'Bơi lội', 'Cờ vua', 'Bóng rổ'], dv: 'học sinh' },
       { ten: 'loại trái cây yêu thích nhất', ds: ['Xoài', 'Cam', 'Dưa hấu', 'Chuối', 'Ổi'], dv: 'học sinh' },
@@ -131,7 +140,7 @@
     const qb = pick(ds.filter((d) => d !== sx[0]));
     const [c1, c2] = [sx[0], pick(sx.slice(1).filter((d) => d !== qb))];
     const sl = (d) => N * d[1] / 100;
-    return { slot: 'L8-B2', muc: 'TH', nguon: MH('Bài 2'), hinh: quat(ds),
+    return { slot: 'L8-B3', muc: 'VD', nguon: MH('Bài 3'), hinh: quat(ds),
       de: `Biểu đồ hình quạt tròn bên biểu diễn kết quả khảo sát về ${chuDe.ten} của học sinh khối 8 ở một trường THCS (mỗi học sinh chỉ chọn một phương án). Biết khối 8 của trường có $${S.n(N)}$ học sinh.<br>a) Phương án nào được chọn nhiều nhất? Phương án nào được chọn ít nhất?<br>b) Tính số học sinh khối 8 chọn “${qb[0]}”.<br>c) Số học sinh chọn “${c1[0]}” nhiều hơn số học sinh chọn “${c2[0]}” bao nhiêu em?`,
       tu_khoa: ['nhiều nhất', 'ít nhất', 'nhiều hơn'], cho_hoi: { cho: `Tỉ lệ phần trăm và tổng $${N}$ học sinh`, hoi: 'Lớn nhất, nhỏ nhất; số học sinh; hiệu' },
       y: [{ nhan: 'a)', buoc: [{ t: `Phương án được chọn nhiều nhất là “${sx[0][0]}” ($${sx[0][1]}\\%$).`, d: 0.25 }, { t: `Phương án được chọn ít nhất là “${sx[k - 1][0]}” ($${sx[k - 1][1]}\\%$).`, d: 0.25 }] },

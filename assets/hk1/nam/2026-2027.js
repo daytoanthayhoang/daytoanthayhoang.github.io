@@ -58,14 +58,15 @@ HK1.nam['2026-2027'] = {
           { slot: 'L8-TN8', ten: 'Câu 8 · Tính chất đường phân giác', diem: 0.25, phut: 1, muc: 'NB' }
         ]},
         { ten: 'Phần 2 · Tự luận (8,0 điểm)', cau: [
-          { slot: 'L8-B1', ten: 'Bài 1 · Phân tích đa thức thành nhân tử (a–d)', diem: 2.5, phut: 15, muc: 'TH' },
-          { slot: 'L8-B2', ten: 'Bài 2 · Biểu đồ hình quạt tròn', diem: 1.5, phut: 10, muc: 'TH' },
-          { slot: 'L8-B3', ten: 'Bài 3 · Đường trung bình trong thực tế', diem: 1, phut: 8, muc: 'VD' },
-          { slot: 'L8-B4', ten: 'Bài 4 · Định lí Thalès trong thực tế', diem: 1, phut: 8, muc: 'VD' },
-          { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a: Thalès thuận; b, c: Thalès, đường trung bình, phân giác)', diem: 2, phut: 20, muc: 'VDC', ghiChu: 'Không ra nội dung chỉ giải được bằng hệ quả của định lí Thalès. Nếu em dùng hệ quả để giải bất cứ câu nào vẫn được chấm điểm bình thường, không bị trừ.' }
+          { slot: 'L8-B1', ten: 'Bài 1 · Rút gọn biểu thức (a, b, c)', diem: 1.5, phut: 10, muc: 'TH' },
+          { slot: 'L8-B2', ten: 'Bài 2 · Phân tích đa thức thành nhân tử (a, b, c)', diem: 1.5, phut: 12, muc: 'TH' },
+          { slot: 'L8-B3', ten: 'Bài 3 · Biểu đồ hình quạt tròn', diem: 1.5, phut: 10, muc: 'VD' },
+          { slot: 'L8-B4', ten: 'Bài 4 · Đường trung bình trong thực tế', diem: 1, phut: 8, muc: 'TH' },
+          { slot: 'L8-B5', ten: 'Bài 5 · Hình học tổng hợp (a: Thalès thuận; b, c: Thalès, đường trung bình, phân giác)', diem: 2.5, phut: 20, muc: 'VDC', ghiChu: 'Không ra nội dung chỉ giải được bằng hệ quả của định lí Thalès. Nếu em dùng hệ quả để giải bất cứ câu nào vẫn được chấm điểm bình thường, không bị trừ.' }
         ]},
         { ten: 'Phần 3 · Luyện thêm cho đủ dạng (ngoài ma trận)', ngoai: true, cau: [
-          { slot: 'L8-BT-RG', ten: 'Rút gọn biểu thức bằng hằng đẳng thức (Dạng 4)', diem: 0.75, phut: 5, muc: 'TH' }
+          { slot: 'L8-BT-TL', ten: 'Định lí Thalès trong thực tế (đo chiều cao, khoảng cách)', diem: 1, phut: 8, muc: 'VD' },
+          { slot: 'L8-B2-4y', ten: 'Phân tích đa thức thành nhân tử – bài 4 ý (a–d)', diem: 2.5, phut: 15, muc: 'TH' }
         ]}
       ],
       khoCu: { ten: 'Bài luyện khác', ds: [ ['Lí thuyết tứ giác', '8_tugiac_lythuyet.html'], ['Học hằng đẳng thức', 'hoc-hang-dang-thuc.html'], ['Ôn KTTX 1 đại số 8', 'on-tap-kttx1-dai-so-8.html'] ] }

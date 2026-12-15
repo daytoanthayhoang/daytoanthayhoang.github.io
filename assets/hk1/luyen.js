@@ -108,7 +108,7 @@
   $('bt-cham').onclick = cham;
   $('bt-in').onclick = () => { hienBuoc(true); window.print(); };
   $('chon').onchange = (e) => { chiSo = e.target.value === 'gen' ? null : +e.target.value; moi(); };
-  $('bt-sau').onclick = () => { const B = HK1.bank[Q.slot] || []; if (chiSo != null && B.length) chiSo = (chiSo + 1) % B.length; veChon(); moi(); };
+  $('bt-sau').onclick = () => { const B = HK1.bank[Q.slot] || []; if (chiSo != null && B.length) { if (chiSo + 1 < B.length) chiSo++; else chiSo = HK1.coGen(Q.slot) ? null : 0; } veChon(); moi(); };
   $('bt-truoc').onclick = () => { const B = HK1.bank[Q.slot] || []; if (chiSo != null && B.length) chiSo = (chiSo - 1 + B.length) % B.length; veChon(); moi(); };
   veChon(); moi();
 })();

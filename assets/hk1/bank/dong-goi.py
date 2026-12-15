@@ -25,16 +25,57 @@ for f in sorted(glob.glob(os.path.join(D, 'bank_*.json'))):
         ng['vi_tri'] = v.strip()
         out.append(it)
 
+# --- Chuyển ngân hàng Toán 8 sang cấu trúc đề minh họa chính thức 2026–2027 ---
+# Bài 1 rút gọn (1,5) · Bài 2 phân tích (1,5) · Bài 3 quạt tròn (1,5) · Bài 4 đường trung bình (1,0) · Bài 5 hình (2,5)
+def _gop(y, tong):
+    """Đưa một ý về tổng điểm `tong` (0,5): gộp các bước đầu, giữ bước cuối."""
+    b = y['buoc']
+    if round(sum(s['d'] for s in b), 2) == tong: return y
+    if len(b) == 1: b[0]['d'] = tong; return y
+    dau = {'t': '<br>'.join(s['t'] for s in b[:-1]), 'd': round(tong - 0.25, 2)}
+    notes = [s.get('note') for s in b[:-1] if s.get('note')]
+    if notes: dau['note'] = ' '.join(notes)
+    y['buoc'] = [dau, dict(b[-1], d=0.25)]; return y
+MH8 = {'L8-B1-01': 'Bài 2', 'L8-B2-01': 'Bài 3', 'L8-B3-01': 'Bài 4', 'L8-B5-01': 'Bài 5'}
+moi = []
+for it in out:
+    s = it['slot']
+    if it.get('moi'): moi.append(it); continue
+    if it['id'] in MH8: it['nguon']['vi_tri'] = 'Đề minh họa chính thức – ' + MH8[it['id']] + ' (nguyên văn)'
+    if it['id'] == 'L8-B4-01': it['nguon']['tai_lieu'] = 'Đề minh họa (bản nháp, không thuộc đề chính thức)'
+    if s == 'L8-B1':
+        ys = it.get('y', [])
+        if len(ys) == 4 and [y['nhan'] for y in ys] == ['a)', 'b)', 'c)', 'd)']:
+            m = re.findall(r'[a-d]\) (\$[^$]+\$)', it['de'])
+            if len(m) == 4:
+                it['de'] = 'Phân tích các đa thức sau thành nhân tử:<br>a) ' + m[0] + ' &nbsp;&nbsp;&nbsp; b) ' + m[2] + '<br>c) ' + m[3]
+                ys = [ys[0], dict(ys[2], nhan='b)'), dict(ys[3], nhan='c)')]
+        it['y'] = [_gop(y, 0.5) for y in ys] if len(ys) == 3 else ys
+        it['slot'] = 'L8-B2'
+    elif s == 'L8-B2': it['slot'] = 'L8-B3'
+    elif s == 'L8-B3': it['slot'] = 'L8-B4'
+    elif s == 'L8-B4': it['slot'] = 'L8-BT-TL'
+    elif s == 'L8-BT-RG':
+        it['slot'] = 'L8-B1'; it['y'] = [_gop(y, 0.5) for y in it.get('y', [])]
+    elif s == 'L8-B5':
+        ys = it.get('y', [])
+        if ys and ys[0]['nhan'] == 'a)' and round(sum(b['d'] for b in ys[0]['buoc']), 2) == 0.5:
+            for b in ys[0]['buoc']: b['d'] = round(b['d'] * 2, 2)
+    moi.append(it)
+out = moi
+for it in out:
+    if it['slot'] in ('L8-B1', 'L8-B2', 'L8-B3', 'L8-B4', 'L8-B5', 'L8-BT-TL'): it['slot'] = it['slot']
+
 # --- Đánh dấu bài "chuẩn ma trận" và sắp xếp: đề minh họa → chuẩn ma trận → mở rộng ---
 import re as _re
 def _diem(it): return [round(sum(b['d'] for b in y['buoc']), 2) for y in it.get('y', [])]
 def chuan(it):
     s = it['slot']; d = _diem(it); txt = it['de'] + ' '.join(b['t'] for y in it.get('y', []) for b in y['buoc'])
     if it.get('luu_y') and 'hệ quả' in it['luu_y']: return False
-    if s == 'L8-B1': return d == [0.5, 0.5, 0.75, 0.75]
-    if s == 'L8-B2': return d == [0.5, 0.5, 0.5]
-    if s in ('L8-B3', 'L8-B4'): return abs(sum(d) - 1) < 1e-9
-    if s == 'L8-B5': return d == [0.5, 0.75, 0.75]
+    if s == 'L8-B1': return d == [0.5, 0.5, 0.5] or d == [0.5]
+    if s in ('L8-B2', 'L8-B3'): return d == [0.5, 0.5, 0.5]
+    if s == 'L8-B4': return abs(sum(d) - 1) < 1e-9
+    if s == 'L8-B5': return d == [1.0, 0.75, 0.75]
     if s == 'L8-TN7': return True
     if s in ('L6-B6a', 'L6-B6b', 'L6-B7'):
         return abs(sum(d) - 1) < 1e-9 and not _re.search(r'\d\{,\}\d|\d,\d', txt)
