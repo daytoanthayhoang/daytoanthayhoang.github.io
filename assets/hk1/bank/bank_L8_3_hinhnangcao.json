@@ -554,6 +554,14 @@
      {
       "t": "$GD\\parallel CF$ (hình chữ X tại $H$): $\\dfrac{DH}{HF}=\\dfrac{GD}{CF}=4$.",
       "d": 0.25
+     },
+     {
+      "t": "<i>Cách 2 (không dùng hệ quả):</i> $DF\\perp CE$ tại $H$ nên $DH$, $FH$ là đường cao của hai tam giác $DCE$, $FCE$ có chung đáy $CE$: $\\dfrac{DH}{HF}=\\dfrac{S_{DCE}}{S_{FCE}}$.",
+      "d": 0
+     },
+     {
+      "t": "$S_{DCE}=\\dfrac12 DC\\cdot BC=\\dfrac12 S_{ABCD}$; $S_{FCE}=\\dfrac12 CF\\cdot EB=\\dfrac18 S_{ABCD}$; vậy $\\dfrac{DH}{HF}=4$.",
+      "d": 0
      }
     ]
    },
@@ -1096,6 +1104,14 @@
      {
       "t": "$AE\\parallel FC$, $AF$ cắt $EC$ tại $B$ (hình chữ X): $\\dfrac{BE}{BC}=\\dfrac{BA}{BF}$, suy ra $\\dfrac{EB}{EC}=\\dfrac{BA}{BA+BF}=\\dfrac{AB}{AF}=\\dfrac{AB}{AC}$.",
       "d": 0.25
+     },
+     {
+      "t": "<i>Cách 2 (không dùng hệ quả):</i> Qua $B$ kẻ đường thẳng song song với $AE$ cắt $AC$ tại $F'$. Gọi $At$ là tia đối của tia $AC$, $AE$ là phân giác của góc $BAt$: $\\widehat{ABF'}=\\widehat{BAE}$ (so le trong), $\\widehat{AF'B}=\\widehat{EAt}$ (đồng vị), nên tam giác $ABF'$ cân: $AF'=AB$.",
+      "d": 0
+     },
+     {
+      "t": "Tam giác $CEA$ có $BF'\\parallel EA$: $\\dfrac{CB}{CE}=\\dfrac{CF'}{CA}$ (Thalès), nên $\\dfrac{EB}{EC}=1-\\dfrac{CB}{CE}=\\dfrac{AF'}{AC}=\\dfrac{AB}{AC}$.",
+      "d": 0
      }
     ]
    },
@@ -1273,6 +1289,14 @@
      {
       "t": "$MD\\perp ME$ (phân giác hai góc kề bù); trung tuyến $MI$ của tam giác vuông $DME$: $MI=\\dfrac{DE}{2}=ID$.",
       "d": 0.25
+     },
+     {
+      "t": "<i>Cách 2 (không dùng hệ quả):</i> $DE\\parallel BC$ nên $\\widehat{IDM}=\\widehat{DMB}$ (so le trong); $MD$ là phân giác nên $\\widehat{DMB}=\\widehat{DMI}$. Tam giác $IDM$ cân tại $I$: $ID=IM$.",
+      "d": 0
+     },
+     {
+      "t": "Tương tự tam giác $IEM$ cân tại $I$: $IE=IM$. Vậy $MI=ID=IE$.",
+      "d": 0
      }
     ]
    },
@@ -1354,6 +1378,14 @@
      {
       "t": "$\\dfrac{MN}{BC}=\\dfrac{AI}{AD}=\\dfrac{b+c}{(b+c)+a}$ (từ câu a).",
       "d": 0.25
+     },
+     {
+      "t": "<i>Cách 2 (không dùng hệ quả):</i> Thalès trong tam giác $ABD$, $ACD$ ($MI\\parallel BD$, $IN\\parallel DC$): $\\dfrac{BM}{BA}=\\dfrac{DI}{DA}=\\dfrac{CN}{CA}$, và $\\dfrac{DI}{DA}=\\dfrac{a}{a+b+c}$ (câu a).",
+      "d": 0
+     },
+     {
+      "t": "$MN=BM+CN=(c+b)\\cdot\\dfrac{a}{a+b+c}$, nên $\\dfrac{MN}{BC}=\\dfrac{b+c}{a+b+c}$.",
+      "d": 0
      },
      {
       "t": "💡 <i>Ý tưởng của bài:</i> Phân giác dùng hai lần: một lần cho tỉ số, một lần cho tam giác cân khi gặp đường song song.",
