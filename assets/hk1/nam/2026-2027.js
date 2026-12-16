@@ -66,7 +66,7 @@ HK1.nam['2026-2027'] = {
         ]},
         { ten: 'Phần 3 · Luyện thêm cho đủ dạng (ngoài ma trận)', ngoai: true, cau: [
           { slot: 'L8-BT-TL', ten: 'Định lí Thalès trong thực tế (đo chiều cao, khoảng cách)', diem: 1, phut: 8, muc: 'VD' },
-          { slot: 'L8-BT-HN', ten: 'Bổ trợ hình nâng cao: 20 bài mô hình (Thalès đảo, trung điểm, tỉ số, khử đường tròn)', diem: null, phut: 25, muc: 'VDC', ghiChu: 'Bộ nâng cao ngoài ma trận: dùng định lí Thalès (cả hệ quả), đường trung bình, phân giác, tứ giác; không dùng Pythagore và tam giác đồng dạng. Nhiều bài là mô hình lớp 9 được hạ cấp bằng đường vuông góc. Mỗi bước 0,25 điểm để em tự chấm.' },
+          { slot: 'L8-BT-HN', ten: 'Bổ trợ hình nâng cao: 22 bài mô hình (Thalès, phân giác, trung điểm, hạ cấp mô hình lớp 9)', diem: null, phut: 25, muc: 'VDC', ghiChu: 'Bộ nâng cao ngoài ma trận: dùng định lí Thalès (cả hệ quả), đường trung bình, phân giác, tứ giác; không dùng Pythagore và tam giác đồng dạng. Nhiều bài là mô hình lớp 9 được hạ cấp bằng đường vuông góc. Mỗi bước 0,25 điểm để em tự chấm.' },
           { slot: 'L8-B2-4y', ten: 'Phân tích đa thức thành nhân tử – bài 4 ý (a–d)', diem: 2.5, phut: 15, muc: 'TH' }
         ]}
       ],
