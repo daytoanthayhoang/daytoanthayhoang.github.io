@@ -8,12 +8,16 @@
   const KEY = 'hk1:' + Q.nam + ':' + Q.slot;
   const tk = () => { try { return JSON.parse(localStorage.getItem(KEY)) || { lan: 0, dat: 0, toi: 0, chuoi: 0 }; } catch (e) { return { lan: 0, dat: 0, toi: 0, chuoi: 0 }; } };
   const luuTk = (o) => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
+  // Chuỗi chung cho cả khối: đi qua dạng, câu khác vẫn giữ; chỉ mất khi làm sai; lưu trong trình duyệt nên F5 không mất
+  const KEY_CHUOI = 'hk1:' + Q.nam + ':lop' + Q.lop + ':chuoi';
+  const chuoiTk = () => { try { const o = JSON.parse(localStorage.getItem(KEY_CHUOI)); if (o) return o; } catch (e) {} return { chuoi: 0, kyLuc: 0 }; };
+  const luuChuoi = (o) => { try { localStorage.setItem(KEY_CHUOI, JSON.stringify(o)); } catch (e) {} };
 
   $('ten').textContent = cau.ten;
   $('meta').innerHTML = `<span class="chip muc">${cau.muc}</span><span class="chip">${HK1.diem(cau.diem)} điểm</span><span class="chip">Gợi ý ${cau.phut} phút</span><span class="chip">${HK1.nam[Q.nam].ten}</span>`;
   if (cau.ghiChu) $('meta').insertAdjacentHTML('afterend', `<div style="margin-top:8px;font-size:.88rem;background:rgba(255,255,255,.15);border-radius:8px;padding:6px 10px">📌 ${cau.ghiChu}</div>`);
 
-  function veThongKe() { const t = tk(); $('thongke').innerHTML = `Đã luyện <b>${t.lan}</b> lần · Điểm tự chấm <b>${HK1.diem(t.dat)}/${HK1.diem(t.toi)}</b> · Chuỗi đạt điểm tối đa <b>${t.chuoi}</b> 🔥`; }
+  function veThongKe() { const t = tk(), c = chuoiTk(); $('thongke').innerHTML = `Dạng này: đã luyện <b>${t.lan}</b> lần · Điểm tự chấm <b>${HK1.diem(t.dat)}/${HK1.diem(t.toi)}</b><br>Chuỗi đúng liên tiếp (mọi dạng) <b>${c.chuoi}</b> 🔥 · Kỷ lục <b>${c.kyLuc}</b> 🏆`; }
 
   function veChon() {
     const B = HK1.bank[Q.slot] || [];
@@ -95,7 +99,11 @@
     $('trudiem').innerHTML = (bai.tru_diem || []).map((t) => `<li>${t}</li>`).join('');
     HK1.toan($('trudiem')); ghi(dat, toi);
   }
-  function ghi(dat, toi) { const t = tk(); t.lan++; t.dat += dat; t.toi += toi; t.chuoi = dat === toi ? t.chuoi + 1 : 0; luuTk(t); veThongKe(); }
+  function ghi(dat, toi) {
+    const t = tk(); t.lan++; t.dat += dat; t.toi += toi; luuTk(t);
+    const c = chuoiTk(); c.chuoi = dat === toi ? c.chuoi + 1 : 0; c.kyLuc = Math.max(c.kyLuc || 0, c.chuoi); luuChuoi(c);
+    veThongKe();
+  }
 
   function batDongHo() { if (dongHo) { dungDongHo(); return; } dongHo = setInterval(() => { giay++; $('gio').textContent = String(Math.floor(giay / 60)).padStart(2, '0') + ':' + String(giay % 60).padStart(2, '0'); if (giay === cau.phut * 60) $('gio').style.color = '#b91c1c'; }, 1000); $('bt-gio').textContent = '⏸ Dừng giờ'; }
   function dungDongHo() { if (dongHo) clearInterval(dongHo); dongHo = null; $('bt-gio').textContent = '⏱ Bấm giờ'; }
