@@ -14,7 +14,7 @@
   const luuChuoi = (o) => { try { localStorage.setItem(KEY_CHUOI, JSON.stringify(o)); } catch (e) {} };
 
   $('ten').textContent = cau.ten;
-  $('meta').innerHTML = `<span class="chip muc">${cau.muc}</span><span class="chip">${HK1.diem(cau.diem)} điểm</span><span class="chip">Gợi ý ${cau.phut} phút</span><span class="chip">${HK1.nam[Q.nam].ten}</span>`;
+  $('meta').innerHTML = `<span class="chip muc">${cau.muc}</span>${cau.diem != null ? '<span class="chip">' + HK1.diem(cau.diem) + ' điểm</span>' : ''}<span class="chip">Gợi ý ${cau.phut} phút</span><span class="chip">${HK1.nam[Q.nam].ten}</span>`;
   if (cau.ghiChu) $('meta').insertAdjacentHTML('afterend', `<div style="margin-top:8px;font-size:.88rem;background:rgba(255,255,255,.15);border-radius:8px;padding:6px 10px">📌 ${cau.ghiChu}</div>`);
 
   function veThongKe() { const t = tk(), c = chuoiTk(); $('thongke').innerHTML = `Dạng này: đã luyện <b>${t.lan}</b> lần · Điểm tự chấm <b>${HK1.diem(t.dat)}/${HK1.diem(t.toi)}</b> · Chuỗi dạng này <b>${t.chuoi || 0}</b> 🔥 · Kỷ lục <b>${t.kyLuc || 0}</b> 🏆<br>Chuỗi chung (mọi dạng) <b>${c.chuoi}</b> 🔥 · Kỷ lục <b>${c.kyLuc}</b> 🏆`; }
