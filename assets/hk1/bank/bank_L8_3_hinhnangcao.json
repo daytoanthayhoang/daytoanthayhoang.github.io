@@ -8,42 +8,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-01 · Mô hình đường cao trong tam giác vuông"
   },
-  "de": "Cho tam giác $ABC$ vuông tại $A$ có đường cao $AH$. Gọi $M$, $N$ lần lượt là trung điểm của $AH$, $HC$.<br>a) Chứng minh $MN$ là đường trung bình của tam giác $AHC$ và $MN\\perp AB$.<br>b) Chứng minh $M$ là trực tâm của tam giác $ABN$, từ đó $BM\\perp AN$.<br>c) Kẻ $HI\\perp AN$ ($I\\in AN$). Chứng minh đường thẳng $BM$ đi qua trung điểm $P$ của $AI$ và $BP\\perp AN$.<br>d) Gọi $O$ là giao điểm của $BP$ và $AH$. Chứng minh $ON$ là đường trung bình của tam giác $AHC$ và $\\widehat{ONB}=\\widehat{ACB}$.<br>e) Biết $BH=4$ cm, $HC=9$ cm, $AH=6$ cm, $AN=7{,}5$ cm. Tính $BP$ và $HI$.<br>f) Với số liệu ở câu e, tính $MP$ và $BM$.",
-  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 217\" role=\"img\"><title>Hình HN-01</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M134.6,30.0 L30.0,186.9\"/><path d=\"M30.0,186.9 L370.0,186.9\"/><path d=\"M370.0,186.9 L134.6,30.0\"/><path d=\"M134.6,30.0 L134.6,186.9\"/><path d=\"M134.6,30.0 L252.3,186.9\"/><path d=\"M134.6,186.9 L209.9,130.4\"/><path d=\"M30.0,186.9 L172.3,80.2\"/><path d=\"M134.6,108.5 L252.3,186.9\"/></g><circle cx=\"134.6\" cy=\"30.0\" r=\"2\"/><text x=\"129.6\" y=\"23.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"186.9\" r=\"2\"/><text x=\"17.7\" y=\"196.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"186.9\" r=\"2\"/><text x=\"382.6\" y=\"195.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"134.6\" cy=\"186.9\" r=\"2\"/><text x=\"125.9\" y=\"201.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"134.6\" cy=\"108.5\" r=\"2\"/><text x=\"123.6\" y=\"106.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"252.3\" cy=\"186.9\" r=\"2\"/><text x=\"263.0\" y=\"199.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"209.9\" cy=\"130.4\" r=\"2\"/><text x=\"222.6\" y=\"132.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"172.3\" cy=\"80.2\" r=\"2\"/><text x=\"170.6\" y=\"72.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text></svg>",
+  "de": "Cho tam giác $ABC$ vuông tại $A$ ($AB\\lt AC$), đường cao $AH$. Gọi $M$, $N$ lần lượt là trung điểm của $AH$, $HC$. Kẻ $HI\\perp AN$ ($I\\in AN$); đường thẳng $BM$ cắt $AN$ tại $P$.<br>a) Chứng minh $BM\\perp AN$.<br>b) Chứng minh $P$ là trung điểm của $AI$.<br>c) Gọi $O$ là giao điểm của $BP$ và $AH$. Chứng minh $\\widehat{ONB}=\\widehat{ACB}$.<br>d) Chứng minh $\\widehat{ONB}=\\widehat{BPH}$.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 217\" role=\"img\"><title>Hình HN-01</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M134.6,30.0 L30.0,186.9\"/><path d=\"M30.0,186.9 L370.0,186.9\"/><path d=\"M370.0,186.9 L134.6,30.0\"/><path d=\"M134.6,30.0 L134.6,186.9\"/><path d=\"M134.6,30.0 L252.3,186.9\"/><path d=\"M134.6,186.9 L209.9,130.4\"/><path d=\"M30.0,186.9 L172.3,80.2\"/><path d=\"M134.6,108.5 L252.3,186.9\"/><path d=\"M172.3,80.2 L134.6,186.9\"/></g><circle cx=\"134.6\" cy=\"30.0\" r=\"2\"/><text x=\"129.6\" y=\"23.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"186.9\" r=\"2\"/><text x=\"17.7\" y=\"196.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"186.9\" r=\"2\"/><text x=\"382.6\" y=\"195.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"134.6\" cy=\"186.9\" r=\"2\"/><text x=\"125.9\" y=\"201.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"134.6\" cy=\"108.5\" r=\"2\"/><text x=\"123.6\" y=\"106.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"252.3\" cy=\"186.9\" r=\"2\"/><text x=\"263.0\" y=\"199.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"209.9\" cy=\"130.4\" r=\"2\"/><text x=\"222.6\" y=\"132.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"172.3\" cy=\"80.2\" r=\"2\"/><text x=\"170.6\" y=\"72.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text></svg>",
   "tu_khoa": [
-   "đường cao tam giác vuông",
-   "trực tâm",
+   "trực tâm ẩn",
    "đường trung bình",
    "Thalès đảo",
-   "diện tích"
+   "tam giác cân",
+   "góc ngoài"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC vuông tại A có đường cao AH. Gọi M, N lần lượt là trung điểm của AH, HC.",
-   "hoi": "a) Chứng minh MN là đường trung bình của tam giác AHC và MN⊥ AB. b) Chứng minh M là trực tâm của tam giác ABN, từ đó BM⊥ AN. c) Kẻ HI⊥ AN (I∈ AN). Chứng minh đường thẳng BM đi qua trung điểm P của AI và BP⊥ AN. d) Gọi O là giao điểm của BP và AH. Chứng minh ON là đường trung bình của tam giác AHC và ∠ONB=∠ACB. e) Biết BH=4 cm, HC=9 cm, AH=6 cm, AN=7,5 cm. Tính BP và HI. f) Với số liệu ở câu e, tính MP và BM."
+   "cho": "Cho tam giác ABC vuông tại A (AB AC), đường cao AH. Gọi M, N lần lượt là trung điểm của AH, HC. Kẻ HI⊥ AN (I∈ AN); đường thẳng BM cắt AN tại P.",
+   "hoi": "a) Chứng minh BM⊥ AN. b) Chứng minh P là trung điểm của AI. c) Gọi O là giao điểm của BP và AH. Chứng minh ∠ONB=∠ACB. d) Chứng minh ∠ONB=∠BPH."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$M$, $N$ là trung điểm của $AH$, $HC$ nên $MN$ là đường trung bình của tam giác $AHC$, suy ra $MN\\parallel AC$.",
+      "t": "$MN$ là đường trung bình của tam giác $AHC$ nên $MN\\parallel AC$; mà $AC\\perp AB$ nên $NM\\perp AB$.",
       "d": 0.25
      },
      {
-      "t": "Mà $AC\\perp AB$ nên $MN\\perp AB$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "b)",
-    "buoc": [
-     {
-      "t": "Trong tam giác $ABN$: $NM\\perp AB$ (câu a) và $AM\\perp BN$ (vì $AH\\perp BC$).",
-      "d": 0.25
-     },
-     {
-      "t": "Hai đường cao $NM$, $AM$ cắt nhau tại $M$ nên $M$ là trực tâm của tam giác $ABN$.",
+      "t": "Tam giác $ABN$ có hai đường cao $NM$ và $AM$ ($AH\\perp BN$) cắt nhau tại $M$ nên $M$ là trực tâm.",
       "d": 0.25
      },
      {
@@ -53,18 +40,27 @@
     ]
    },
    {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "$BP\\perp AN$ và $HI\\perp AN$ nên $MP\\parallel HI$.",
+      "d": 0.25
+     },
+     {
+      "t": "Trong tam giác $AHI$: $M$ là trung điểm của $AH$, $MP\\parallel HI$ nên $P$ là trung điểm của $AI$.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$BM\\perp AN$ và $HI\\perp AN$ nên $BM\\parallel HI$.",
+      "t": "$M$ thuộc cả hai đường thẳng $BP$ và $AH$ nên $O$ trùng $M$.",
       "d": 0.25
      },
      {
-      "t": "Trong tam giác $AHI$, đường thẳng $BM$ đi qua trung điểm $M$ của $AH$ và song song với $HI$ nên đi qua trung điểm $P$ của $AI$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $B$, $M$, $P$ thẳng hàng và $BP\\perp AN$ tại $P$.",
+      "t": "$ON$ ($=MN$) là đường trung bình của tam giác $AHC$ nên $ON\\parallel AC$, suy ra $\\widehat{ONB}=\\widehat{ACB}$ (đồng vị).",
       "d": 0.25
      }
     ]
@@ -73,49 +69,27 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$M$ thuộc cả $BP$ (câu c) và $AH$ nên giao điểm $O$ của $BP$ và $AH$ chính là $M$: $O$ là trung điểm của $AH$.",
+      "t": "Gọi $K$ là trung điểm của $MN$. Tam giác $MPN$ vuông tại $P$, tam giác $MHN$ vuông tại $H$ nên $KP=KH=KM=KN=\\dfrac{MN}{2}$.",
       "d": 0.25
      },
      {
-      "t": "Do đó $ON$ là đường trung bình của tam giác $AHC$, $ON\\parallel AC$.",
+      "t": "Tam giác $KHN$ cân tại $K$, $\\widehat{MKH}$ là góc ngoài: $\\widehat{MKH}=\\widehat{KNH}+\\widehat{KHN}=2\\,\\widehat{ONB}$.",
       "d": 0.25
      },
      {
-      "t": "$ON\\parallel AC$ nên $\\widehat{ONB}=\\widehat{ACB}$ (đồng vị).",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$BN=BH+HN=4+4{,}5=8{,}5$ cm; $S_{ABN}=\\dfrac12\\,BN\\cdot AH=\\dfrac12\\cdot 8{,}5\\cdot 6=25{,}5$ (cm$^2$).",
+      "t": "Gọi $Kx$ là tia đối của tia $KP$. Các tam giác $KPM$, $KPH$ cân tại $K$ nên $\\widehat{MKx}=2\\,\\widehat{KPM}$, $\\widehat{HKx}=2\\,\\widehat{KPH}$ (góc ngoài).",
       "d": 0.25
      },
      {
-      "t": "$BP\\perp AN$ nên $S_{ABN}=\\dfrac12\\,AN\\cdot BP$, suy ra $BP=\\dfrac{2\\cdot 25{,}5}{7{,}5}=6{,}8$ cm.",
+      "t": "Tia $KH$ nằm giữa hai tia $KM$, $Kx$ nên $\\widehat{MKH}=\\widehat{MKx}-\\widehat{HKx}=2\\left(\\widehat{KPM}-\\widehat{KPH}\\right)=2\\,\\widehat{MPH}$.",
       "d": 0.25
      },
      {
-      "t": "$S_{AHN}=\\dfrac12\\,AH\\cdot HN=\\dfrac12\\,AN\\cdot HI$ nên $HI=\\dfrac{6\\cdot 4{,}5}{7{,}5}=3{,}6$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$MP$ là đường trung bình của tam giác $AHI$ nên $MP=\\dfrac{HI}{2}=1{,}8$ cm.",
+      "t": "$M$ nằm giữa $B$ và $P$ nên $\\widehat{MPH}=\\widehat{BPH}$. Vậy $\\widehat{ONB}=\\widehat{BPH}$.",
       "d": 0.25
      },
      {
-      "t": "$M$ nằm giữa $B$ và $P$ nên $BM=BP-MP=6{,}8-1{,}8=5$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Câu d chính là câu c đề cuối kì năm trước (lời giải cũ dùng tam giác đồng dạng). Nhìn ra $M$ là trực tâm của tam giác $ABN$ thì $O$ trùng $M$ và mọi thứ chỉ còn là đường trung bình và Thalès đảo.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Đây là bài cuối kì năm trước (lời giải cũ dùng ba lần tam giác đồng dạng). Nhìn ra $M$ là trực tâm tam giác $ABN$ thì $O$ trùng $M$; câu d chỉ cần \"trung điểm cạnh huyền cách đều bốn điểm\" và góc ngoài tam giác cân.",
       "d": 0
      }
     ]
@@ -134,32 +108,32 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-02 · Mô hình đường cao trong tam giác vuông"
   },
-  "de": "Cho tam giác $ABC$ vuông tại $A$, $AB=6$ cm, $AC=8$ cm, $BC=10$ cm, đường cao $AH$ với $BH=3{,}6$ cm. Kẻ $HE\\perp AB$ ($E\\in AB$), $HF\\perp AC$ ($F\\in AC$). Gọi $M$ là trung điểm của $BC$; $P$, $Q$ lần lượt là trung điểm của $BH$, $HC$.<br>a) Chứng minh $AEHF$ là hình chữ nhật. Tính $AH$ và $EF$.<br>b) Tính $HC$ và $BE$.<br>c) Chứng minh $AM\\perp EF$.<br>d) Chứng minh $EP\\perp EF$, $FQ\\perp EF$, từ đó $EPQF$ là hình thang vuông.<br>e) Tính diện tích hình thang $EPQF$.",
+  "de": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$. Kẻ $HE\\perp AB$ ($E\\in AB$), $HF\\perp AC$ ($F\\in AC$). Gọi $M$ là trung điểm của $BC$; $P$, $Q$ lần lượt là trung điểm của $BH$, $HC$.<br>a) Chứng minh $AM\\perp EF$.<br>b) Chứng minh $EP\\perp EF$ và $FQ\\perp EF$.<br>c) Chứng minh $S_{EPQF}=\\dfrac12\\,S_{ABC}$.<br>d) Cho $AB=6$ cm, $AC=8$ cm, $BC=10$ cm, $BH=3{,}6$ cm. Tính $BE$ và diện tích $EPQF$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 315\" role=\"img\"><title>Hình HN-02</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,285.0 L30.0,30.0\"/><path d=\"M30.0,30.0 L370.0,285.0\"/><path d=\"M370.0,285.0 L30.0,285.0\"/><path d=\"M30.0,285.0 L152.4,121.8\"/><path d=\"M152.4,121.8 L30.0,121.8\"/><path d=\"M152.4,121.8 L152.4,285.0\"/><path d=\"M30.0,121.8 L152.4,285.0\"/><path d=\"M30.0,285.0 L200.0,157.5\"/><path d=\"M30.0,121.8 L91.2,75.9\"/><path d=\"M152.4,285.0 L261.2,203.4\"/></g><circle cx=\"30.0\" cy=\"285.0\" r=\"2\"/><text x=\"20.6\" y=\"299.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"30.0\" r=\"2\"/><text x=\"21.8\" y=\"24.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"285.0\" r=\"2\"/><text x=\"381.6\" y=\"295.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"152.4\" cy=\"121.8\" r=\"2\"/><text x=\"153.9\" y=\"113.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"30.0\" cy=\"121.8\" r=\"2\"/><text x=\"18.1\" y=\"121.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"152.4\" cy=\"285.0\" r=\"2\"/><text x=\"153.1\" y=\"303.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"200.0\" cy=\"157.5\" r=\"2\"/><text x=\"212.4\" y=\"158.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"91.2\" cy=\"75.9\" r=\"2\"/><text x=\"84.8\" y=\"69.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text><circle cx=\"261.2\" cy=\"203.4\" r=\"2\"/><text x=\"273.8\" y=\"211.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">Q</text></svg>",
   "tu_khoa": [
    "hình chữ nhật",
    "trung tuyến tam giác vuông",
-   "biến đổi góc",
-   "hình thang vuông"
+   "cộng góc",
+   "tỉ số diện tích"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC vuông tại A, AB=6 cm, AC=8 cm, BC=10 cm, đường cao AH với BH=3,6 cm. Kẻ HE⊥ AB (E∈ AB), HF⊥ AC (F∈ AC). Gọi M là trung điểm của BC; P, Q lần lượt là trung điểm của BH, HC.",
-   "hoi": "a) Chứng minh AEHF là hình chữ nhật. Tính AH và EF. b) Tính HC và BE. c) Chứng minh AM⊥ EF. d) Chứng minh EP⊥ EF, FQ⊥ EF, từ đó EPQF là hình thang vuông. e) Tính diện tích hình thang EPQF."
+   "cho": "Cho tam giác ABC vuông tại A, đường cao AH. Kẻ HE⊥ AB (E∈ AB), HF⊥ AC (F∈ AC). Gọi M là trung điểm của BC; P, Q lần lượt là trung điểm của BH, HC.",
+   "hoi": "a) Chứng minh AM⊥ EF. b) Chứng minh EP⊥ EF và FQ⊥ EF. c) Chứng minh S_EPQF=12\\,S_ABC. d) Cho AB=6 cm, AC=8 cm, BC=10 cm, BH=3,6 cm. Tính BE và diện tích EPQF."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Tứ giác $AEHF$ có ba góc vuông ($\\widehat{A}=\\widehat{AEH}=\\widehat{AFH}=90^\\circ$) nên là hình chữ nhật.",
+      "t": "$AEHF$ là hình chữ nhật; gọi $O=AH\\cap EF$ thì $OA=OE$ nên $\\widehat{AEF}=\\widehat{EAH}=\\widehat{ACB}$ (cùng phụ $\\widehat{ABC}$).",
       "d": 0.25
      },
      {
-      "t": "$S_{ABC}=\\dfrac12 AB\\cdot AC=\\dfrac12 AH\\cdot BC$ nên $AH=\\dfrac{6\\cdot 8}{10}=4{,}8$ cm.",
+      "t": "$MA=MC$ (trung tuyến ứng với cạnh huyền) nên $\\widehat{MAC}=\\widehat{ACB}$, do đó $\\widehat{MAB}=90^\\circ-\\widehat{ACB}$.",
       "d": 0.25
      },
      {
-      "t": "Hai đường chéo của hình chữ nhật bằng nhau: $EF=AH=4{,}8$ cm.",
+      "t": "Gọi $T=AM\\cap EF$: $\\widehat{TAE}+\\widehat{AET}=90^\\circ-\\widehat{ACB}+\\widehat{ACB}=90^\\circ$, nên $AM\\perp EF$.",
       "d": 0.25
      }
     ]
@@ -168,15 +142,15 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$HC=BC-BH=10-3{,}6=6{,}4$ cm.",
+      "t": "$PE=PH$ (trung tuyến tam giác vuông $BEH$) nên $\\widehat{PEH}=\\widehat{PHE}$; $OE=OH$ nên $\\widehat{OEH}=\\widehat{OHE}$.",
       "d": 0.25
      },
      {
-      "t": "$HE\\parallel AC$ (cùng vuông góc với $AB$), theo định lí Thalès trong tam giác $BAC$: $\\dfrac{BE}{BA}=\\dfrac{BH}{BC}$.",
+      "t": "$\\widehat{PEF}=\\widehat{PHE}+\\widehat{EHO}=\\widehat{BHA}=90^\\circ$: $EP\\perp EF$.",
       "d": 0.25
      },
      {
-      "t": "$BE=\\dfrac{6\\cdot 3{,}6}{10}=2{,}16$ cm.",
+      "t": "Tương tự $\\widehat{QFE}=\\widehat{CHA}=90^\\circ$: $FQ\\perp EF$.",
       "d": 0.25
      }
     ]
@@ -185,19 +159,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Gọi $O$ là giao điểm của $AH$ và $EF$; $OA=OE$ nên $\\widehat{AEF}=\\widehat{EAH}$; mà $\\widehat{EAH}=\\widehat{ACB}$ (cùng phụ $\\widehat{ABC}$), nên $\\widehat{AEF}=\\widehat{ACB}$.",
+      "t": "$EP\\parallel FQ$ nên $EPQF$ là hình thang vuông, $EP=\\dfrac{BH}{2}$, $FQ=\\dfrac{HC}{2}$, $EF=AH$.",
       "d": 0.25
      },
      {
-      "t": "$AM$ là trung tuyến ứng với cạnh huyền nên $MA=MC$, suy ra $\\widehat{MAC}=\\widehat{ACB}$, do đó $\\widehat{MAB}=90^\\circ-\\widehat{ACB}$.",
-      "d": 0.25
-     },
-     {
-      "t": "Gọi $K$ là giao điểm của $AM$ và $EF$: $\\widehat{KAE}+\\widehat{AEK}=(90^\\circ-\\widehat{ACB})+\\widehat{ACB}=90^\\circ$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $\\widehat{AKE}=90^\\circ$, tức là $AM\\perp EF$.",
+      "t": "$S_{EPQF}=\\dfrac{(EP+FQ)\\cdot EF}{2}=\\dfrac{BC}{4}\\cdot AH=\\dfrac12\\cdot\\dfrac{BC\\cdot AH}{2}=\\dfrac12 S_{ABC}$.",
       "d": 0.25
      }
     ]
@@ -206,40 +172,15 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "Tam giác $BEH$ vuông tại $E$, $EP$ là trung tuyến nên $PE=PH$, suy ra $\\widehat{PEH}=\\widehat{PHE}$.",
+      "t": "$HE\\parallel AC$: $\\dfrac{BE}{BA}=\\dfrac{BH}{BC}$ nên $BE=\\dfrac{6\\cdot 3{,}6}{10}=2{,}16$ cm.",
       "d": 0.25
      },
      {
-      "t": "$OE=OH$ (hình chữ nhật) nên $\\widehat{OEH}=\\widehat{OHE}$.",
+      "t": "$S_{EPQF}=\\dfrac12\\cdot\\dfrac{6\\cdot 8}{2}=12$ (cm$^2$).",
       "d": 0.25
      },
      {
-      "t": "Do đó $\\widehat{PEO}=\\widehat{PHE}+\\widehat{EHO}=\\widehat{BHA}=90^\\circ$, tức là $EP\\perp EF$.",
-      "d": 0.25
-     },
-     {
-      "t": "Tương tự, $QF=QH$ và $OF=OH$ cho $\\widehat{QFO}=\\widehat{CHA}=90^\\circ$, tức là $FQ\\perp EF$.",
-      "d": 0.25
-     },
-     {
-      "t": "$EP\\parallel FQ$ (cùng vuông góc với $EF$) và $\\widehat{PEF}=90^\\circ$ nên $EPQF$ là hình thang vuông.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$EP=\\dfrac{BH}{2}=1{,}8$ cm; $FQ=\\dfrac{HC}{2}=3{,}2$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$S_{EPQF}=\\dfrac{(EP+FQ)\\cdot EF}{2}=\\dfrac{(1{,}8+3{,}2)\\cdot 4{,}8}{2}=12$ (cm$^2$).",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Hai lần dùng cùng một kĩ thuật: \"trung tuyến tam giác vuông tạo tam giác cân\" cộng với \"hai đường chéo hình chữ nhật cắt nhau tại trung điểm\" để cộng góc thành $90^\\circ$.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai lần \"trung tuyến tam giác vuông tạo tam giác cân\" cộng với \"đường chéo hình chữ nhật\" để cộng góc thành $90^\\circ$; kết quả diện tích bằng đúng một nửa — không phụ thuộc hình dạng tam giác.",
       "d": 0
      }
     ]
@@ -258,28 +199,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-03 · Mô hình đường cao trong tam giác vuông"
   },
-  "de": "Cho hình chữ nhật $ABCD$ có $AB=8$ cm, $BC=6$ cm, $AC=10$ cm. Kẻ $BH\\perp AC$ ($H\\in AC$), biết $AH=6{,}4$ cm. Gọi $M$, $N$, $K$ lần lượt là trung điểm của $AH$, $BH$, $CD$.<br>a) Tính $BH$.<br>b) Chứng minh $MNCK$ là hình bình hành.<br>c) Chứng minh $N$ là trực tâm của tam giác $MBC$.<br>d) Chứng minh $BM\\perp MK$.<br>e) Tính diện tích tam giác $MBC$ và diện tích hình bình hành $MNCK$.",
+  "de": "Cho hình chữ nhật $ABCD$. Kẻ $BH\\perp AC$ ($H\\in AC$). Gọi $M$, $N$, $K$ lần lượt là trung điểm của $AH$, $BH$, $CD$.<br>a) Chứng minh $MNCK$ là hình bình hành.<br>b) Chứng minh $BM\\perp MK$.<br>c) Chứng minh $S_{MBC}=S_{MNCK}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 315\" role=\"img\"><title>Hình HN-03</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,30.0 L370.0,30.0\"/><path d=\"M370.0,30.0 L370.0,285.0\"/><path d=\"M370.0,285.0 L30.0,285.0\"/><path d=\"M30.0,285.0 L30.0,30.0\"/><path d=\"M30.0,30.0 L370.0,285.0\"/><path d=\"M370.0,30.0 L247.6,193.2\"/><path d=\"M370.0,30.0 L138.8,111.6\"/><path d=\"M138.8,111.6 L200.0,285.0\"/><path d=\"M138.8,111.6 L308.8,111.6\"/><path d=\"M370.0,285.0 L308.8,111.6\"/></g><circle cx=\"30.0\" cy=\"30.0\" r=\"2\"/><text x=\"19.6\" y=\"27.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"370.0\" cy=\"30.0\" r=\"2\"/><text x=\"379.8\" y=\"26.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"285.0\" r=\"2\"/><text x=\"380.4\" y=\"297.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"30.0\" cy=\"285.0\" r=\"2\"/><text x=\"19.1\" y=\"297.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"247.6\" cy=\"193.2\" r=\"2\"/><text x=\"258.0\" y=\"206.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"138.8\" cy=\"111.6\" r=\"2\"/><text x=\"128.4\" y=\"108.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"308.8\" cy=\"111.6\" r=\"2\"/><text x=\"320.1\" y=\"110.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"200.0\" cy=\"285.0\" r=\"2\"/><text x=\"198.7\" y=\"302.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
   "tu_khoa": [
    "hình chữ nhật",
    "đường trung bình",
-   "trực tâm",
-   "hình bình hành"
+   "trực tâm ẩn",
+   "hình bình hành",
+   "tỉ số diện tích"
   ],
   "cho_hoi": {
-   "cho": "Cho hình chữ nhật ABCD có AB=8 cm, BC=6 cm, AC=10 cm. Kẻ BH⊥ AC (H∈ AC), biết AH=6,4 cm. Gọi M, N, K lần lượt là trung điểm của AH, BH, CD.",
-   "hoi": "a) Tính BH. b) Chứng minh MNCK là hình bình hành. c) Chứng minh N là trực tâm của tam giác MBC. d) Chứng minh BM⊥ MK. e) Tính diện tích tam giác MBC và diện tích hình bình hành MNCK."
+   "cho": "Cho hình chữ nhật ABCD. Kẻ BH⊥ AC (H∈ AC). Gọi M, N, K lần lượt là trung điểm của AH, BH, CD.",
+   "hoi": "a) Chứng minh MNCK là hình bình hành. b) Chứng minh BM⊥ MK. c) Chứng minh S_MBC=S_MNCK."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$S_{ABC}=\\dfrac12 AB\\cdot BC=\\dfrac12 BH\\cdot AC$.",
+      "t": "$MN$ là đường trung bình của tam giác $HAB$: $MN\\parallel AB$, $MN=\\dfrac{AB}{2}$.",
       "d": 0.25
      },
      {
-      "t": "$BH=\\dfrac{8\\cdot 6}{10}=4{,}8$ cm.",
+      "t": "$KC\\parallel AB$, $KC=\\dfrac{CD}{2}=\\dfrac{AB}{2}$, nên $MN\\parallel KC$, $MN=KC$: $MNCK$ là hình bình hành.",
       "d": 0.25
      }
     ]
@@ -288,15 +230,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$MN$ là đường trung bình của tam giác $HAB$ nên $MN\\parallel AB$ và $MN=\\dfrac{AB}{2}=4$ cm.",
+      "t": "$MN\\parallel AB\\perp BC$ nên $MN\\perp BC$; $BN\\perp MC$. Tam giác $MBC$ có hai đường cao cắt nhau tại $N$ nên $N$ là trực tâm.",
       "d": 0.25
      },
      {
-      "t": "$K$ là trung điểm của $CD$ nên $KC\\parallel AB$ và $KC=\\dfrac{CD}{2}=4$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $MN\\parallel KC$, $MN=KC$ nên $MNCK$ là hình bình hành.",
+      "t": "Suy ra $CN\\perp BM$; mà $MK\\parallel CN$ nên $BM\\perp MK$.",
       "d": 0.25
      }
     ]
@@ -305,53 +243,19 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$MN\\parallel AB$ và $AB\\perp BC$ nên $MN\\perp BC$.",
+      "t": "Đường chéo $MC$ chia hình bình hành thành hai tam giác bằng nhau: $S_{MNCK}=2\\,S_{MNC}$.",
       "d": 0.25
      },
      {
-      "t": "$BN\\perp MC$ (vì $BH\\perp AC$).",
+      "t": "Hai tam giác $MNC$, $MBC$ chung đáy $MC$; khoảng cách từ $N$, $B$ đến $AC$ là $NH$, $BH$ với $NH=\\dfrac{BH}{2}$, nên $S_{MNC}=\\dfrac12 S_{MBC}$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $MBC$ có hai đường cao $MN$, $BN$ cắt nhau tại $N$ nên $N$ là trực tâm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$N$ là trực tâm nên $CN\\perp BM$.",
+      "t": "Vậy $S_{MNCK}=S_{MBC}$.",
       "d": 0.25
      },
      {
-      "t": "$MK\\parallel NC$ (hình bình hành $MNCK$) nên $MK\\perp BM$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$MC=AC-AM=10-3{,}2=6{,}8$ cm; $S_{MBC}=\\dfrac12\\,MC\\cdot BH=\\dfrac12\\cdot 6{,}8\\cdot 4{,}8=16{,}32$ (cm$^2$).",
-      "d": 0.25
-     },
-     {
-      "t": "$MN\\parallel CK$ nên khoảng cách giữa hai đường thẳng $MN$, $CD$ bằng khoảng cách từ $M$ đến $CD$; $M$ là trung điểm của $AH$, $MN$ đi qua trung điểm $N$ của $BH$ nên đường thẳng $MN$ cách đều $AB$ và đường thẳng song song với $AB$ qua $H$.",
-      "d": 0.25
-     },
-     {
-      "t": "Gọi $h$ là khoảng cách từ $H$ đến $AB$: $S_{ABH}=\\dfrac12 AB\\cdot h=\\dfrac12 AH\\cdot BH$, nên $h=\\dfrac{6{,}4\\cdot 4{,}8}{8}=3{,}84$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "Khoảng cách từ $MN$ đến $AB$ là $\\dfrac{h}{2}=1{,}92$ cm, đến $CD$ là $6-1{,}92=4{,}08$ cm; $S_{MNCK}=4\\cdot 4{,}08=16{,}32$ (cm$^2$).",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Muốn chứng minh hai đường vuông góc mà không thấy cặp góc nào: tìm một tam giác nhận một điểm có sẵn làm trực tâm, rồi \"chuyển\" đường vuông góc sang đường song song với nó. (Câu e: hai diện tích bằng nhau — thử giải thích vì sao!)",
+      "t": "💡 <i>Ý tưởng của bài:</i> Một điểm \"có sẵn\" ($N$) hóa ra là trực tâm; đường vuông góc được \"chuyển\" qua đường song song của hình bình hành.",
       "d": 0
      }
     ]
@@ -370,33 +274,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-04 · Khử đường tròn (mô hình G-084)"
   },
-  "de": "Cho tam giác $ABC$ vuông tại $C$ có $CA=8$ cm, $CB=6$ cm, $AB=10$ cm, $O$ là trung điểm của $AB$. Đường thẳng qua $C$ vuông góc với $OC$ cắt đường thẳng qua $B$ vuông góc với $AB$ tại $M$.<br>a) Chứng minh $MB=MC$ và $OM\\perp BC$.<br>b) Chứng minh $\\widehat{MCB}=\\widehat{CAB}$.<br>c) Kẻ $CH\\perp AB$ ($H\\in AB$), $AM$ cắt $CH$ tại $K$. Chứng minh $K$ là trung điểm của $CH$.<br>d) Tính $CH$, $HK$. Gọi $I$ là giao điểm của $OM$ và $BC$, tính $OI$.",
-  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 259\" role=\"img\"><title>Hình HN-04</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M370.0,229.0 L104.6,30.0\"/><path d=\"M104.6,30.0 L104.6,229.0\"/><path d=\"M104.6,229.0 L370.0,229.0\"/><path d=\"M104.6,30.0 L30.0,129.5\"/><path d=\"M237.3,129.5 L104.6,229.0\"/><path d=\"M237.3,129.5 L30.0,129.5\"/><path d=\"M104.6,229.0 L200.2,101.6\"/><path d=\"M370.0,229.0 L30.0,129.5\"/><path d=\"M104.6,229.0 L30.0,129.5\"/></g><circle cx=\"370.0\" cy=\"229.0\" r=\"2\"/><text x=\"382.0\" y=\"239.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"104.6\" cy=\"30.0\" r=\"2\"/><text x=\"98.1\" y=\"23.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"104.6\" cy=\"229.0\" r=\"2\"/><text x=\"96.6\" y=\"244.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"237.3\" cy=\"129.5\" r=\"2\"/><text x=\"250.0\" y=\"131.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">O</text><circle cx=\"30.0\" cy=\"129.5\" r=\"2\"/><text x=\"17.1\" y=\"133.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"200.2\" cy=\"101.6\" r=\"2\"/><text x=\"207.4\" y=\"95.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"152.4\" cy=\"165.3\" r=\"2\"/><text x=\"143.6\" y=\"179.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
+  "de": "Cho tam giác $ABC$ vuông tại $C$, $O$ là trung điểm của $AB$. Đường thẳng qua $C$ vuông góc với $OC$ cắt đường thẳng qua $B$ vuông góc với $AB$ tại $M$. Kẻ $CH\\perp AB$ ($H\\in AB$), $AM$ cắt $CH$ tại $K$; đường thẳng $CM$ cắt đường thẳng $AB$ tại $E$.<br>a) Chứng minh $MB=MC$ và $\\widehat{MCB}=\\widehat{CAB}$.<br>b) Chứng minh $K$ là trung điểm của $CH$.<br>c) Chứng minh $EB\\cdot HA=EA\\cdot HB$.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\"><title>Hình HN-04</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M370.0,200.0 L30.0,30.0\"/><path d=\"M115.0,72.5 L115.0,200.0\"/><path d=\"M115.0,200.0 L370.0,200.0\"/><path d=\"M115.0,72.5 L83.1,136.2\"/><path d=\"M242.5,136.2 L115.0,200.0\"/><path d=\"M242.5,136.2 L83.1,136.2\"/><path d=\"M115.0,200.0 L166.0,98.0\"/><path d=\"M370.0,200.0 L83.1,136.2\"/><path d=\"M115.0,200.0 L30.0,30.0\"/></g><circle cx=\"370.0\" cy=\"200.0\" r=\"2\"/><text x=\"382.3\" y=\"209.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"115.0\" cy=\"72.5\" r=\"2\"/><text x=\"107.0\" y=\"67.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"115.0\" cy=\"200.0\" r=\"2\"/><text x=\"108.4\" y=\"216.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"242.5\" cy=\"136.2\" r=\"2\"/><text x=\"255.4\" y=\"142.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">O</text><circle cx=\"83.1\" cy=\"136.2\" r=\"2\"/><text x=\"70.2\" y=\"142.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"166.0\" cy=\"98.0\" r=\"2\"/><text x=\"169.5\" y=\"90.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"140.5\" cy=\"149.0\" r=\"2\"/><text x=\"132.3\" y=\"164.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"30.0\" cy=\"30.0\" r=\"2\"/><text x=\"19.7\" y=\"27.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text></svg>",
   "tu_khoa": [
    "trung tuyến tam giác vuông",
-   "trường hợp cạnh huyền – cạnh góc vuông",
-   "biến đổi góc",
    "trung điểm ẩn",
-   "Thalès"
+   "biến đổi góc",
+   "bắc cầu tỉ số",
+   "tạo tích"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC vuông tại C có CA=8 cm, CB=6 cm, AB=10 cm, O là trung điểm của AB. Đường thẳng qua C vuông góc với OC cắt đường thẳng qua B vuông góc với AB tại M.",
-   "hoi": "a) Chứng minh MB=MC và OM⊥ BC. b) Chứng minh ∠MCB=∠CAB. c) Kẻ CH⊥ AB (H∈ AB), AM cắt CH tại K. Chứng minh K là trung điểm của CH. d) Tính CH, HK. Gọi I là giao điểm của OM và BC, tính OI."
+   "cho": "Cho tam giác ABC vuông tại C, O là trung điểm của AB. Đường thẳng qua C vuông góc với OC cắt đường thẳng qua B vuông góc với AB tại M. Kẻ CH⊥ AB (H∈ AB), AM cắt CH tại K; đường thẳng CM cắt đường thẳng AB tại E.",
+   "hoi": "a) Chứng minh MB=MC và ∠MCB=∠CAB. b) Chứng minh K là trung điểm của CH. c) Chứng minh EB· HA=EA· HB."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Tam giác $ABC$ vuông tại $C$, $CO$ là trung tuyến nên $OC=OB=\\dfrac{AB}{2}$.",
+      "t": "$OC=OB=\\dfrac{AB}{2}$; hai tam giác vuông $OCM$, $OBM$ có cạnh huyền $OM$ chung, $OC=OB$ nên bằng nhau: $MC=MB$.",
       "d": 0.25
      },
      {
-      "t": "Hai tam giác vuông $OCM$ (vuông tại $C$) và $OBM$ (vuông tại $B$) có cạnh huyền $OM$ chung, $OC=OB$ nên bằng nhau; suy ra $MC=MB$.",
-      "d": 0.25
-     },
-     {
-      "t": "$OB=OC$ và $MB=MC$ nên $OM$ là đường trung trực của $BC$, do đó $OM\\perp BC$.",
+      "t": "$\\widehat{MCB}=\\widehat{MBC}=90^\\circ-\\widehat{ABC}=\\widehat{CAB}$.",
       "d": 0.25
      }
     ]
@@ -405,15 +305,15 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$MB=MC$ nên $\\widehat{MCB}=\\widehat{MBC}$.",
+      "t": "Kéo dài $AC$ cắt $BM$ tại $D$. Tam giác $BCD$ vuông tại $C$: $\\widehat{MCD}=90^\\circ-\\widehat{MCB}=90^\\circ-\\widehat{MBC}=\\widehat{MDC}$, nên $MD=MC=MB$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{MBC}=90^\\circ-\\widehat{ABC}$ (vì $\\widehat{ABM}=90^\\circ$) và $\\widehat{CAB}=90^\\circ-\\widehat{ABC}$.",
+      "t": "$CH\\parallel BD$ (cùng vuông góc với $AB$): $\\dfrac{HK}{BM}=\\dfrac{AK}{AM}=\\dfrac{KC}{MD}$ (hệ quả định lí Thalès).",
       "d": 0.25
      },
      {
-      "t": "Vậy $\\widehat{MCB}=\\widehat{CAB}$.",
+      "t": "$BM=MD$ nên $HK=KC$.",
       "d": 0.25
      }
     ]
@@ -422,36 +322,19 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Kéo dài $AC$ cắt đường thẳng $BM$ tại $D$. Tam giác $BCD$ vuông tại $C$: $\\widehat{MCD}=90^\\circ-\\widehat{MCB}$ và $\\widehat{MDC}=90^\\circ-\\widehat{MBC}$.",
+      "t": "$BM\\parallel HC$, $E$ là giao điểm của $BH$ và $MC$: $\\dfrac{EB}{EH}=\\dfrac{BM}{HC}=\\dfrac{BM}{2HK}$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{MCB}=\\widehat{MBC}$ nên $\\widehat{MCD}=\\widehat{MDC}$: $MD=MC=MB$, tức $M$ là trung điểm của $BD$.",
+      "t": "Tam giác $ABM$ có $HK\\parallel BM$: $\\dfrac{BM}{HK}=\\dfrac{AB}{AH}$. Do đó $\\dfrac{EB}{EB+HB}=\\dfrac{AB}{2AH}$, tức là $EB\\,(2AH-AB)=AB\\cdot HB$.",
       "d": 0.25
      },
      {
-      "t": "$CH\\parallel BD$ (cùng vuông góc với $AB$); hệ quả định lí Thalès trong tam giác $ABM$ và $ADM$: $\\dfrac{HK}{BM}=\\dfrac{AK}{AM}=\\dfrac{KC}{MD}$.",
+      "t": "$2AH-AB=AH-HB$ và $AB=AH+HB$ nên $EB\\,(HA-HB)=HB\\,(HA+HB)$, suy ra $EB\\cdot HA=HB\\,(EB+AB)=HB\\cdot EA$.",
       "d": 0.25
      },
      {
-      "t": "Mà $BM=MD$ nên $HK=KC$: $K$ là trung điểm của $CH$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$CH\\cdot AB=CA\\cdot CB$ (hai lần diện tích tam giác $ABC$) nên $CH=\\dfrac{48}{10}=4{,}8$ cm, $HK=2{,}4$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$I$ là trung điểm của $BC$ (đường trung trực), $OI$ là đường trung bình của tam giác $ABC$ nên $OI=\\dfrac{AC}{2}=4$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Cùng \"chất\" với G-084: trung điểm $M$ của $BD$ bị ẩn (đề không cho $D$), phải kéo dài $AC$ rồi biến đổi góc trong tam giác vuông $BCD$ mới thấy $MD=MC$. Lớp 9: $MB$, $MC$ là hai tiếp tuyến của đường tròn đường kính $AB$, câu c là bổ đề \"$AM$ chia đôi $CH$\".",
+      "t": "💡 <i>Ý tưởng của bài:</i> Cùng \"chất\" với G-084: trung điểm $M$ của $BD$ bị ẩn, phải kéo dài $AC$ và biến đổi góc trong tam giác vuông. Lớp 9: $MB$, $MC$ là hai tiếp tuyến của đường tròn đường kính $AB$; câu c nói $A$, $B$, $H$, $E$ là hàng điểm điều hòa.",
       "d": 0
      }
     ]
@@ -470,29 +353,33 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-05 · Khử đường tròn (mô hình G-084)"
   },
-  "de": "Cho tam giác $ABC$ cân tại $A$. Đường thẳng vuông góc với $AB$ tại $B$ cắt đường thẳng vuông góc với $AC$ tại $C$ ở $D$. Gọi $I$ là giao điểm của $AD$ và $BC$.<br>a) Chứng minh $DB=DC$ và $AD\\perp BC$ tại trung điểm $I$ của $BC$.<br>b) Chứng minh $\\widehat{BDA}=\\widehat{ABC}$.<br>c) Các đường cao $BK$, $CL$ của tam giác $ABC$ cắt nhau tại $H$. Chứng minh $BHCD$ là hình thoi và $I$ là trung điểm của $HD$.<br>d) Biết $BC=12$ cm, $AI=8$ cm, $AH=3{,}5$ cm. Tính $ID$.<br>e) Qua $H$ kẻ đường thẳng song song với $BC$, cắt $AB$, $AC$ lần lượt tại $P$, $Q$. Tính $PQ$.<br>f) Tính tỉ số $\\dfrac{S_{BHC}}{S_{ABC}}$ và $\\dfrac{S_{ABDC}}{S_{ABC}}$.",
+  "de": "Cho tam giác $ABC$ cân tại $A$ có các đường cao $BK$, $CL$ cắt nhau tại $H$. Đường thẳng vuông góc với $AB$ tại $B$ cắt đường thẳng vuông góc với $AC$ tại $C$ ở $D$. Gọi $I$ là giao điểm của $AD$ và $BC$.<br>a) Chứng minh $BHCD$ là hình thoi và $I$ là trung điểm của $HD$.<br>b) Chứng minh $\\dfrac{S_{BHC}}{S_{ABC}}=\\dfrac{ID}{IA}$ và $S_{ABDC}=S_{ABC}+S_{BHC}$.<br>c) Qua $H$ kẻ đường thẳng song song với $BC$ cắt $AB$, $AC$ tại $P$, $Q$. Chứng minh $\\dfrac{PQ}{BC}=\\dfrac{AH}{AI}$. Tính $PQ$ biết $BC=12$ cm, $AI=8$ cm, $ID=4{,}5$ cm.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-05</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M193.2,30.0 L30.0,247.6\"/><path d=\"M30.0,247.6 L356.4,247.6\"/><path d=\"M356.4,247.6 L193.2,30.0\"/><path d=\"M30.0,247.6 L193.2,370.0\"/><path d=\"M356.4,247.6 L193.2,370.0\"/><path d=\"M193.2,30.0 L193.2,370.0\"/><path d=\"M30.0,247.6 L238.9,90.9\"/><path d=\"M356.4,247.6 L147.5,90.9\"/><path d=\"M121.8,125.2 L264.6,125.2\"/></g><circle cx=\"193.2\" cy=\"30.0\" r=\"2\"/><text x=\"193.2\" y=\"22.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"247.6\" r=\"2\"/><text x=\"18.3\" y=\"258.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"356.4\" cy=\"247.6\" r=\"2\"/><text x=\"368.1\" y=\"258.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"193.2\" cy=\"370.0\" r=\"2\"/><text x=\"193.2\" y=\"388.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"238.9\" cy=\"90.9\" r=\"2\"/><text x=\"245.4\" y=\"84.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"147.5\" cy=\"90.9\" r=\"2\"/><text x=\"141.0\" y=\"84.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">L</text><circle cx=\"193.2\" cy=\"125.2\" r=\"2\"/><text x=\"193.2\" y=\"117.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"193.2\" cy=\"247.6\" r=\"2\"/><text x=\"193.2\" y=\"265.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"121.8\" cy=\"125.2\" r=\"2\"/><text x=\"110.8\" y=\"123.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text><circle cx=\"264.6\" cy=\"125.2\" r=\"2\"/><text x=\"275.6\" y=\"123.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">Q</text></svg>",
   "tu_khoa": [
-   "tam giác cân",
+   "tam giác bằng nhau",
    "hình thoi",
    "trực tâm",
-   "Thalès",
-   "tỉ số diện tích"
+   "tỉ số diện tích",
+   "hệ quả Thalès"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC cân tại A. Đường thẳng vuông góc với AB tại B cắt đường thẳng vuông góc với AC tại C ở D. Gọi I là giao điểm của AD và BC.",
-   "hoi": "a) Chứng minh DB=DC và AD⊥ BC tại trung điểm I của BC. b) Chứng minh ∠BDA=∠ABC. c) Các đường cao BK, CL của tam giác ABC cắt nhau tại H. Chứng minh BHCD là hình thoi và I là trung điểm của HD. d) Biết BC=12 cm, AI=8 cm, AH=3,5 cm. Tính ID. e) Qua H kẻ đường thẳng song song với BC, cắt AB, AC lần lượt tại P, Q. Tính PQ. f) Tính tỉ số S_BHCS_ABC và S_ABDCS_ABC."
+   "cho": "Cho tam giác ABC cân tại A có các đường cao BK, CL cắt nhau tại H. Đường thẳng vuông góc với AB tại B cắt đường thẳng vuông góc với AC tại C ở D. Gọi I là giao điểm của AD và BC.",
+   "hoi": "a) Chứng minh BHCD là hình thoi và I là trung điểm của HD. b) Chứng minh S_BHCS_ABC=ID/IA và S_ABDC=S_ABC+S_BHC. c) Qua H kẻ đường thẳng song song với BC cắt AB, AC tại P, Q. Chứng minh PQ/BC=AH/AI. Tính PQ biết BC=12 cm, AI=8 cm, ID=4,5 cm."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Hai tam giác $ABD$ (vuông tại $B$) và $ACD$ (vuông tại $C$) có cạnh huyền $AD$ chung, $AB=AC$ nên bằng nhau; suy ra $DB=DC$.",
+      "t": "Hai tam giác vuông $ABD$, $ACD$ có cạnh huyền $AD$ chung, $AB=AC$ nên bằng nhau: $DB=DC$; $AD$ là trung trực của $BC$, $AD\\perp BC$ tại trung điểm $I$.",
       "d": 0.25
      },
      {
-      "t": "$AB=AC$ và $DB=DC$ nên $AD$ là đường trung trực của $BC$: $AD\\perp BC$ tại trung điểm $I$ của $BC$.",
+      "t": "$BH\\parallel CD$ (cùng $\\perp AC$), $CH\\parallel BD$ (cùng $\\perp AB$): $BHCD$ là hình bình hành, lại có $DB=DC$ nên là hình thoi.",
+      "d": 0.25
+     },
+     {
+      "t": "Hai đường chéo $HD$, $BC$ cắt nhau tại trung điểm $I$ của mỗi đường.",
       "d": 0.25
      }
     ]
@@ -501,11 +388,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Tam giác $BID$ vuông tại $I$: $\\widehat{BDI}=90^\\circ-\\widehat{DBI}$.",
+      "t": "Tam giác $BHC$, $ABC$ chung đáy $BC$, đường cao $HI$, $AI$: $\\dfrac{S_{BHC}}{S_{ABC}}=\\dfrac{HI}{AI}=\\dfrac{ID}{IA}$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{ABD}=90^\\circ$ nên $\\widehat{ABC}=90^\\circ-\\widehat{DBC}$. Vậy $\\widehat{BDA}=\\widehat{ABC}$.",
+      "t": "$S_{ABDC}=S_{ABC}+S_{BDC}$ và $S_{BDC}=S_{BHC}$ (hai nửa hình thoi), nên $S_{ABDC}=S_{ABC}+S_{BHC}$.",
       "d": 0.25
      }
     ]
@@ -514,58 +401,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$BK\\perp AC$, $DC\\perp AC$ nên $BH\\parallel CD$; $CL\\perp AB$, $DB\\perp AB$ nên $CH\\parallel BD$.",
+      "t": "Hệ quả định lí Thalès trong tam giác $ABI$, $ACI$: $\\dfrac{PH}{BI}=\\dfrac{AH}{AI}=\\dfrac{HQ}{IC}$, cộng lại: $\\dfrac{PQ}{BC}=\\dfrac{AH}{AI}$.",
       "d": 0.25
      },
      {
-      "t": "$BHCD$ là hình bình hành có $DB=DC$ nên là hình thoi.",
+      "t": "$HI=ID=4{,}5$ cm, $AH=8-4{,}5=3{,}5$ cm, nên $PQ=12\\cdot\\dfrac{3{,}5}{8}=5{,}25$ cm.",
       "d": 0.25
      },
      {
-      "t": "Hai đường chéo $HD$, $BC$ cắt nhau tại trung điểm $I$ của $BC$, nên $I$ cũng là trung điểm của $HD$ (và $H$ thuộc $AD$).",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$HI=AI-AH=8-3{,}5=4{,}5$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$ID=HI=4{,}5$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$PH\\parallel BI$, theo hệ quả định lí Thalès trong tam giác $ABI$: $\\dfrac{PH}{BI}=\\dfrac{AH}{AI}=\\dfrac{3{,}5}{8}$, nên $PH=\\dfrac{6\\cdot 3{,}5}{8}=2{,}625$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "Tương tự $HQ=2{,}625$ cm, nên $PQ=5{,}25$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "Hai tam giác $BHC$ và $ABC$ chung đáy $BC$, đường cao tương ứng là $HI$ và $AI$, nên $\\dfrac{S_{BHC}}{S_{ABC}}=\\dfrac{HI}{AI}=\\dfrac{9}{16}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$S_{ABDC}=\\dfrac12 AD\\cdot BC$ (hai đường chéo vuông góc), $S_{ABC}=\\dfrac12 AI\\cdot BC$, nên $\\dfrac{S_{ABDC}}{S_{ABC}}=\\dfrac{AD}{AI}=\\dfrac{12{,}5}{8}=\\dfrac{25}{16}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Bằng kiến thức lớp 9, $AB$, $AC$ là hai tiếp tuyến của đường tròn đường kính… ở đây chỉ cần tam giác bằng nhau. Kết quả \"$D$ đối xứng với trực tâm $H$ qua $BC$\" là điểm sáng của bài.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Lớp 9: $AB$, $AC$ là hai tiếp tuyến, $D$ là điểm đối tâm… Ở lớp 8, chỉ cần tam giác bằng nhau để thấy \"$D$ là điểm đối xứng của trực tâm qua $BC$\".",
       "d": 0
      }
     ]
@@ -584,29 +428,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-06 · Khử đường tròn (mô hình G-084)"
   },
-  "de": "Cho tam giác $ABC$ nhọn có các đường cao $BD$, $CE$ cắt nhau tại $H$. Gọi $M$, $K$, $N$ lần lượt là trung điểm của $BC$, $AH$, $DE$. Biết $BC=12$ cm, $AH=16$ cm.<br>a) Chứng minh $MD=ME=6$ cm và $KD=KE=8$ cm.<br>b) Chứng minh $MK\\perp DE$ tại $N$.<br>c) Chứng minh $KD\\perp DM$ và $KE\\perp EM$.<br>d) Tính diện tích tứ giác $KDME$.<br>e) Biết thêm $KM=10$ cm. Tính $DE$.",
+  "de": "Cho tam giác $ABC$ nhọn có các đường cao $BD$, $CE$ cắt nhau tại $H$. Gọi $M$, $K$ lần lượt là trung điểm của $BC$, $AH$.<br>a) Chứng minh $MK$ là đường trung trực của $DE$.<br>b) Chứng minh $KD\\perp DM$.<br>c) Chứng minh $KM\\cdot DE=\\dfrac{AH\\cdot BC}{2}$.<br>d) Cho $BC=12$ cm, $AH=16$ cm, $KM=10$ cm. Tính $DE$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-06</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M182.8,30.0 L30.0,370.0\"/><path d=\"M30.0,370.0 L259.2,370.0\"/><path d=\"M259.2,370.0 L182.8,30.0\"/><path d=\"M30.0,370.0 L248.2,321.0\"/><path d=\"M259.2,370.0 L68.5,284.3\"/><path d=\"M182.8,30.0 L182.8,335.7\"/><path d=\"M248.2,321.0 L68.5,284.3\"/><path d=\"M182.8,182.8 L144.6,370.0\"/><path d=\"M144.6,370.0 L248.2,321.0\"/><path d=\"M144.6,370.0 L68.5,284.3\"/><path d=\"M182.8,182.8 L248.2,321.0\"/><path d=\"M182.8,182.8 L68.5,284.3\"/></g><circle cx=\"182.8\" cy=\"30.0\" r=\"2\"/><text x=\"183.9\" y=\"22.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"370.0\" r=\"2\"/><text x=\"19.1\" y=\"382.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"259.2\" cy=\"370.0\" r=\"2\"/><text x=\"269.0\" y=\"383.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"182.8\" cy=\"335.7\" r=\"2\"/><text x=\"187.8\" y=\"352.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"248.2\" cy=\"321.0\" r=\"2\"/><text x=\"260.2\" y=\"330.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"68.5\" cy=\"284.3\" r=\"2\"/><text x=\"55.5\" y=\"289.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"182.8\" cy=\"182.8\" r=\"2\"/><text x=\"185.4\" y=\"175.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"144.6\" cy=\"370.0\" r=\"2\"/><text x=\"142.0\" y=\"387.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"158.4\" cy=\"302.6\" r=\"2\"/><text x=\"155.8\" y=\"320.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text></svg>",
   "tu_khoa": [
-   "trực tâm",
    "trung tuyến tam giác vuông",
    "đường trung trực",
    "biến đổi góc",
-   "diện tích"
+   "diện tích",
+   "tạo tích"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC nhọn có các đường cao BD, CE cắt nhau tại H. Gọi M, K, N lần lượt là trung điểm của BC, AH, DE. Biết BC=12 cm, AH=16 cm.",
-   "hoi": "a) Chứng minh MD=ME=6 cm và KD=KE=8 cm. b) Chứng minh MK⊥ DE tại N. c) Chứng minh KD⊥ DM và KE⊥ EM. d) Tính diện tích tứ giác KDME. e) Biết thêm KM=10 cm. Tính DE."
+   "cho": "Cho tam giác ABC nhọn có các đường cao BD, CE cắt nhau tại H. Gọi M, K lần lượt là trung điểm của BC, AH.",
+   "hoi": "a) Chứng minh MK là đường trung trực của DE. b) Chứng minh KD⊥ DM. c) Chứng minh KM· DE=AH· BC/2. d) Cho BC=12 cm, AH=16 cm, KM=10 cm. Tính DE."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Tam giác $BDC$ vuông tại $D$, $DM$ là trung tuyến nên $MD=\\dfrac{BC}{2}=6$ cm; tương tự với tam giác $BEC$: $ME=6$ cm.",
+      "t": "Trung tuyến các tam giác vuông $BDC$, $BEC$: $MD=ME=\\dfrac{BC}{2}$; của các tam giác vuông $ADH$, $AEH$: $KD=KE=\\dfrac{AH}{2}$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $ADH$ vuông tại $D$, $DK$ là trung tuyến nên $KD=\\dfrac{AH}{2}=8$ cm; tương tự $KE=8$ cm.",
+      "t": "$M$, $K$ cách đều $D$, $E$ nên $MK$ là đường trung trực của $DE$.",
       "d": 0.25
      }
     ]
@@ -615,11 +459,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$MD=ME$ và $KD=KE$ nên $M$, $K$ cùng nằm trên đường trung trực của $DE$.",
+      "t": "$KA=KD$ nên $\\widehat{KDA}=\\widehat{KAD}$; $MD=MC$ nên $\\widehat{MDC}=\\widehat{MCD}$.",
       "d": 0.25
      },
      {
-      "t": "Vậy $MK$ là đường trung trực của $DE$, suy ra $MK\\perp DE$ tại trung điểm $N$ của $DE$.",
+      "t": "$\\widehat{KDM}=180^\\circ-\\widehat{HAC}-\\widehat{ACB}=90^\\circ$ (vì $AH\\perp BC$).",
       "d": 0.25
      }
     ]
@@ -628,19 +472,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$KA=KD$ nên $\\widehat{KDA}=\\widehat{KAD}$; $MD=MC$ nên $\\widehat{MDC}=\\widehat{MCD}$.",
+      "t": "Tương tự $\\widehat{KEM}=90^\\circ$; $S_{KDME}=S_{KDM}+S_{KEM}=KD\\cdot DM=\\dfrac{AH}{2}\\cdot\\dfrac{BC}{2}$.",
       "d": 0.25
      },
      {
-      "t": "$A$, $D$, $C$ thẳng hàng nên $\\widehat{KDM}=180^\\circ-\\widehat{KDA}-\\widehat{MDC}=180^\\circ-\\widehat{HAC}-\\widehat{ACB}$.",
+      "t": "Hai đường chéo $KM\\perp DE$ nên $S_{KDME}=\\dfrac12 KM\\cdot DE$.",
       "d": 0.25
      },
      {
-      "t": "$H$ là trực tâm nên $AH\\perp BC$, do đó $\\widehat{HAC}+\\widehat{ACB}=90^\\circ$; vậy $\\widehat{KDM}=90^\\circ$.",
-      "d": 0.25
-     },
-     {
-      "t": "Tương tự $\\widehat{KEM}=90^\\circ$.",
+      "t": "Vậy $KM\\cdot DE=\\dfrac{AH\\cdot BC}{2}$.",
       "d": 0.25
      }
     ]
@@ -649,28 +489,11 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$S_{KDM}=\\dfrac12 KD\\cdot DM=24$ (cm$^2$), $S_{KEM}=24$ (cm$^2$).",
+      "t": "$DE=\\dfrac{16\\cdot 12}{2\\cdot 10}=9{,}6$ cm.",
       "d": 0.25
      },
      {
-      "t": "$S_{KDME}=48$ (cm$^2$).",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Tứ giác $KDME$ có hai đường chéo $KM$, $DE$ vuông góc nên $S_{KDME}=\\dfrac12 KM\\cdot DE$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac12\\cdot 10\\cdot DE=48$ nên $DE=9{,}6$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Lớp 9 nhìn thấy hai đường tròn (đường kính $BC$ và đường kính $AH$) cắt nhau tại $D$, $E$; ở lớp 8 thay bằng \"trung tuyến ứng với cạnh huyền\".",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai \"đường tròn ẩn\" (đường kính $BC$ và $AH$) thay bằng trung tuyến tam giác vuông; tích đẹp sinh ra từ việc tính một diện tích hai cách.",
       "d": 0
      }
     ]
@@ -689,34 +512,34 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-07 · Khử đường tròn (mô hình G-084)"
   },
-  "de": "Cho hình vuông $ABCD$ cạnh $4$ cm. Gọi $E$, $F$ lần lượt là trung điểm của $AB$, $BC$; $CE$ cắt $DF$ tại $H$. Gọi $K$ là trung điểm của $CD$, $AK$ cắt $DF$ tại $I$.<br>a) Chứng minh $CE\\perp DF$.<br>b) Chứng minh $AK\\parallel CE$ và $AK\\perp DH$.<br>c) Chứng minh $I$ là trung điểm của $DH$ và $AH=AD$.<br>d) Tia $CE$ cắt đường thẳng $AD$ tại $G$. Chứng minh $A$ là trung điểm của $DG$ và $DH=4HF$.<br>e) Tính diện tích tam giác $ADH$.",
+  "de": "Cho hình vuông $ABCD$. Gọi $E$, $F$ lần lượt là trung điểm của $AB$, $BC$; $CE$ cắt $DF$ tại $H$.<br>a) Chứng minh $CE\\perp DF$ và $AH=AD$.<br>b) Chứng minh $DH=4\\,HF$.<br>c) Chứng minh $S_{ADH}=\\dfrac25\\,S_{ABCD}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-07</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,30.0 L370.0,30.0\"/><path d=\"M370.0,30.0 L370.0,370.0\"/><path d=\"M370.0,370.0 L30.0,370.0\"/><path d=\"M30.0,370.0 L30.0,30.0\"/><path d=\"M370.0,370.0 L200.0,30.0\"/><path d=\"M30.0,370.0 L370.0,200.0\"/><path d=\"M30.0,30.0 L200.0,370.0\"/><path d=\"M30.0,30.0 L302.0,234.0\"/></g><circle cx=\"30.0\" cy=\"30.0\" r=\"2\"/><text x=\"20.5\" y=\"26.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"370.0\" cy=\"30.0\" r=\"2\"/><text x=\"378.0\" y=\"24.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"370.0\" r=\"2\"/><text x=\"378.8\" y=\"384.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"30.0\" cy=\"370.0\" r=\"2\"/><text x=\"19.8\" y=\"383.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"200.0\" cy=\"30.0\" r=\"2\"/><text x=\"198.2\" y=\"22.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"370.0\" cy=\"200.0\" r=\"2\"/><text x=\"382.9\" y=\"203.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"302.0\" cy=\"234.0\" r=\"2\"/><text x=\"314.6\" y=\"242.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"200.0\" cy=\"370.0\" r=\"2\"/><text x=\"197.8\" y=\"387.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"166.0\" cy=\"302.0\" r=\"2\"/><text x=\"158.6\" y=\"317.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text></svg>",
   "tu_khoa": [
    "hình vuông",
    "hình bình hành",
    "đường trung bình",
    "tam giác cân",
-   "Thalès chữ X",
-   "diện tích"
+   "hình chữ X",
+   "tỉ số diện tích"
   ],
   "cho_hoi": {
-   "cho": "Cho hình vuông ABCD cạnh 4 cm. Gọi E, F lần lượt là trung điểm của AB, BC; CE cắt DF tại H. Gọi K là trung điểm của CD, AK cắt DF tại I.",
-   "hoi": "a) Chứng minh CE⊥ DF. b) Chứng minh AK∥ CE và AK⊥ DH. c) Chứng minh I là trung điểm của DH và AH=AD. d) Tia CE cắt đường thẳng AD tại G. Chứng minh A là trung điểm của DG và DH=4HF. e) Tính diện tích tam giác ADH."
+   "cho": "Cho hình vuông ABCD. Gọi E, F lần lượt là trung điểm của AB, BC; CE cắt DF tại H.",
+   "hoi": "a) Chứng minh CE⊥ DF và AH=AD. b) Chứng minh DH=4\\,HF. c) Chứng minh S_ADH=25\\,S_ABCD."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Tam giác $BCE$ và $CDF$ vuông tại $B$, $C$ có $BE=CF=2$ cm, $BC=CD$ nên bằng nhau.",
+      "t": "$\\triangle BCE=\\triangle CDF$ (c.g.c) nên $\\widehat{BCE}=\\widehat{CDF}$, suy ra $\\widehat{HCF}+\\widehat{HFC}=\\widehat{CDF}+\\widehat{CFD}=90^\\circ$: $CE\\perp DF$.",
       "d": 0.25
      },
      {
-      "t": "Suy ra $\\widehat{BCE}=\\widehat{CDF}$.",
+      "t": "Gọi $K$ là trung điểm $CD$: $AECK$ là hình bình hành nên $AK\\parallel CE$, do đó $AK\\perp DH$ tại $I$; trong tam giác $DHC$, $KI\\parallel CH$ nên $I$ là trung điểm của $DH$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{CDF}+\\widehat{CFD}=90^\\circ$ nên $\\widehat{HCF}+\\widehat{HFC}=90^\\circ$, do đó $\\widehat{CHF}=90^\\circ$: $CE\\perp DF$.",
+      "t": "$AI$ vừa là đường cao vừa là trung tuyến của tam giác $ADH$ nên $AH=AD$.",
       "d": 0.25
      }
     ]
@@ -725,11 +548,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$AE\\parallel KC$ và $AE=KC=2$ cm nên $AECK$ là hình bình hành, suy ra $AK\\parallel CE$.",
+      "t": "Tia $CE$ cắt đường thẳng $AD$ tại $G$: $\\triangle AEG=\\triangle BEC$ (g.c.g) nên $AG=BC$, $GD=2\\,AD=4\\,CF$.",
       "d": 0.25
      },
      {
-      "t": "Mà $CE\\perp DF$ nên $AK\\perp DH$ tại $I$.",
+      "t": "$GD\\parallel CF$ (hình chữ X tại $H$): $\\dfrac{DH}{HF}=\\dfrac{GD}{CF}=4$.",
       "d": 0.25
      }
     ]
@@ -738,45 +561,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Trong tam giác $DHC$: $K$ là trung điểm của $DC$ và $KI\\parallel CH$ nên $I$ là trung điểm của $DH$.",
+      "t": "$S_{ADF}=\\dfrac12 AD\\cdot AB=\\dfrac12 S_{ABCD}$ (đáy $AD$, chiều cao bằng cạnh).",
       "d": 0.25
      },
      {
-      "t": "Tam giác $ADH$ có $AI$ vừa là đường cao vừa là trung tuyến nên cân tại $A$: $AH=AD=4$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "Hai tam giác $AEG$ và $BEC$ vuông tại $A$, $B$ có $AE=BE$, $\\widehat{AEG}=\\widehat{BEC}$ (đối đỉnh) nên bằng nhau: $AG=BC=AD$, $A$ là trung điểm của $DG$.",
+      "t": "Tam giác $ADH$, $ADF$ chung đường cao từ $A$: $S_{ADH}=\\dfrac{DH}{DF}S_{ADF}=\\dfrac45\\cdot\\dfrac12 S_{ABCD}=\\dfrac25 S_{ABCD}$.",
       "d": 0.25
      },
      {
-      "t": "$GD\\parallel CF$ (vì $AD\\parallel BC$), theo hệ quả định lí Thalès (hình chữ X): $\\dfrac{DH}{HF}=\\dfrac{GD}{CF}=\\dfrac{8}{2}=4$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $DH=4HF$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$S_{ADF}=\\dfrac12 AD\\cdot AB=8$ (cm$^2$) (đáy $AD$, chiều cao bằng cạnh hình vuông).",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{DH}{DF}=\\dfrac45$, hai tam giác $ADH$, $ADF$ chung đường cao kẻ từ $A$ nên $S_{ADH}=\\dfrac45\\cdot 8=6{,}4$ (cm$^2$).",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Kết luận $AH=AD$ thường được giải bằng tứ giác nội tiếp (lớp 9). Cách lớp 8: dựng thêm trung điểm $K$ để có đường thẳng vừa song song vừa đi qua trung điểm; tỉ số $DH:HF$ lấy bằng cách kéo dài $CE$ để tạo hình chữ X.",
+      "t": "💡 <i>Ý tưởng của bài:</i> $AH=AD$ thường giải bằng tứ giác nội tiếp; ở lớp 8 dựng thêm trung điểm $K$. Tỉ số $4:1$ lấy được nhờ kéo dài để tạo hình chữ X.",
       "d": 0
      }
     ]
@@ -795,34 +588,30 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-08 · Khử đường tròn (mô hình G-084)"
   },
-  "de": "Cho tam giác $ABC$ nhọn có các đường cao $BE$, $CF$ cắt nhau tại $H$. Đường thẳng qua $B$ vuông góc với $AB$ cắt đường thẳng qua $C$ vuông góc với $AC$ tại $K$. Gọi $M$, $O$ lần lượt là trung điểm của $BC$, $AK$.<br>a) Chứng minh $BHCK$ là hình bình hành và $M$ là trung điểm của $HK$.<br>b) Chứng minh $OA=OB=OC$.<br>c) Chứng minh $OM\\perp BC$ và $AH=2\\,OM$.<br>d) $AM$ cắt $OH$ tại $G$. Chứng minh $AG=2\\,GM$, từ đó $G$ là trọng tâm của tam giác $ABC$.<br>e) Chứng minh $HG=2\\,GO$.<br>f) Gọi $I$ là trung điểm của $AH$. Chứng minh $IM$ và $OH$ cắt nhau tại trung điểm của mỗi đoạn.",
+  "de": "Cho tam giác $ABC$ nhọn có trực tâm $H$. Đường thẳng qua $B$ vuông góc với $AB$ cắt đường thẳng qua $C$ vuông góc với $AC$ tại $K$. Gọi $M$, $O$ lần lượt là trung điểm của $BC$, $AK$.<br>a) Chứng minh $M$ là trung điểm của $HK$ và $OA=OB=OC$.<br>b) Chứng minh $AH=2\\,OM$.<br>c) $AM$ cắt $OH$ tại $G$. Chứng minh $G$ là trọng tâm của tam giác $ABC$ và $HG=2\\,GO$.<br>d) Gọi $I$ là trung điểm của $AH$. Chứng minh $IM$ và $OH$ cắt nhau tại trung điểm của mỗi đoạn.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-08</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M132.0,30.0 L30.0,268.0\"/><path d=\"M30.0,268.0 L370.0,268.0\"/><path d=\"M370.0,268.0 L132.0,30.0\"/><path d=\"M30.0,268.0 L200.0,98.0\"/><path d=\"M370.0,268.0 L82.8,144.9\"/><path d=\"M30.0,268.0 L268.0,370.0\"/><path d=\"M370.0,268.0 L268.0,370.0\"/><path d=\"M132.0,30.0 L268.0,370.0\"/><path d=\"M132.0,30.0 L200.0,268.0\"/><path d=\"M200.0,200.0 L132.0,166.0\"/><path d=\"M200.0,200.0 L200.0,268.0\"/><path d=\"M132.0,30.0 L132.0,166.0\"/><path d=\"M132.0,166.0 L268.0,370.0\" stroke-dasharray=\"5 4\"/></g><circle cx=\"132.0\" cy=\"30.0\" r=\"2\"/><text x=\"128.5\" y=\"22.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"268.0\" r=\"2\"/><text x=\"18.2\" y=\"278.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"268.0\" r=\"2\"/><text x=\"382.2\" y=\"277.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"98.0\" r=\"2\"/><text x=\"202.6\" y=\"90.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"82.8\" cy=\"144.9\" r=\"2\"/><text x=\"71.5\" y=\"143.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"132.0\" cy=\"166.0\" r=\"2\"/><text x=\"121.5\" y=\"163.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text><circle cx=\"268.0\" cy=\"370.0\" r=\"2\"/><text x=\"274.0\" y=\"386.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"200.0\" cy=\"268.0\" r=\"2\"/><text x=\"203.8\" y=\"285.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"200.0\" cy=\"200.0\" r=\"2\"/><text x=\"213.0\" y=\"204.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">O</text><circle cx=\"177.3\" cy=\"188.7\" r=\"2\"/><text x=\"175.2\" y=\"180.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">G</text></svg>",
   "tu_khoa": [
    "trực tâm",
    "hình bình hành",
    "trung tuyến tam giác vuông",
    "đường trung bình",
-   "Thalès chữ X",
+   "hình chữ X",
    "trọng tâm"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC nhọn có các đường cao BE, CF cắt nhau tại H. Đường thẳng qua B vuông góc với AB cắt đường thẳng qua C vuông góc với AC tại K. Gọi M, O lần lượt là trung điểm của BC, AK.",
-   "hoi": "a) Chứng minh BHCK là hình bình hành và M là trung điểm của HK. b) Chứng minh OA=OB=OC. c) Chứng minh OM⊥ BC và AH=2\\,OM. d) AM cắt OH tại G. Chứng minh AG=2\\,GM, từ đó G là trọng tâm của tam giác ABC. e) Chứng minh HG=2\\,GO. f) Gọi I là trung điểm của AH. Chứng minh IM và OH cắt nhau tại trung điểm của mỗi đoạn."
+   "cho": "Cho tam giác ABC nhọn có trực tâm H. Đường thẳng qua B vuông góc với AB cắt đường thẳng qua C vuông góc với AC tại K. Gọi M, O lần lượt là trung điểm của BC, AK.",
+   "hoi": "a) Chứng minh M là trung điểm của HK và OA=OB=OC. b) Chứng minh AH=2\\,OM. c) AM cắt OH tại G. Chứng minh G là trọng tâm của tam giác ABC và HG=2\\,GO. d) Gọi I là trung điểm của AH. Chứng minh IM và OH cắt nhau tại trung điểm của mỗi đoạn."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$BH\\perp AC$ và $CK\\perp AC$ nên $BH\\parallel CK$.",
+      "t": "$BH\\parallel CK$ (cùng $\\perp AC$), $CH\\parallel BK$ (cùng $\\perp AB$) nên $BHCK$ là hình bình hành; $M$ là trung điểm của $BC$ nên cũng là trung điểm của $HK$.",
       "d": 0.25
      },
      {
-      "t": "$CH\\perp AB$ và $BK\\perp AB$ nên $CH\\parallel BK$.",
-      "d": 0.25
-     },
-     {
-      "t": "$BHCK$ là hình bình hành; hai đường chéo $HK$, $BC$ cắt nhau tại trung điểm mỗi đường nên $M$ là trung điểm của $HK$.",
+      "t": "Tam giác $ABK$, $ACK$ vuông tại $B$, $C$, trung tuyến $BO$, $CO$: $OB=OC=\\dfrac{AK}{2}=OA$.",
       "d": 0.25
      }
     ]
@@ -831,11 +620,7 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Tam giác $ABK$ vuông tại $B$, $BO$ là trung tuyến nên $OB=\\dfrac{AK}{2}=OA$.",
-      "d": 0.25
-     },
-     {
-      "t": "Tam giác $ACK$ vuông tại $C$, $CO$ là trung tuyến nên $OC=\\dfrac{AK}{2}$. Vậy $OA=OB=OC$.",
+      "t": "$OM$ là đường trung bình của tam giác $AHK$: $OM\\parallel AH$, $OM=\\dfrac{AH}{2}$.",
       "d": 0.25
      }
     ]
@@ -844,11 +629,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$OM$ là đường trung bình của tam giác $AHK$ nên $OM\\parallel AH$ và $OM=\\dfrac{AH}{2}$, tức là $AH=2\\,OM$.",
+      "t": "$OM\\parallel AH$ (hình chữ X tại $G$): $\\dfrac{GA}{GM}=\\dfrac{GH}{GO}=\\dfrac{AH}{OM}=2$.",
       "d": 0.25
      },
      {
-      "t": "$H$ là trực tâm nên $AH\\perp BC$; do đó $OM\\perp BC$.",
+      "t": "$G$ thuộc trung tuyến $AM$ với $AG=\\dfrac23 AM$ nên $G$ là trọng tâm; và $HG=2\\,GO$.",
       "d": 0.25
      }
     ]
@@ -857,37 +642,11 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$OM\\parallel AH$, $AM$ cắt $HO$ tại $G$, theo hệ quả định lí Thalès (hình chữ X): $\\dfrac{GA}{GM}=\\dfrac{AH}{OM}=2$.",
+      "t": "$IH=\\dfrac{AH}{2}=OM$ và $IH\\parallel OM$ nên $IHMO$ là hình bình hành; hai đường chéo $IM$, $HO$ cắt nhau tại trung điểm mỗi đường.",
       "d": 0.25
      },
      {
-      "t": "Vậy $AG=2\\,GM$, $G$ nằm trên trung tuyến $AM$ và $AG=\\dfrac23 AM$ nên $G$ là trọng tâm của tam giác $ABC$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Cũng từ hình chữ X đó: $\\dfrac{GH}{GO}=\\dfrac{AH}{OM}=2$, nên $HG=2\\,GO$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$IH=\\dfrac{AH}{2}=OM$ và $IH\\parallel OM$ (cùng phương $AH$) nên $IHMO$ là hình bình hành.",
-      "d": 0.25
-     },
-     {
-      "t": "Hai đường chéo $IM$ và $HO$ của hình bình hành cắt nhau tại trung điểm mỗi đường.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Lớp 9: $K$ là điểm đối tâm của $A$ trên đường tròn ngoại tiếp, $O$ là tâm, $O$, $G$, $H$ nằm trên đường thẳng Euler, trung điểm $OH$ là tâm đường tròn Euler. Ở lớp 8, tâm $O$ được \"dựng\" bằng hai đường vuông góc và hai trung tuyến tam giác vuông.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Lớp 9: $K$ là điểm đối tâm của $A$, $O$ là tâm ngoại tiếp, $O$, $G$, $H$ thẳng hàng (đường thẳng Euler), trung điểm $OH$ là tâm đường tròn Euler. Ở lớp 8, tâm $O$ \"dựng\" bằng hai đường vuông góc.",
       "d": 0
      }
     ]
@@ -906,33 +665,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-09 · Biến đổi góc → tam giác cân → trung điểm"
   },
-  "de": "Cho hình bình hành $ABCD$ có $AD=2AB$. Gọi $M$, $N$ lần lượt là trung điểm của $AD$, $BC$. Kẻ $CE\\perp AB$ ($E$ thuộc đường thẳng $AB$), $MN$ cắt $CE$ tại $F$.<br>a) Chứng minh $ABNM$ là hình thoi và $\\widehat{BMC}=90^\\circ$.<br>b) Chứng minh $MN\\perp CE$ và $F$ là trung điểm của $CE$.<br>c) Chứng minh $ME=MC$ và $\\widehat{EMN}=\\widehat{NMC}$.<br>d) Chứng minh $\\widehat{EMD}=3\\,\\widehat{AEM}$.<br>e) Cho $\\widehat{BAD}=60^\\circ$. Tính số đo $\\widehat{AEM}$ và $\\widehat{EMD}$.",
+  "de": "Cho hình bình hành $ABCD$ có $AD=2AB$. Gọi $M$, $N$ lần lượt là trung điểm của $AD$, $BC$. Kẻ $CE\\perp AB$ ($E$ thuộc đường thẳng $AB$).<br>a) Chứng minh $\\widehat{BMC}=90^\\circ$.<br>b) Chứng minh $ME=MC$.<br>c) Chứng minh $\\widehat{EMD}=3\\,\\widehat{AEM}$.<br>d) Khi $\\widehat{BAD}=60^\\circ$, tính $\\widehat{AEM}$ và $\\widehat{EMD}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 354\" role=\"img\"><title>Hình HN-09</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,324.4 L370.0,324.4\"/><path d=\"M200.0,324.4 L370.0,30.0\"/><path d=\"M370.0,30.0 L200.0,30.0\"/><path d=\"M200.0,30.0 L30.0,324.4\"/><path d=\"M370.0,30.0 L370.0,324.4\"/><path d=\"M115.0,177.2 L285.0,177.2\"/><path d=\"M115.0,177.2 L370.0,324.4\"/><path d=\"M115.0,177.2 L370.0,30.0\"/><path d=\"M115.0,177.2 L200.0,324.4\"/></g><circle cx=\"30.0\" cy=\"324.4\" r=\"2\"/><text x=\"18.9\" y=\"336.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"200.0\" cy=\"324.4\" r=\"2\"/><text x=\"195.9\" y=\"341.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"30.0\" r=\"2\"/><text x=\"377.9\" y=\"24.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"30.0\" r=\"2\"/><text x=\"196.8\" y=\"22.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"115.0\" cy=\"177.2\" r=\"2\"/><text x=\"102.1\" y=\"180.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"285.0\" cy=\"177.2\" r=\"2\"/><text x=\"296.9\" y=\"177.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"370.0\" cy=\"324.4\" r=\"2\"/><text x=\"379.1\" y=\"338.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"370.0\" cy=\"177.2\" r=\"2\"/><text x=\"382.9\" y=\"180.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text></svg>",
   "tu_khoa": [
-   "hình bình hành",
    "hình thoi",
+   "trung tuyến bằng nửa cạnh",
    "tam giác cân",
    "đường trung bình",
-   "biến đổi góc"
+   "cộng góc"
   ],
   "cho_hoi": {
-   "cho": "Cho hình bình hành ABCD có AD=2AB. Gọi M, N lần lượt là trung điểm của AD, BC. Kẻ CE⊥ AB (E thuộc đường thẳng AB), MN cắt CE tại F.",
-   "hoi": "a) Chứng minh ABNM là hình thoi và ∠BMC=90^. b) Chứng minh MN⊥ CE và F là trung điểm của CE. c) Chứng minh ME=MC và ∠EMN=∠NMC. d) Chứng minh ∠EMD=3\\,∠AEM. e) Cho ∠BAD=60^. Tính số đo ∠AEM và ∠EMD."
+   "cho": "Cho hình bình hành ABCD có AD=2AB. Gọi M, N lần lượt là trung điểm của AD, BC. Kẻ CE⊥ AB (E thuộc đường thẳng AB).",
+   "hoi": "a) Chứng minh ∠BMC=90^. b) Chứng minh ME=MC. c) Chứng minh ∠EMD=3\\,∠AEM. d) Khi ∠BAD=60^, tính ∠AEM và ∠EMD."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$AM=BN$ $\\left(=\\dfrac{AD}{2}\\right)$ và $AM\\parallel BN$ nên $ABNM$ là hình bình hành.",
+      "t": "$ABNM$ là hình bình hành có $AM=AB$ nên là hình thoi, $NM=AB=\\dfrac{BC}{2}$.",
       "d": 0.25
      },
      {
-      "t": "$AM=\\dfrac{AD}{2}=AB$ nên $ABNM$ là hình thoi.",
-      "d": 0.25
-     },
-     {
-      "t": "$NM=AB=\\dfrac{BC}{2}=NB=NC$: tam giác $BMC$ có trung tuyến $MN$ bằng nửa $BC$ nên vuông tại $M$.",
+      "t": "Tam giác $BMC$ có trung tuyến $MN=\\dfrac{BC}{2}$ nên vuông tại $M$.",
       "d": 0.25
      }
     ]
@@ -941,11 +696,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$MN\\parallel AB$ và $CE\\perp AB$ nên $MN\\perp CE$.",
+      "t": "$MN\\parallel AB\\perp CE$ nên $MN\\perp CE$ tại $F$; trong tam giác $CBE$, $NF\\parallel BE$ nên $F$ là trung điểm của $CE$.",
       "d": 0.25
      },
      {
-      "t": "Trong tam giác $CBE$: $N$ là trung điểm của $CB$, $NF\\parallel BE$ nên $F$ là trung điểm của $CE$.",
+      "t": "$MF$ vừa là đường cao vừa là trung tuyến của tam giác $MEC$ nên $ME=MC$.",
       "d": 0.25
      }
     ]
@@ -954,28 +709,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Tam giác $MEC$ có $MF$ vừa là đường cao vừa là trung tuyến nên cân tại $M$: $ME=MC$.",
+      "t": "$\\widehat{EMN}=\\widehat{NMC}$ ($MF$ là phân giác); $\\widehat{EMN}=\\widehat{AEM}$ (so le trong, $MN\\parallel AE$).",
       "d": 0.25
      },
      {
-      "t": "Do đó $MF$ cũng là phân giác: $\\widehat{EMN}=\\widehat{NMC}$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$MN\\parallel AE$ nên $\\widehat{EMN}=\\widehat{AEM}$ (so le trong).",
-      "d": 0.25
-     },
-     {
-      "t": "$MN\\parallel DC$ nên $\\widehat{NMC}=\\widehat{MCD}$ (so le trong); $MD=\\dfrac{AD}{2}=AB=DC$ nên tam giác $DMC$ cân tại $D$, $\\widehat{DMC}=\\widehat{MCD}$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $\\widehat{AEM}=\\widehat{EMN}=\\widehat{NMC}=\\widehat{CMD}$.",
+      "t": "$\\widehat{NMC}=\\widehat{MCD}$ (so le trong, $MN\\parallel DC$); $MD=AB=DC$ nên $\\widehat{DMC}=\\widehat{MCD}$.",
       "d": 0.25
      },
      {
@@ -985,22 +723,18 @@
     ]
    },
    {
-    "nhan": "e)",
+    "nhan": "d)",
     "buoc": [
      {
-      "t": "Đặt $\\widehat{AEM}=x$ thì $\\widehat{EMD}=3x$, nên $\\widehat{AME}=180^\\circ-3x$.",
+      "t": "Đặt $x=\\widehat{AEM}$: tổng ba góc tam giác $AEM$ là $60^\\circ+x+(180^\\circ-3x)=180^\\circ$.",
       "d": 0.25
      },
      {
-      "t": "Tổng ba góc tam giác $AEM$: $60^\\circ+x+(180^\\circ-3x)=180^\\circ$, nên $x=30^\\circ$.",
+      "t": "$x=30^\\circ$, $\\widehat{EMD}=90^\\circ$.",
       "d": 0.25
      },
      {
-      "t": "Vậy $\\widehat{AEM}=30^\\circ$, $\\widehat{EMD}=90^\\circ$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Chuỗi điển hình: song song → vuông góc → trung điểm → tam giác cân → phân giác → cộng góc.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Chuỗi: song song → vuông góc → trung điểm → tam giác cân → phân giác → cộng góc.",
       "d": 0
      }
     ]
@@ -1019,28 +753,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-10 · Biến đổi góc → tam giác cân → trung điểm"
   },
-  "de": "Cho tam giác $ABC$ có $AB=6$ cm, $AC=10$ cm, $BC=12$ cm, phân giác $AD$ ($D\\in BC$). Gọi $M$, $N$ lần lượt là trung điểm của $BC$, $AB$. Kẻ $BK\\perp AD$ ($K\\in AD$), $BK$ cắt $AC$ tại $P$.<br>a) Tính $BD$, $DC$.<br>b) Chứng minh tam giác $ABP$ cân, $K$ là trung điểm của $BP$. Tính $PC$.<br>c) Chứng minh $MK\\parallel AC$, tính $MK$ và chứng minh $N$, $K$, $M$ thẳng hàng.<br>d) Đường thẳng qua $M$ song song với $AD$ cắt đường thẳng $AB$ tại $E$ và cắt $AC$ tại $F$. Chứng minh $AE=AF$.<br>e) Tính $BE$, $CF$, $AE$. Chứng minh $BE=CF=\\dfrac{AB+AC}{2}$.<br>f) Phân giác của góc $B$ cắt $AD$ tại $I$. Tính $\\dfrac{AI}{ID}$ và so sánh với $\\dfrac{AB+AC}{BC}$.",
+  "de": "Cho tam giác $ABC$ ($AB\\lt AC$), phân giác $AD$, $M$ là trung điểm của $BC$. Kẻ $BK\\perp AD$ ($K\\in AD$). Đường thẳng qua $M$ song song với $AD$ cắt đường thẳng $AB$ tại $E$, cắt $AC$ tại $F$.<br>a) Chứng minh $MK\\parallel AC$ và $MK=\\dfrac{AC-AB}{2}$.<br>b) Chứng minh $BE=CF=\\dfrac{AB+AC}{2}$.<br>c) Chứng minh $AE=AF=MK$.<br>d) Phân giác góc $B$ cắt $AD$ tại $I$. Chứng minh $\\dfrac{AI}{ID}=\\dfrac{AB+AC}{BC}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 248\" role=\"img\"><title>Hình HN-10</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M155.9,30.0 L30.0,218.5\"/><path d=\"M30.0,218.5 L370.0,218.5\"/><path d=\"M370.0,218.5 L124.4,77.1\"/><path d=\"M124.4,77.1 L157.5,218.5\"/><path d=\"M30.0,218.5 L271.8,161.9\"/><path d=\"M77.2,147.8 L200.0,218.5\"/><path d=\"M200.0,218.5 L155.9,30.0\"/><path d=\"M200.0,218.5 L150.9,190.2\" stroke-dasharray=\"5 4\"/></g><circle cx=\"124.4\" cy=\"77.1\" r=\"2\"/><text x=\"118.0\" y=\"70.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"218.5\" r=\"2\"/><text x=\"18.0\" y=\"228.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"218.5\" r=\"2\"/><text x=\"382.4\" y=\"227.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"218.5\" r=\"2\"/><text x=\"205.6\" y=\"235.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"157.5\" cy=\"218.5\" r=\"2\"/><text x=\"154.6\" y=\"236.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"150.9\" cy=\"190.2\" r=\"2\"/><text x=\"143.9\" y=\"206.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"271.8\" cy=\"161.9\" r=\"2\"/><text x=\"284.8\" y=\"167.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text><circle cx=\"155.9\" cy=\"30.0\" r=\"2\"/><text x=\"154.4\" y=\"22.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"173.6\" cy=\"105.4\" r=\"2\"/><text x=\"174.1\" y=\"97.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"77.2\" cy=\"147.8\" r=\"2\"/><text x=\"64.3\" y=\"151.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text></svg>",
   "tu_khoa": [
    "phân giác",
-   "tam giác cân",
+   "vuông góc với phân giác",
+   "song song với phân giác",
    "đường trung bình",
    "Thalès"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=6 cm, AC=10 cm, BC=12 cm, phân giác AD (D∈ BC). Gọi M, N lần lượt là trung điểm của BC, AB. Kẻ BK⊥ AD (K∈ AD), BK cắt AC tại P.",
-   "hoi": "a) Tính BD, DC. b) Chứng minh tam giác ABP cân, K là trung điểm của BP. Tính PC. c) Chứng minh MK∥ AC, tính MK và chứng minh N, K, M thẳng hàng. d) Đường thẳng qua M song song với AD cắt đường thẳng AB tại E và cắt AC tại F. Chứng minh AE=AF. e) Tính BE, CF, AE. Chứng minh BE=CF=AB+AC/2. f) Phân giác của góc B cắt AD tại I. Tính AI/ID và so sánh với AB+AC/BC."
+   "cho": "Cho tam giác ABC (AB AC), phân giác AD, M là trung điểm của BC. Kẻ BK⊥ AD (K∈ AD). Đường thẳng qua M song song với AD cắt đường thẳng AB tại E, cắt AC tại F.",
+   "hoi": "a) Chứng minh MK∥ AC và MK=AC-AB/2. b) Chứng minh BE=CF=AB+AC/2. c) Chứng minh AE=AF=MK. d) Phân giác góc B cắt AD tại I. Chứng minh AI/ID=AB+AC/BC."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$AD$ là phân giác nên $\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=\\dfrac35$.",
+      "t": "$BK$ cắt $AC$ tại $P$: tam giác $ABP$ có $AK$ vừa là phân giác vừa là đường cao nên cân tại $A$, $AP=AB$, $K$ là trung điểm của $BP$.",
       "d": 0.25
      },
      {
-      "t": "$BD=\\dfrac{3}{8}\\cdot 12=4{,}5$ cm, $DC=7{,}5$ cm.",
+      "t": "$MK$ là đường trung bình của tam giác $BPC$: $MK\\parallel AC$, $MK=\\dfrac{PC}{2}=\\dfrac{AC-AB}{2}$.",
       "d": 0.25
      }
     ]
@@ -1049,15 +784,15 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Tam giác $ABP$ có $AK$ vừa là phân giác vừa là đường cao nên cân tại $A$.",
+      "t": "$\\widehat{AEF}=\\widehat{BAD}$ (đồng vị), $\\widehat{AFE}=\\widehat{CFM}=\\widehat{CAD}$ nên tam giác $AEF$ cân: $AE=AF$.",
       "d": 0.25
      },
      {
-      "t": "Suy ra $AP=AB=6$ cm và $K$ là trung điểm của $BP$.",
+      "t": "Thalès trong tam giác $BAD$, $CAD$: $BE=AB\\cdot\\dfrac{BM}{BD}$, $CF=AC\\cdot\\dfrac{CM}{CD}$; mà $\\dfrac{AB}{BD}=\\dfrac{AC}{CD}$, $BM=CM$ nên $BE=CF$.",
       "d": 0.25
      },
      {
-      "t": "$PC=AC-AP=4$ cm.",
+      "t": "$BE+CF=(AB+AE)+(AC-AF)=AB+AC$, nên $BE=CF=\\dfrac{AB+AC}{2}$.",
       "d": 0.25
      }
     ]
@@ -1066,15 +801,7 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$MK$ là đường trung bình của tam giác $BPC$ nên $MK\\parallel PC$ (tức $MK\\parallel AC$) và $MK=\\dfrac{PC}{2}=2$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$NM$ là đường trung bình của tam giác $ABC$ nên $NM\\parallel AC$.",
-      "d": 0.25
-     },
-     {
-      "t": "Qua $M$ chỉ có một đường thẳng song song với $AC$ nên $N$, $K$, $M$ thẳng hàng.",
+      "t": "$AE=BE-AB=\\dfrac{AC-AB}{2}=MK$, và $AF=AE$.",
       "d": 0.25
      }
     ]
@@ -1083,53 +810,15 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$ME\\parallel AD$ nên $\\widehat{AEF}=\\widehat{BAD}$ (đồng vị).",
+      "t": "$BI$ là phân giác của tam giác $ABD$: $\\dfrac{AI}{ID}=\\dfrac{AB}{BD}$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{AFE}=\\widehat{CFM}$ (đối đỉnh) $=\\widehat{CAD}$ (đồng vị).",
+      "t": "$BD=\\dfrac{AB}{AB+AC}\\cdot BC$ nên $\\dfrac{AI}{ID}=\\dfrac{AB+AC}{BC}$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{BAD}=\\widehat{CAD}$ nên $\\widehat{AEF}=\\widehat{AFE}$, tam giác $AEF$ cân tại $A$: $AE=AF$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Tam giác $BAD$ có $ME\\parallel AD$: $\\dfrac{BE}{BA}=\\dfrac{BM}{BD}$, nên $BE=\\dfrac{6\\cdot 6}{4{,}5}=8$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "Tam giác $CAD$ có $MF\\parallel AD$: $\\dfrac{CF}{CA}=\\dfrac{CM}{CD}$, nên $CF=\\dfrac{10\\cdot 6}{7{,}5}=8$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$AE=BE-AB=2$ cm $=AF$.",
-      "d": 0.25
-     },
-     {
-      "t": "Tổng quát: $BE+CF=(AB+AE)+(AC-AF)=AB+AC$ và $BE=CF$ nên $BE=CF=\\dfrac{AB+AC}{2}$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$BI$ là phân giác của tam giác $ABD$ nên $\\dfrac{AI}{ID}=\\dfrac{BA}{BD}=\\dfrac{6}{4{,}5}=\\dfrac43$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{AB+AC}{BC}=\\dfrac{16}{12}=\\dfrac43$: hai tỉ số bằng nhau (xem bài HN-17).",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Hai kĩ thuật cùng xuất phát từ phân giác: đường vuông góc với phân giác tạo tam giác cân (câu b), đường song song với phân giác tạo tam giác cân (câu d).",
+      "t": "💡 <i>Ý tưởng của bài:</i> Vuông góc với phân giác hay song song với phân giác đều sinh tam giác cân; hai tam giác cân cho ba đoạn bằng nhau $AE=AF=MK$.",
       "d": 0
      }
     ]
@@ -1148,32 +837,33 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-11 · Biến đổi góc → tam giác cân → trung điểm"
   },
-  "de": "Cho tam giác $ABC$ có $AB=8$ cm, $AC=12$ cm, $BC=14$ cm. Trên cạnh $AB$ lấy $D$, trên cạnh $AC$ lấy $E$ sao cho $BD=CE=3$ cm. Gọi $M$, $N$, $I$ lần lượt là trung điểm của $BC$, $DE$, $BE$. Đường thẳng $MN$ cắt các đường thẳng $AB$, $AC$ lần lượt tại $P$, $Q$.<br>a) Chứng minh $IM=IN$.<br>b) Chứng minh tam giác $APQ$ cân.<br>c) Chứng minh $MN$ song song với phân giác của góc $BAC$.<br>d) Gọi $AK$ là phân giác của tam giác $ABC$ ($K\\in BC$). Tính $BK$, $AP$, $AQ$.<br>e) Chứng minh $AP=\\dfrac{AC-AB}{2}$ (không phụ thuộc độ dài $BD=CE$).",
+  "de": "Cho tam giác $ABC$ ($AB\\lt AC$). Trên cạnh $AB$ lấy $D$, trên cạnh $AC$ lấy $E$ sao cho $BD=CE$. Gọi $M$, $N$ lần lượt là trung điểm của $BC$, $DE$. Đường thẳng $MN$ cắt các đường thẳng $AB$, $AC$ lần lượt tại $P$, $Q$.<br>a) Chứng minh tam giác $APQ$ cân.<br>b) Chứng minh $MN$ song song với phân giác của góc $BAC$.<br>c) Chứng minh $AP=AQ=\\dfrac{AC-AB}{2}$; từ đó đường thẳng $MN$ không phụ thuộc vị trí của $D$, $E$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 268\" role=\"img\"><title>Hình HN-11</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M155.8,30.0 L30.0,237.8\"/><path d=\"M30.0,237.8 L370.0,237.8\"/><path d=\"M370.0,237.8 L130.6,71.6\"/><path d=\"M67.7,175.4 L310.2,196.2\"/><path d=\"M30.0,237.8 L310.2,196.2\"/><path d=\"M155.8,30.0 L200.0,237.8\"/><path d=\"M170.1,217.0 L200.0,237.8\"/><path d=\"M170.1,217.0 L188.9,185.8\"/></g><circle cx=\"130.6\" cy=\"71.6\" r=\"2\"/><text x=\"124.8\" y=\"64.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"237.8\" r=\"2\"/><text x=\"18.2\" y=\"248.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"237.8\" r=\"2\"/><text x=\"382.2\" y=\"247.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"67.7\" cy=\"175.4\" r=\"2\"/><text x=\"54.8\" y=\"181.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"310.2\" cy=\"196.2\" r=\"2\"/><text x=\"322.9\" y=\"203.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"200.0\" cy=\"237.8\" r=\"2\"/><text x=\"203.7\" y=\"255.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"188.9\" cy=\"185.8\" r=\"2\"/><text x=\"195.3\" y=\"202.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"170.1\" cy=\"217.0\" r=\"2\"/><text x=\"167.6\" y=\"234.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"155.8\" cy=\"30.0\" r=\"2\"/><text x=\"153.6\" y=\"22.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text><circle cx=\"170.5\" cy=\"99.3\" r=\"2\"/><text x=\"168.9\" y=\"91.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">Q</text></svg>",
   "tu_khoa": [
    "đường trung bình",
    "tam giác cân",
    "phân giác",
-   "Thalès"
+   "Thalès",
+   "điểm trùng nhau"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=8 cm, AC=12 cm, BC=14 cm. Trên cạnh AB lấy D, trên cạnh AC lấy E sao cho BD=CE=3 cm. Gọi M, N, I lần lượt là trung điểm của BC, DE, BE. Đường thẳng MN cắt các đường thẳng AB, AC lần lượt tại P, Q.",
-   "hoi": "a) Chứng minh IM=IN. b) Chứng minh tam giác APQ cân. c) Chứng minh MN song song với phân giác của góc BAC. d) Gọi AK là phân giác của tam giác ABC (K∈ BC). Tính BK, AP, AQ. e) Chứng minh AP=AC-AB/2 (không phụ thuộc độ dài BD=CE)."
+   "cho": "Cho tam giác ABC (AB AC). Trên cạnh AB lấy D, trên cạnh AC lấy E sao cho BD=CE. Gọi M, N lần lượt là trung điểm của BC, DE. Đường thẳng MN cắt các đường thẳng AB, AC lần lượt tại P, Q.",
+   "hoi": "a) Chứng minh tam giác APQ cân. b) Chứng minh MN song song với phân giác của góc BAC. c) Chứng minh AP=AQ=AC-AB/2; từ đó đường thẳng MN không phụ thuộc vị trí của D, E."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$IM$ là đường trung bình của tam giác $BEC$ nên $IM\\parallel CE$ và $IM=\\dfrac{CE}{2}$.",
+      "t": "Gọi $I$ là trung điểm của $BE$: $IM\\parallel CE$, $IM=\\dfrac{CE}{2}$; $IN\\parallel BD$, $IN=\\dfrac{BD}{2}$ (đường trung bình); $BD=CE$ nên $IM=IN$.",
       "d": 0.25
      },
      {
-      "t": "$IN$ là đường trung bình của tam giác $EDB$ nên $IN\\parallel BD$ và $IN=\\dfrac{BD}{2}$.",
+      "t": "$\\widehat{APQ}=\\widehat{INM}$ (đồng vị, $IN\\parallel AP$), $\\widehat{AQP}=\\widehat{IMN}$ (đồng vị, $IM\\parallel AQ$), mà $\\widehat{INM}=\\widehat{IMN}$.",
       "d": 0.25
      },
      {
-      "t": "$BD=CE$ nên $IM=IN$.",
+      "t": "Vậy tam giác $APQ$ cân tại $A$.",
       "d": 0.25
      }
     ]
@@ -1182,15 +872,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Tam giác $IMN$ cân tại $I$ nên $\\widehat{INM}=\\widehat{IMN}$.",
+      "t": "$P$ thuộc tia đối của tia $AB$; phân giác $Ax$ của góc $PAQ$ vuông góc với $PQ$.",
       "d": 0.25
      },
      {
-      "t": "$IN\\parallel AP$ nên $\\widehat{INM}=\\widehat{APQ}$ (đồng vị); $IM\\parallel AQ$ nên $\\widehat{IMN}=\\widehat{AQP}$ (đồng vị).",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $\\widehat{APQ}=\\widehat{AQP}$: tam giác $APQ$ cân tại $A$.",
+      "t": "$Ax$ vuông góc với phân giác $AK$ của góc $BAC$ (hai góc kề bù) nên $PQ\\parallel AK$.",
       "d": 0.25
      }
     ]
@@ -1199,53 +885,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$P$ nằm trên tia đối của tia $AB$, $Q$ nằm trên cạnh $AC$; phân giác $Ax$ của góc $PAQ$ vuông góc với $PQ$ (tam giác cân).",
+      "t": "Đường thẳng qua $M$ song song với $AK$ là duy nhất nên $P$ chính là điểm $E$ của bài HN-10: $BP=\\dfrac{AB+AC}{2}$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{PAQ}$ và $\\widehat{BAC}$ kề bù nên $Ax$ vuông góc với phân giác $AK$ của góc $BAC$.",
+      "t": "$AP=BP-AB=\\dfrac{AC-AB}{2}$, $AQ=AP$; không phụ thuộc $D$, $E$.",
       "d": 0.25
      },
      {
-      "t": "Vậy $PQ\\parallel AK$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{BK}{KC}=\\dfrac{AB}{AC}=\\dfrac{2}{3}$ nên $BK=\\dfrac25\\cdot 14=5{,}6$ cm; $BM=7$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "Tam giác $BAK$ có $MP\\parallel AK$: $\\dfrac{BP}{BA}=\\dfrac{BM}{BK}$, nên $BP=\\dfrac{8\\cdot 7}{5{,}6}=10$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$AP=BP-AB=2$ cm; $AQ=AP=2$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$BK=\\dfrac{AB}{AB+AC}\\cdot BC$ và $BM=\\dfrac{BC}{2}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$BP=AB\\cdot\\dfrac{BM}{BK}=AB\\cdot\\dfrac{BC}{2}\\cdot\\dfrac{AB+AC}{AB\\cdot BC}=\\dfrac{AB+AC}{2}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$AP=BP-AB=\\dfrac{AC-AB}{2}$: không phụ thuộc vị trí của $D$, $E$ (đường thẳng $MN$ luôn là đường thẳng qua $M$ song song với $AK$, như ở bài HN-10).",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Kĩ thuật then chốt: lấy trung điểm $I$ của \"đường chéo\" $BE$ để biến hai đoạn bằng nhau ở hai cạnh thành hai đường trung bình bằng nhau.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Lấy trung điểm $I$ của \"đường chéo\" $BE$ biến hai đoạn bằng nhau thành hai đường trung bình bằng nhau; câu c nối sang HN-10 bằng kĩ thuật \"điểm trùng nhau\".",
       "d": 0
      }
     ]
@@ -1264,32 +912,25 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-12 · Biến đổi góc → tam giác cân → trung điểm"
   },
-  "de": "Cho tam giác $ABC$ có $AB=6$ cm, $AC=10$ cm, $BC=12$ cm, $M$ là trung điểm của $BC$. Gọi $d$ là đường phân giác góc ngoài tại đỉnh $A$. Kẻ $BD\\perp d$, $CE\\perp d$ ($D$, $E\\in d$). Đường thẳng $BD$ cắt đường thẳng $AC$ tại $P$, đường thẳng $CE$ cắt đường thẳng $AB$ tại $Q$.<br>a) Chứng minh tam giác $ABP$ cân và $D$ là trung điểm của $BP$. Tính $PC$.<br>b) Chứng minh $MD\\parallel AC$ và tính $MD$.<br>c) Chứng minh $ME=MD$.<br>d) Gọi $N$ là trung điểm của $DE$. Chứng minh $MN\\perp DE$.<br>e) Chứng minh $\\widehat{DME}=\\widehat{BAC}$.",
-  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 386\" role=\"img\"><title>Hình HN-12</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M157.5,233.9 L75.8,356.2\"/><path d=\"M75.8,356.2 L370.0,356.2\"/><path d=\"M370.0,356.2 L157.5,233.9\"/><path d=\"M52.9,258.3 L331.9,193.1\"/><path d=\"M75.8,356.2 L30.0,160.5\"/><path d=\"M370.0,356.2 L293.7,30.0\"/><path d=\"M157.5,233.9 L30.0,160.5\"/><path d=\"M157.5,233.9 L293.7,30.0\"/><path d=\"M222.9,356.2 L52.9,258.3\"/><path d=\"M222.9,356.2 L331.9,193.1\"/><path d=\"M222.9,356.2 L192.4,225.7\"/></g><circle cx=\"157.5\" cy=\"233.9\" r=\"2\"/><text x=\"144.8\" y=\"236.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"75.8\" cy=\"356.2\" r=\"2\"/><text x=\"66.5\" y=\"370.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"356.2\" r=\"2\"/><text x=\"380.9\" y=\"368.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"222.9\" cy=\"356.2\" r=\"2\"/><text x=\"226.3\" y=\"373.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"52.9\" cy=\"258.3\" r=\"2\"/><text x=\"40.0\" y=\"264.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"331.9\" cy=\"193.1\" r=\"2\"/><text x=\"344.2\" y=\"193.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"30.0\" cy=\"160.5\" r=\"2\"/><text x=\"18.4\" y=\"159.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">P</text><circle cx=\"293.7\" cy=\"30.0\" r=\"2\"/><text x=\"299.4\" y=\"23.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">Q</text><circle cx=\"192.4\" cy=\"225.7\" r=\"2\"/><text x=\"192.8\" y=\"217.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text></svg>",
+  "de": "Cho tam giác $ABC$ ($AB\\lt AC$), $M$ là trung điểm của $BC$. Gọi $AD$, $At$ lần lượt là phân giác trong và phân giác ngoài tại đỉnh $A$. Kẻ $BK\\perp AD$ ($K\\in AD$), $BL\\perp At$ ($L\\in At$).<br>a) Chứng minh $AKBL$ là hình chữ nhật.<br>b) Chứng minh bốn điểm $K$, $L$, $M$ và trung điểm $N$ của $AB$ thẳng hàng.<br>c) Chứng minh $ML-MK=AB$ và $ML+MK=AC$.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 191\" role=\"img\"><title>Hình HN-12</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M142.2,30.0 L54.5,161.2\"/><path d=\"M54.5,161.2 L370.0,161.2\"/><path d=\"M370.0,161.2 L142.2,30.0\"/><path d=\"M142.2,30.0 L172.8,161.2\"/><path d=\"M54.5,161.2 L166.7,134.9\"/><path d=\"M54.5,161.2 L30.0,56.2\"/><path d=\"M142.2,30.0 L30.0,56.2\"/><path d=\"M30.0,56.2 L212.3,161.2\"/></g><circle cx=\"142.2\" cy=\"30.0\" r=\"2\"/><text x=\"140.2\" y=\"22.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"54.5\" cy=\"161.2\" r=\"2\"/><text x=\"42.5\" y=\"171.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"161.2\" r=\"2\"/><text x=\"382.8\" y=\"168.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"212.3\" cy=\"161.2\" r=\"2\"/><text x=\"222.8\" y=\"173.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"172.8\" cy=\"161.2\" r=\"2\"/><text x=\"177.8\" y=\"178.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"166.7\" cy=\"134.9\" r=\"2\"/><text x=\"174.4\" y=\"150.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"30.0\" cy=\"56.2\" r=\"2\"/><text x=\"18.4\" y=\"55.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">L</text><circle cx=\"98.4\" cy=\"95.6\" r=\"2\"/><text x=\"86.4\" y=\"95.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text></svg>",
   "tu_khoa": [
+   "phân giác trong",
    "phân giác ngoài",
+   "hình chữ nhật",
    "tam giác cân",
-   "đường trung bình",
-   "trung trực"
+   "đường trung bình"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=6 cm, AC=10 cm, BC=12 cm, M là trung điểm của BC. Gọi d là đường phân giác góc ngoài tại đỉnh A. Kẻ BD⊥ d, CE⊥ d (D, E∈ d). Đường thẳng BD cắt đường thẳng AC tại P, đường thẳng CE cắt đường thẳng AB tại Q.",
-   "hoi": "a) Chứng minh tam giác ABP cân và D là trung điểm của BP. Tính PC. b) Chứng minh MD∥ AC và tính MD. c) Chứng minh ME=MD. d) Gọi N là trung điểm của DE. Chứng minh MN⊥ DE. e) Chứng minh ∠DME=∠BAC."
+   "cho": "Cho tam giác ABC (AB AC), M là trung điểm của BC. Gọi AD, At lần lượt là phân giác trong và phân giác ngoài tại đỉnh A. Kẻ BK⊥ AD (K∈ AD), BL⊥ At (L∈ At).",
+   "hoi": "a) Chứng minh AKBL là hình chữ nhật. b) Chứng minh bốn điểm K, L, M và trung điểm N của AB thẳng hàng. c) Chứng minh ML-MK=AB và ML+MK=AC."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$P$ nằm trên tia đối của tia $AC$; $d$ là phân giác của góc $BAP$ (góc ngoài tại $A$) và $d\\perp BP$.",
-      "d": 0.25
-     },
-     {
-      "t": "Tam giác $ABP$ có đường phân giác đồng thời là đường cao nên cân tại $A$: $AP=AB=6$ cm, $D$ là trung điểm của $BP$.",
-      "d": 0.25
-     },
-     {
-      "t": "$PC=PA+AC=16$ cm.",
+      "t": "$AD\\perp At$ (phân giác hai góc kề bù), $BK\\perp AD$, $BL\\perp At$: tứ giác $AKBL$ có ba góc vuông nên là hình chữ nhật.",
       "d": 0.25
      }
     ]
@@ -1298,7 +939,15 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$MD$ là đường trung bình của tam giác $BPC$ nên $MD\\parallel PC$ (tức $MD\\parallel AC$) và $MD=\\dfrac{PC}{2}=8$ cm.",
+      "t": "Như bài HN-10: $BK$ cắt $AC$ tại $P$, $K$ là trung điểm của $BP$, $MK\\parallel AC$.",
+      "d": 0.25
+     },
+     {
+      "t": "$BL$ cắt đường thẳng $AC$ tại $R$ (trên tia đối của tia $AC$): tam giác $ABR$ cân tại $A$, $L$ là trung điểm của $BR$, nên $ML\\parallel RC$, tức $ML\\parallel AC$.",
+      "d": 0.25
+     },
+     {
+      "t": "$NM\\parallel AC$ (đường trung bình). Qua $M$ chỉ có một đường song song với $AC$ nên $N$, $K$, $L$, $M$ thẳng hàng.",
       "d": 0.25
      }
     ]
@@ -1307,45 +956,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Tương tự, $Q$ nằm trên tia đối của tia $AB$, tam giác $ACQ$ cân tại $A$: $AQ=AC=10$ cm và $E$ là trung điểm của $CQ$.",
+      "t": "$MK=\\dfrac{PC}{2}=\\dfrac{AC-AB}{2}$; $ML=\\dfrac{RC}{2}=\\dfrac{AB+AC}{2}$.",
       "d": 0.25
      },
      {
-      "t": "$ME$ là đường trung bình của tam giác $CQB$ nên $ME\\parallel AB$ và $ME=\\dfrac{QB}{2}=\\dfrac{10+6}{2}=8$ cm.",
+      "t": "Suy ra $ML-MK=AB$ và $ML+MK=AC$.",
       "d": 0.25
      },
      {
-      "t": "Vậy $MD=ME\\left(=\\dfrac{AB+AC}{2}\\right)$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "Tam giác $MDE$ cân tại $M$, $MN$ là trung tuyến nên đồng thời là đường cao: $MN\\perp DE$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$ME\\parallel AB$ nên $ME$ đi qua trung điểm $T$ của $AC$ (đường trung bình), $T$ nằm giữa $M$ và $E$.",
-      "d": 0.25
-     },
-     {
-      "t": "$MD\\parallel TA$ nên $\\widehat{DME}=\\widehat{ATE}$ (đồng vị); $TE\\parallel AB$ nên $\\widehat{ATE}=\\widehat{TAB}=\\widehat{BAC}$ (so le trong).",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $\\widehat{DME}=\\widehat{BAC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> So sánh với HN-10: phân giác trong cho $MK=\\dfrac{AC-AB}{2}$, phân giác ngoài cho $MD=\\dfrac{AB+AC}{2}$.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai đường vuông góc với hai phân giác cho hai tam giác cân; hai chân đường vuông góc rơi đúng trên đường trung bình — đường chéo $KL$ của hình chữ nhật bằng $AB$.",
       "d": 0
      }
     ]
@@ -1364,29 +983,34 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-13 · Biến đổi góc → tam giác cân → trung điểm"
   },
-  "de": "Cho hình vuông $ABCD$, $M$ là trung điểm của $BC$. Lấy $N$ trên cạnh $CD$ sao cho $AM$ là tia phân giác của góc $BAN$. Tia $AM$ cắt đường thẳng $DC$ tại $K$.<br>a) Chứng minh $MA=MK$ và $CK=AB$.<br>b) Chứng minh tam giác $NAK$ cân tại $N$.<br>c) Chứng minh $AN=AB+CN$ và $MN\\perp AM$.<br>d) Cho cạnh hình vuông bằng $4$ cm và $CN=1$ cm. $AM$, $AN$ cắt $BD$ lần lượt tại $E$, $F$. Tính $\\dfrac{BE}{BD}$, $\\dfrac{DF}{DB}$ và $\\dfrac{EF}{BD}$.<br>e) Với số liệu câu d, tính diện tích tam giác $AEF$ và diện tích tam giác $AMN$.",
+  "de": "Cho hình vuông $ABCD$, $M$ là trung điểm của $BC$. Lấy $N$ trên cạnh $CD$ sao cho $AM$ là tia phân giác của góc $BAN$.<br>a) Chứng minh $AN=AB+CN$ và $AM\\perp MN$.<br>b) Chứng minh $S_{AMN}=S_{ABM}+S_{MCN}$.<br>c) $AM$, $AN$ cắt $BD$ lần lượt tại $E$, $F$. Biết $CN=\\dfrac14 CD$ (điều này thực ra suy ra được từ giả thiết), chứng minh $\\dfrac{EF}{BD}=\\dfrac{5}{21}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-13</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,30.0 L370.0,30.0\"/><path d=\"M370.0,30.0 L370.0,370.0\"/><path d=\"M370.0,370.0 L30.0,370.0\"/><path d=\"M30.0,370.0 L30.0,30.0\"/><path d=\"M30.0,30.0 L370.0,200.0\"/><path d=\"M370.0,200.0 L285.0,370.0\"/><path d=\"M30.0,30.0 L285.0,370.0\"/><path d=\"M370.0,200.0 L234.0,302.0\"/><path d=\"M370.0,30.0 L30.0,370.0\"/></g><circle cx=\"30.0\" cy=\"30.0\" r=\"2\"/><text x=\"20.6\" y=\"26.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"370.0\" cy=\"30.0\" r=\"2\"/><text x=\"377.3\" y=\"24.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"370.0\" r=\"2\"/><text x=\"378.9\" y=\"384.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"30.0\" cy=\"370.0\" r=\"2\"/><text x=\"19.3\" y=\"382.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"370.0\" cy=\"200.0\" r=\"2\"/><text x=\"382.8\" y=\"202.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"285.0\" cy=\"370.0\" r=\"2\"/><text x=\"289.2\" y=\"387.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"256.7\" cy=\"143.3\" r=\"2\"/><text x=\"259.8\" y=\"135.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"175.7\" cy=\"224.3\" r=\"2\"/><text x=\"162.7\" y=\"228.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"234.0\" cy=\"302.0\" r=\"2\"/><text x=\"233.7\" y=\"320.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">H</text></svg>",
   "tu_khoa": [
    "hình vuông",
    "tam giác bằng nhau",
    "tam giác cân",
    "phân giác",
-   "Thalès chữ X"
+   "tỉ số diện tích",
+   "hình chữ X"
   ],
   "cho_hoi": {
-   "cho": "Cho hình vuông ABCD, M là trung điểm của BC. Lấy N trên cạnh CD sao cho AM là tia phân giác của góc BAN. Tia AM cắt đường thẳng DC tại K.",
-   "hoi": "a) Chứng minh MA=MK và CK=AB. b) Chứng minh tam giác NAK cân tại N. c) Chứng minh AN=AB+CN và MN⊥ AM. d) Cho cạnh hình vuông bằng 4 cm và CN=1 cm. AM, AN cắt BD lần lượt tại E, F. Tính BE/BD, DF/DB và EF/BD. e) Với số liệu câu d, tính diện tích tam giác AEF và diện tích tam giác AMN."
+   "cho": "Cho hình vuông ABCD, M là trung điểm của BC. Lấy N trên cạnh CD sao cho AM là tia phân giác của góc BAN.",
+   "hoi": "a) Chứng minh AN=AB+CN và AM⊥ MN. b) Chứng minh S_AMN=S_ABM+S_MCN. c) AM, AN cắt BD lần lượt tại E, F. Biết CN=14 CD (điều này thực ra suy ra được từ giả thiết), chứng minh EF/BD=5/21."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Hai tam giác $ABM$ và $KCM$ có $\\widehat{ABM}=\\widehat{KCM}=90^\\circ$, $MB=MC$, $\\widehat{AMB}=\\widehat{KMC}$ (đối đỉnh) nên bằng nhau (g.c.g).",
+      "t": "Tia $AM$ cắt đường thẳng $DC$ tại $K$: $\\triangle ABM=\\triangle KCM$ (g.c.g) nên $MA=MK$, $CK=AB$.",
       "d": 0.25
      },
      {
-      "t": "Suy ra $MA=MK$ và $CK=AB$.",
+      "t": "$\\widehat{NKA}=\\widehat{BAK}=\\widehat{NAK}$ nên tam giác $NAK$ cân tại $N$: $AN=NK=CN+AB$.",
+      "d": 0.25
+     },
+     {
+      "t": "$NM$ là trung tuyến của tam giác cân $NAK$ nên $NM\\perp AK$.",
       "d": 0.25
      }
     ]
@@ -1395,11 +1019,15 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$AB\\parallel DK$ nên $\\widehat{BAK}=\\widehat{AKN}$ (so le trong).",
+      "t": "Kẻ $MH\\perp AN$: hai tam giác vuông $ABM$, $AHM$ có cạnh huyền $AM$ chung, $\\widehat{BAM}=\\widehat{HAM}$ nên bằng nhau; $MH=MB=MC$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{BAK}=\\widehat{KAN}$ (giả thiết) nên $\\widehat{NAK}=\\widehat{NKA}$: tam giác $NAK$ cân tại $N$.",
+      "t": "Hai tam giác vuông $MHN$, $MCN$ có cạnh huyền chung, $MH=MC$ nên bằng nhau.",
+      "d": 0.25
+     },
+     {
+      "t": "$S_{AMN}=S_{AHM}+S_{HMN}=S_{ABM}+S_{MCN}$.",
       "d": 0.25
      }
     ]
@@ -1408,45 +1036,19 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$AN=NK=NC+CK=CN+AB$.",
+      "t": "$AD\\parallel BM$ (hình chữ X): $\\dfrac{BE}{ED}=\\dfrac{BM}{AD}=\\dfrac12$, nên $BE=\\dfrac13 BD$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $NAK$ cân tại $N$, $NM$ là trung tuyến ($MA=MK$) nên cũng là đường cao: $MN\\perp AM$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$AD\\parallel BM$, theo hệ quả định lí Thalès (hình chữ X): $\\dfrac{BE}{ED}=\\dfrac{BM}{AD}=\\dfrac12$, nên $\\dfrac{BE}{BD}=\\dfrac13$.",
+      "t": "$AB\\parallel DN$, $DN=\\dfrac34 AB$: $\\dfrac{DF}{FB}=\\dfrac34$, nên $DF=\\dfrac37 BD$.",
       "d": 0.25
      },
      {
-      "t": "$DN=3$ cm, $AB\\parallel DN$: $\\dfrac{DF}{FB}=\\dfrac{DN}{AB}=\\dfrac34$, nên $\\dfrac{DF}{DB}=\\dfrac37$.",
+      "t": "$EF=BD-\\dfrac13 BD-\\dfrac37 BD=\\dfrac{5}{21}BD$.",
       "d": 0.25
      },
      {
-      "t": "$\\dfrac{EF}{BD}=1-\\dfrac13-\\dfrac37=\\dfrac{5}{21}$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Tam giác $AEF$ và $ABD$ chung đường cao kẻ từ $A$, $S_{ABD}=8$ cm$^2$, nên $S_{AEF}=\\dfrac{5}{21}\\cdot 8=\\dfrac{40}{21}$ (cm$^2$).",
-      "d": 0.25
-     },
-     {
-      "t": "$S_{AMN}=S_{ABCD}-S_{ABM}-S_{MCN}-S_{ADN}=16-4-1-6=5$ (cm$^2$).",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Kéo dài $AM$ để \"lật\" tam giác $ABM$ sang phía $C$: tia phân giác cộng với cặp song song sinh ra tam giác cân, trung tuyến của tam giác cân cho đường vuông góc.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Kéo dài $AM$ để \"lật\" tam giác $ABM$: tia phân giác cộng cặp song song sinh tam giác cân. Câu b: tam giác $AMN$ \"ghép\" đúng từ hai góc vuông bị cắt.",
       "d": 0
      }
     ]
@@ -1465,29 +1067,34 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-14 · Phân giác kết hợp Thalès"
   },
-  "de": "Cho tam giác $ABC$ có $AB=6$ cm, $AC=9$ cm, $BC=10$ cm. Phân giác trong $AD$ và phân giác ngoài $AE$ của góc $A$ ($D$, $E$ thuộc đường thẳng $BC$).<br>a) Tính $BD$, $DC$.<br>b) Qua $C$ kẻ đường thẳng song song với $AE$, cắt đường thẳng $AB$ tại $F$. Chứng minh $AF=AC$. Tính $EB$, $EC$.<br>c) Gọi $I$ là trung điểm của $DE$. Chứng minh $IA=ID$.<br>d) Chứng minh $ID^2=IB\\cdot IC$.<br>e) Chứng minh $\\widehat{IAB}=\\widehat{ACB}$.",
+  "de": "Cho tam giác $ABC$ ($AB\\lt AC$). Phân giác trong $AD$ và phân giác ngoài $AE$ của góc $A$ ($D$, $E$ thuộc đường thẳng $BC$). Gọi $I$ là trung điểm của $DE$.<br>a) Chứng minh $\\dfrac{EB}{EC}=\\dfrac{AB}{AC}$.<br>b) Chứng minh $IA=ID$ và $\\widehat{IAB}=\\widehat{ACB}$.<br>c) Chứng minh $IA^2=IB\\cdot IC$.<br>d) Cho $AB=6$ cm, $AC=9$ cm, $BC=10$ cm. Tính $EB$ và $IA$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 151\" role=\"img\"><title>Hình HN-14</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M287.8,30.0 L256.7,90.4\"/><path d=\"M256.7,90.4 L370.0,90.4\"/><path d=\"M370.0,90.4 L287.8,30.0\"/><path d=\"M287.8,30.0 L302.0,90.4\"/><path d=\"M287.8,30.0 L30.0,90.4\"/><path d=\"M30.0,90.4 L256.7,90.4\"/><path d=\"M287.8,30.0 L241.1,120.7\"/><path d=\"M370.0,90.4 L241.1,120.7\"/><path d=\"M287.8,30.0 L166.0,90.4\"/></g><circle cx=\"287.8\" cy=\"30.0\" r=\"2\"/><text x=\"296.6\" y=\"25.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"256.7\" cy=\"90.4\" r=\"2\"/><text x=\"269.4\" y=\"98.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"90.4\" r=\"2\"/><text x=\"383.0\" y=\"95.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"302.0\" cy=\"90.4\" r=\"2\"/><text x=\"315.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"30.0\" cy=\"90.4\" r=\"2\"/><text x=\"17.0\" y=\"95.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"241.1\" cy=\"120.7\" r=\"2\"/><text x=\"242.9\" y=\"138.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"166.0\" cy=\"90.4\" r=\"2\"/><text x=\"153.0\" y=\"96.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text></svg>",
   "tu_khoa": [
    "phân giác ngoài",
-   "Thalès chữ X",
-   "tam giác cân",
+   "kẻ song song phụ",
+   "hình chữ X",
    "tạo tích",
-   "trung tuyến tam giác vuông"
+   "trung tuyến tam giác vuông",
+   "biến đổi góc"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=6 cm, AC=9 cm, BC=10 cm. Phân giác trong AD và phân giác ngoài AE của góc A (D, E thuộc đường thẳng BC).",
-   "hoi": "a) Tính BD, DC. b) Qua C kẻ đường thẳng song song với AE, cắt đường thẳng AB tại F. Chứng minh AF=AC. Tính EB, EC. c) Gọi I là trung điểm của DE. Chứng minh IA=ID. d) Chứng minh ID²=IB· IC. e) Chứng minh ∠IAB=∠ACB."
+   "cho": "Cho tam giác ABC (AB AC). Phân giác trong AD và phân giác ngoài AE của góc A (D, E thuộc đường thẳng BC). Gọi I là trung điểm của DE.",
+   "hoi": "a) Chứng minh EB/EC=AB/AC. b) Chứng minh IA=ID và ∠IAB=∠ACB. c) Chứng minh IA²=IB· IC. d) Cho AB=6 cm, AC=9 cm, BC=10 cm. Tính EB và IA."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=\\dfrac23$.",
+      "t": "Gọi $Am$ là tia đối của tia $AE$, $At$ là tia đối của tia $AB$. Qua $C$ kẻ đường thẳng song song với $AE$ cắt đường thẳng $AB$ tại $F$: $\\widehat{ACF}=\\widehat{CAm}$ (so le trong), $\\widehat{AFC}=\\widehat{mAt}$ (đồng vị), mà $\\widehat{CAm}=\\widehat{mAt}$.",
       "d": 0.25
      },
      {
-      "t": "$BD=\\dfrac25\\cdot 10=4$ cm, $DC=6$ cm.",
+      "t": "Tam giác $ACF$ cân tại $A$: $AF=AC$.",
+      "d": 0.25
+     },
+     {
+      "t": "$AE\\parallel FC$, $AF$ cắt $EC$ tại $B$ (hình chữ X): $\\dfrac{BE}{BC}=\\dfrac{BA}{BF}$, suy ra $\\dfrac{EB}{EC}=\\dfrac{BA}{BA+BF}=\\dfrac{AB}{AF}=\\dfrac{AB}{AC}$.",
       "d": 0.25
      }
     ]
@@ -1496,19 +1103,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Gọi $Am$ là tia đối của tia $AE$; $Am$ là phân giác của góc ngoài $\\widehat{CAt}$ ($At$ là tia đối của tia $AB$). $CF\\parallel Am$ nên $\\widehat{ACF}=\\widehat{CAm}$ (so le trong) và $\\widehat{AFC}=\\widehat{mAt}$ (đồng vị).",
+      "t": "$AD\\perp AE$ (phân giác hai góc kề bù); trung tuyến $AI$ của tam giác vuông $DAE$: $IA=ID=IE$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{CAm}=\\widehat{mAt}$ nên $\\widehat{ACF}=\\widehat{AFC}$, tam giác $ACF$ cân tại $A$: $AF=AC=9$ cm, $BF=3$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$AE\\parallel FC$ và $AF$ cắt $EC$ tại $B$: $\\dfrac{BE}{BC}=\\dfrac{BA}{BF}=2$ (hệ quả định lí Thalès), nên $EB=20$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$EC=EB+BC=30$ cm.",
+      "t": "$\\widehat{IAD}=\\widehat{IDA}=\\widehat{DAC}+\\widehat{ACB}$ và $\\widehat{IAD}=\\widehat{IAB}+\\widehat{BAD}$; $\\widehat{BAD}=\\widehat{DAC}$ nên $\\widehat{IAB}=\\widehat{ACB}$.",
       "d": 0.25
      }
     ]
@@ -1517,11 +1116,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$AD$, $AE$ là phân giác của hai góc kề bù nên $AD\\perp AE$.",
+      "t": "Đặt $ID=IE=t$, $IB=s$, $IC=r$: $DB=t-s$, $DC=r-t$, $EB=t+s$, $EC=t+r$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $DAE$ vuông tại $A$, $AI$ là trung tuyến nên $IA=ID=IE=\\dfrac{DE}{2}=12$ cm.",
+      "t": "$\\dfrac{DB}{DC}=\\dfrac{EB}{EC}$ $\\left(=\\dfrac{AB}{AC}\\right)$ nên $(t-s)(t+r)=(t+s)(r-t)$, rút gọn được $t^2=sr$.",
+      "d": 0.25
+     },
+     {
+      "t": "Vậy $IA^2=ID^2=IB\\cdot IC$.",
       "d": 0.25
      }
     ]
@@ -1530,40 +1133,15 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$IB=EB-EI=8$ cm, $IC=IB+BC=18$ cm, nên $IB\\cdot IC=144=ID^2$.",
+      "t": "$\\dfrac{EB}{EB+10}=\\dfrac69$ nên $EB=20$ cm; $BD=4$ cm, $DE=24$ cm.",
       "d": 0.25
      },
      {
-      "t": "Tổng quát: đặt $ID=IE=t$, $IB=s$, $IC=r$ thì $DB=t-s$, $DC=r-t$, $EB=t+s$, $EC=t+r$.",
+      "t": "$IA=\\dfrac{DE}{2}=12$ cm (kiểm tra: $IB=8$, $IC=18$, $8\\cdot 18=144=12^2$).",
       "d": 0.25
      },
      {
-      "t": "$\\dfrac{DB}{DC}=\\dfrac{EB}{EC}$ $\\left(=\\dfrac{AB}{AC}\\right)$ nên $(t-s)(t+r)=(t+s)(r-t)$.",
-      "d": 0.25
-     },
-     {
-      "t": "Khai triển và rút gọn được $t^2=sr$, tức là $ID^2=IB\\cdot IC$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$IA=ID$ nên $\\widehat{IAD}=\\widehat{IDA}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\widehat{IDA}=\\widehat{DAC}+\\widehat{ACB}$ (góc ngoài tam giác $ADC$); $\\widehat{IAD}=\\widehat{IAB}+\\widehat{BAD}$ ($B$ nằm giữa $I$ và $D$).",
-      "d": 0.25
-     },
-     {
-      "t": "$\\widehat{BAD}=\\widehat{DAC}$ nên $\\widehat{IAB}=\\widehat{ACB}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Câu d chỉ dùng tỉ số và biến đổi đại số; câu c, e lại thuần góc. Kết hợp c, d cho $IA^2=IB\\cdot IC$ (lớp 9: $IA$ là tiếp tuyến).",
+      "t": "💡 <i>Ý tưởng của bài:</i> Câu c chỉ dùng tỉ số và biến đổi đại số; câu b thuần góc. Lớp 9: $IA$ là tiếp tuyến của đường tròn ngoại tiếp (đường tròn Apollonius).",
       "d": 0
      }
     ]
@@ -1582,29 +1160,34 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-15 · Phân giác kết hợp Thalès"
   },
-  "de": "Cho tam giác $ABC$ có $AB=6$ cm, $AC=12$ cm, phân giác $AD$. Qua $D$ kẻ $DE\\parallel AB$ ($E\\in AC$), $DF\\parallel AC$ ($F\\in AB$).<br>a) Chứng minh $AEDF$ là hình thoi.<br>b) Tính $DE$.<br>c) Chứng minh $\\dfrac{1}{DE}=\\dfrac{1}{AB}+\\dfrac{1}{AC}$ (với mọi tam giác).<br>d) Biết thêm $\\widehat{BAC}=120^\\circ$. Tính $AD$ và chứng minh $\\dfrac{1}{AD}=\\dfrac{1}{AB}+\\dfrac{1}{AC}$.",
+  "de": "Cho tam giác $ABC$, phân giác $AD$. Qua $D$ kẻ $DE\\parallel AB$ ($E\\in AC$), $DF\\parallel AC$ ($F\\in AB$).<br>a) Chứng minh $AEDF$ là hình thoi và $\\dfrac{1}{DE}=\\dfrac{1}{AB}+\\dfrac{1}{AC}$.<br>b) Khi $\\widehat{BAC}=120^\\circ$, chứng minh $\\dfrac{1}{AD}=\\dfrac{1}{AB}+\\dfrac{1}{AC}$.<br>c) Chứng minh $S_{AEDF}\\le\\dfrac12 S_{ABC}$. Khi nào xảy ra dấu bằng?",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 354\" role=\"img\"><title>Hình HN-15</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M200.0,324.4 L370.0,324.4\"/><path d=\"M370.0,324.4 L30.0,30.0\"/><path d=\"M30.0,30.0 L200.0,324.4\"/><path d=\"M200.0,324.4 L256.7,226.3\"/><path d=\"M256.7,226.3 L143.3,226.3\"/><path d=\"M256.7,226.3 L313.3,324.4\"/></g><circle cx=\"200.0\" cy=\"324.4\" r=\"2\"/><text x=\"197.1\" y=\"342.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"370.0\" cy=\"324.4\" r=\"2\"/><text x=\"381.4\" y=\"335.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"30.0\" cy=\"30.0\" r=\"2\"/><text x=\"21.4\" y=\"25.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"256.7\" cy=\"226.3\" r=\"2\"/><text x=\"268.6\" y=\"226.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"143.3\" cy=\"226.3\" r=\"2\"/><text x=\"130.6\" y=\"228.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"313.3\" cy=\"324.4\" r=\"2\"/><text x=\"323.2\" y=\"338.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text></svg>",
   "tu_khoa": [
    "phân giác",
    "hình thoi",
    "hệ quả Thalès",
    "tổng nghịch đảo",
-   "tam giác đều"
+   "tam giác đều",
+   "diện tích"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=6 cm, AC=12 cm, phân giác AD. Qua D kẻ DE∥ AB (E∈ AC), DF∥ AC (F∈ AB).",
-   "hoi": "a) Chứng minh AEDF là hình thoi. b) Tính DE. c) Chứng minh 1/DE=1/AB+1/AC (với mọi tam giác). d) Biết thêm ∠BAC=120^. Tính AD và chứng minh 1/AD=1/AB+1/AC."
+   "cho": "Cho tam giác ABC, phân giác AD. Qua D kẻ DE∥ AB (E∈ AC), DF∥ AC (F∈ AB).",
+   "hoi": "a) Chứng minh AEDF là hình thoi và 1/DE=1/AB+1/AC. b) Khi ∠BAC=120^, chứng minh 1/AD=1/AB+1/AC. c) Chứng minh S_AEDF≤12 S_ABC. Khi nào xảy ra dấu bằng?"
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$AEDF$ có các cặp cạnh đối song song nên là hình bình hành.",
+      "t": "$AEDF$ là hình bình hành có đường chéo $AD$ là phân giác nên là hình thoi.",
       "d": 0.25
      },
      {
-      "t": "Đường chéo $AD$ là phân giác góc $A$ nên $AEDF$ là hình thoi.",
+      "t": "$\\dfrac{DE}{AB}=\\dfrac{CD}{CB}$, $\\dfrac{DF}{AC}=\\dfrac{BD}{BC}$ (hệ quả định lí Thalès); $DE=DF$ nên $\\dfrac{DE}{AB}+\\dfrac{DE}{AC}=1$.",
+      "d": 0.25
+     },
+     {
+      "t": "Chia cho $DE$: $\\dfrac{1}{DE}=\\dfrac{1}{AB}+\\dfrac{1}{AC}$.",
       "d": 0.25
      }
     ]
@@ -1613,11 +1196,7 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=\\dfrac12$ nên $\\dfrac{CD}{CB}=\\dfrac23$.",
-      "d": 0.25
-     },
-     {
-      "t": "$DE\\parallel AB$: $\\dfrac{DE}{AB}=\\dfrac{CD}{CB}$ (hệ quả định lí Thalès), nên $DE=4$ cm.",
+      "t": "$\\widehat{EAD}=60^\\circ$, $AE=ED$ nên tam giác $AED$ đều: $AD=DE$; thay vào câu a.",
       "d": 0.25
      }
     ]
@@ -1626,32 +1205,19 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$\\dfrac{DE}{AB}=\\dfrac{CD}{CB}$ và $\\dfrac{DF}{AC}=\\dfrac{BD}{BC}$.",
+      "t": "Đặt $k=\\dfrac{BD}{BC}$: $S_{BFD}=k^2 S_{ABC}$, $S_{DEC}=(1-k)^2 S_{ABC}$ (hai lần chung đường cao).",
       "d": 0.25
      },
      {
-      "t": "$DF=DE$ nên $\\dfrac{DE}{AB}+\\dfrac{DE}{AC}=\\dfrac{CD+BD}{BC}=1$.",
+      "t": "$S_{AEDF}=2k(1-k)\\,S_{ABC}\\le\\dfrac12 S_{ABC}$ vì $(2k-1)^2\\ge0$.",
       "d": 0.25
      },
      {
-      "t": "Chia hai vế cho $DE$: $\\dfrac{1}{AB}+\\dfrac{1}{AC}=\\dfrac{1}{DE}$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$\\widehat{EAD}=60^\\circ$ và $AE=ED$ (hình thoi) nên tam giác $AED$ đều: $AD=DE=4$ cm.",
+      "t": "Dấu bằng khi $k=\\dfrac12$, tức $BD=DC$, tức $AB=AC$.",
       "d": 0.25
      },
      {
-      "t": "Thay $DE=AD$ vào câu c: $\\dfrac{1}{AD}=\\dfrac{1}{AB}+\\dfrac{1}{AC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Từ một hình thoi, hai cặp song song cho hai tỉ số cộng lại bằng $1$ — đó là cách tạo \"tổng nghịch đảo\".",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai cặp song song của một hình thoi cho hai tỉ số cộng lại bằng $1$ — đó là cách tạo \"tổng nghịch đảo\".",
       "d": 0
      }
     ]
@@ -1670,32 +1236,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-16 · Phân giác kết hợp Thalès"
   },
-  "de": "Cho tam giác $ABC$ có trung tuyến $AM$. Tia phân giác của góc $AMB$ cắt $AB$ tại $D$, tia phân giác của góc $AMC$ cắt $AC$ tại $E$. Gọi $I$ là giao điểm của $DE$ và $AM$.<br>a) Chứng minh $\\dfrac{DA}{DB}=\\dfrac{EA}{EC}$.<br>b) Chứng minh $DE\\parallel BC$.<br>c) Chứng minh $I$ là trung điểm của $DE$.<br>d) Chứng minh $DM\\perp ME$ và $MI=\\dfrac{DE}{2}$.<br>e) Biết $BC=12$ cm, $AM=8$ cm. Tính $DE$, $AI$, $MI$ và kiểm tra lại câu d.",
+  "de": "Cho tam giác $ABC$ có trung tuyến $AM$. Phân giác của góc $AMB$ cắt $AB$ tại $D$, phân giác của góc $AMC$ cắt $AC$ tại $E$; $DE$ cắt $AM$ tại $I$.<br>a) Chứng minh $DE\\parallel BC$.<br>b) Chứng minh $MI=ID=IE$.<br>c) Chứng minh $\\dfrac{1}{DE}=\\dfrac{1}{BC}+\\dfrac{1}{2\\,AM}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" role=\"img\"><title>Hình HN-16</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M285.2,30.0 L30.0,240.1\"/><path d=\"M30.0,240.1 L370.0,240.1\"/><path d=\"M370.0,240.1 L285.2,30.0\"/><path d=\"M285.2,30.0 L200.0,240.1\"/><path d=\"M200.0,240.1 L139.4,150.0\"/><path d=\"M200.0,240.1 L333.6,150.0\"/><path d=\"M139.4,150.0 L333.6,150.0\"/></g><circle cx=\"285.2\" cy=\"30.0\" r=\"2\"/><text x=\"290.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"240.1\" r=\"2\"/><text x=\"17.7\" y=\"249.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"240.1\" r=\"2\"/><text x=\"381.7\" y=\"250.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"240.1\" r=\"2\"/><text x=\"195.1\" y=\"257.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"139.4\" cy=\"150.0\" r=\"2\"/><text x=\"126.7\" y=\"152.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"333.6\" cy=\"150.0\" r=\"2\"/><text x=\"346.4\" y=\"152.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"236.5\" cy=\"150.0\" r=\"2\"/><text x=\"241.4\" y=\"143.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text></svg>",
   "tu_khoa": [
    "phân giác",
    "Thalès đảo",
    "bổ đề hình thang",
-   "trung tuyến tam giác vuông"
+   "trung tuyến tam giác vuông",
+   "tổng nghịch đảo"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có trung tuyến AM. Tia phân giác của góc AMB cắt AB tại D, tia phân giác của góc AMC cắt AC tại E. Gọi I là giao điểm của DE và AM.",
-   "hoi": "a) Chứng minh DA/DB=EA/EC. b) Chứng minh DE∥ BC. c) Chứng minh I là trung điểm của DE. d) Chứng minh DM⊥ ME và MI=DE/2. e) Biết BC=12 cm, AM=8 cm. Tính DE, AI, MI và kiểm tra lại câu d."
+   "cho": "Cho tam giác ABC có trung tuyến AM. Phân giác của góc AMB cắt AB tại D, phân giác của góc AMC cắt AC tại E; DE cắt AM tại I.",
+   "hoi": "a) Chứng minh DE∥ BC. b) Chứng minh MI=ID=IE. c) Chứng minh 1/DE=1/BC+1/2\\,AM."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$MD$ là phân giác của tam giác $AMB$ nên $\\dfrac{DA}{DB}=\\dfrac{MA}{MB}$.",
+      "t": "$\\dfrac{DA}{DB}=\\dfrac{MA}{MB}$, $\\dfrac{EA}{EC}=\\dfrac{MA}{MC}$ (tính chất phân giác); $MB=MC$ nên $\\dfrac{DA}{DB}=\\dfrac{EA}{EC}$.",
       "d": 0.25
      },
      {
-      "t": "$ME$ là phân giác của tam giác $AMC$ nên $\\dfrac{EA}{EC}=\\dfrac{MA}{MC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$MB=MC$ nên $\\dfrac{DA}{DB}=\\dfrac{EA}{EC}$.",
+      "t": "Theo định lí Thalès đảo: $DE\\parallel BC$.",
       "d": 0.25
      }
     ]
@@ -1704,7 +1267,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Theo định lí Thalès đảo trong tam giác $ABC$: $DE\\parallel BC$.",
+      "t": "$\\dfrac{DI}{BM}=\\dfrac{AI}{AM}=\\dfrac{IE}{MC}$, $BM=MC$ nên $ID=IE$.",
+      "d": 0.25
+     },
+     {
+      "t": "$MD\\perp ME$ (phân giác hai góc kề bù); trung tuyến $MI$ của tam giác vuông $DME$: $MI=\\dfrac{DE}{2}=ID$.",
       "d": 0.25
      }
     ]
@@ -1713,45 +1280,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$DI\\parallel BM$, $IE\\parallel MC$: $\\dfrac{DI}{BM}=\\dfrac{AI}{AM}=\\dfrac{IE}{MC}$ (hệ quả định lí Thalès trong tam giác $ABM$, $ACM$).",
+      "t": "$\\dfrac{DE}{BC}=\\dfrac{AD}{AB}=\\dfrac{AM}{AM+MB}=\\dfrac{AM}{AM+\\frac{BC}{2}}$.",
       "d": 0.25
      },
      {
-      "t": "$BM=MC$ nên $DI=IE$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$\\widehat{AMB}$ và $\\widehat{AMC}$ kề bù nên hai tia phân giác $MD$, $ME$ vuông góc: $DM\\perp ME$.",
+      "t": "$\\dfrac{1}{DE}=\\dfrac{AM+\\frac{BC}{2}}{BC\\cdot AM}=\\dfrac{1}{BC}+\\dfrac{1}{2AM}$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $DME$ vuông tại $M$, $MI$ là trung tuyến nên $MI=\\dfrac{DE}{2}$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{DA}{DB}=\\dfrac{MA}{MB}=\\dfrac86=\\dfrac43$ nên $\\dfrac{AD}{AB}=\\dfrac47$.",
-      "d": 0.25
-     },
-     {
-      "t": "$DE\\parallel BC$: $\\dfrac{DE}{BC}=\\dfrac{AD}{AB}=\\dfrac47$, nên $DE=\\dfrac{48}{7}$ cm; $\\dfrac{AI}{AM}=\\dfrac47$ nên $AI=\\dfrac{32}{7}$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$MI=AM-AI=\\dfrac{24}{7}$ cm $=\\dfrac12\\cdot\\dfrac{48}{7}=\\dfrac{DE}{2}$, đúng với câu d.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Tính chất phân giác cho hai tỉ số, trung điểm $M$ làm \"cầu nối\" để hai tỉ số bằng nhau, rồi Thalès đảo cho song song.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai tỉ số phân giác \"gặp nhau\" qua trung điểm $M$ rồi Thalès đảo; câu c là một tổng nghịch đảo bất ngờ.",
       "d": 0
      }
     ]
@@ -1770,29 +1307,30 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-17 · Phân giác kết hợp Thalès"
   },
-  "de": "Cho tam giác $ABC$ có $AB=6$ cm, $AC=9$ cm, $BC=10$ cm. Các phân giác $AD$, $BK$ ($D\\in BC$, $K\\in AC$) cắt nhau tại $I$. Qua $I$ kẻ đường thẳng song song với $BC$, cắt $AB$, $AC$ lần lượt tại $M$, $N$.<br>a) Tính $BD$, $DC$.<br>b) Tính $\\dfrac{AI}{ID}$ và chứng minh $\\dfrac{AI}{ID}=\\dfrac{AB+AC}{BC}$.<br>c) Chứng minh các tam giác $MBI$, $NCI$ cân và $MN=BM+CN$.<br>d) Tính $MN$, $BM$, $CN$.<br>e) Tính chu vi tam giác $AMN$.",
+  "de": "Cho tam giác $ABC$ có $BC=a$, $CA=b$, $AB=c$. Các phân giác $AD$, $BK$ cắt nhau tại $I$. Qua $I$ kẻ đường thẳng song song với $BC$ cắt $AB$, $AC$ tại $M$, $N$.<br>a) Chứng minh $\\dfrac{AI}{ID}=\\dfrac{b+c}{a}$.<br>b) Chứng minh $MN=BM+CN$ và chu vi tam giác $AMN$ bằng $b+c$.<br>c) Chứng minh $\\dfrac{MN}{BC}=\\dfrac{b+c}{a+b+c}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 241\" role=\"img\"><title>Hình HN-17</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M123.5,30.0 L30.0,211.3\"/><path d=\"M30.0,211.3 L370.0,211.3\"/><path d=\"M370.0,211.3 L123.5,30.0\"/><path d=\"M123.5,30.0 L166.0,211.3\"/><path d=\"M30.0,211.3 L215.9,98.0\"/><path d=\"M67.4,138.8 L271.4,138.8\"/><path d=\"M370.0,211.3 L149.0,138.8\" stroke-dasharray=\"5 4\"/></g><circle cx=\"123.5\" cy=\"30.0\" r=\"2\"/><text x=\"118.3\" y=\"23.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"211.3\" r=\"2\"/><text x=\"18.1\" y=\"221.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"211.3\" r=\"2\"/><text x=\"382.4\" y=\"220.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"166.0\" cy=\"211.3\" r=\"2\"/><text x=\"164.4\" y=\"229.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"215.9\" cy=\"98.0\" r=\"2\"/><text x=\"224.3\" y=\"93.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text><circle cx=\"149.0\" cy=\"138.8\" r=\"2\"/><text x=\"136.7\" y=\"139.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"67.4\" cy=\"138.8\" r=\"2\"/><text x=\"54.4\" y=\"142.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"271.4\" cy=\"138.8\" r=\"2\"/><text x=\"284.4\" y=\"142.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text></svg>",
   "tu_khoa": [
    "phân giác",
-   "giao điểm ba đường phân giác",
+   "giao điểm ba phân giác",
    "tam giác cân",
    "Thalès",
+   "tỉ số đẹp",
    "chu vi"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=6 cm, AC=9 cm, BC=10 cm. Các phân giác AD, BK (D∈ BC, K∈ AC) cắt nhau tại I. Qua I kẻ đường thẳng song song với BC, cắt AB, AC lần lượt tại M, N.",
-   "hoi": "a) Tính BD, DC. b) Tính AI/ID và chứng minh AI/ID=AB+AC/BC. c) Chứng minh các tam giác MBI, NCI cân và MN=BM+CN. d) Tính MN, BM, CN. e) Tính chu vi tam giác AMN."
+   "cho": "Cho tam giác ABC có BC=a, CA=b, AB=c. Các phân giác AD, BK cắt nhau tại I. Qua I kẻ đường thẳng song song với BC cắt AB, AC tại M, N.",
+   "hoi": "a) Chứng minh AI/ID=b+c/a. b) Chứng minh MN=BM+CN và chu vi tam giác AMN bằng b+c. c) Chứng minh MN/BC=b+c/a+b+c."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=\\dfrac69=\\dfrac23$.",
+      "t": "$BI$ là phân giác của tam giác $ABD$: $\\dfrac{AI}{ID}=\\dfrac{c}{BD}$.",
       "d": 0.25
      },
      {
-      "t": "$BD=\\dfrac25\\cdot 10=4$ cm, $DC=6$ cm.",
+      "t": "$\\dfrac{BD}{DC}=\\dfrac{c}{b}$ nên $BD=\\dfrac{ac}{b+c}$, do đó $\\dfrac{AI}{ID}=\\dfrac{b+c}{a}$.",
       "d": 0.25
      }
     ]
@@ -1801,11 +1339,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$BI$ là phân giác của tam giác $ABD$ nên $\\dfrac{AI}{ID}=\\dfrac{BA}{BD}=\\dfrac64=\\dfrac32$.",
+      "t": "$\\widehat{MIB}=\\widehat{IBC}=\\widehat{IBM}$ nên $MB=MI$; ba phân giác đồng quy nên tương tự $NC=NI$.",
       "d": 0.25
      },
      {
-      "t": "Tổng quát: $BD=\\dfrac{AB}{AB+AC}\\cdot BC$ nên $\\dfrac{AI}{ID}=\\dfrac{AB}{BD}=\\dfrac{AB+AC}{BC}$.",
+      "t": "$MN=BM+CN$; chu vi $AMN=AM+MB+NC+NA=c+b$.",
       "d": 0.25
      }
     ]
@@ -1814,45 +1352,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$MN\\parallel BC$ nên $\\widehat{MIB}=\\widehat{IBC}$ (so le trong); $\\widehat{IBC}=\\widehat{IBM}$ ($BI$ là phân giác), nên tam giác $MBI$ cân tại $M$: $MB=MI$.",
+      "t": "$\\dfrac{MN}{BC}=\\dfrac{AI}{AD}=\\dfrac{b+c}{(b+c)+a}$ (từ câu a).",
       "d": 0.25
      },
      {
-      "t": "Ba đường phân giác đồng quy nên $CI$ là phân giác góc $C$; tương tự tam giác $NCI$ cân tại $N$: $NC=NI$.",
-      "d": 0.25
-     },
-     {
-      "t": "$MN=MI+IN=BM+CN$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$MN\\parallel BC$: $\\dfrac{MN}{BC}=\\dfrac{AI}{AD}=\\dfrac35$ (hệ quả định lí Thalès), nên $MN=6$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{BM}{BA}=\\dfrac{DI}{DA}=\\dfrac25$ (Thalès trong tam giác $ABD$, $MI\\parallel BD$), nên $BM=2{,}4$ cm; $CN=MN-BM=3{,}6$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Chu vi $AMN=AM+MN+NA=AM+MB+CN+NA=AB+AC$.",
-      "d": 0.25
-     },
-     {
-      "t": "Chu vi tam giác $AMN$ bằng $15$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Phân giác dùng hai lần: một lần cho tỉ số (câu b), một lần cho tam giác cân khi gặp đường song song (câu c).",
+      "t": "💡 <i>Ý tưởng của bài:</i> Phân giác dùng hai lần: một lần cho tỉ số, một lần cho tam giác cân khi gặp đường song song.",
       "d": 0
      }
     ]
@@ -1871,29 +1375,33 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-18 · Tỉ số qua nhiều cặp song song"
   },
-  "de": "Cho tam giác $ABC$ có $AB=9$ cm, $AC=12$ cm, $M$ là trung điểm của $BC$. Lấy $D$ trên cạnh $AC$ sao cho $AD=2DC$. $BD$ cắt $AM$ tại $I$.<br>a) Qua $M$ kẻ đường thẳng song song với $BD$ cắt $AC$ tại $K$. Chứng minh $K$ là trung điểm của $DC$ và tính $DK$.<br>b) Tính $\\dfrac{AI}{IM}$.<br>c) Tính $\\dfrac{BI}{ID}$.<br>d) Cho $S_{ABC}=60$ cm$^2$. Tính diện tích tam giác $ABI$.<br>e) Đường thẳng $CI$ cắt $AB$ tại $E$. Qua $A$ kẻ đường thẳng song song với $BC$ cắt đường thẳng $CI$ tại $Q$. Tính $\\dfrac{AQ}{BC}$, từ đó tính $AE$.<br>f) Chứng minh $DE\\parallel BC$ và $AM$ đi qua trung điểm của $DE$.",
+  "de": "Cho tam giác $ABC$, $M$ là trung điểm của $BC$. Lấy $D$ trên cạnh $AC$ sao cho $AD=2DC$. $BD$ cắt $AM$ tại $I$, $CI$ cắt $AB$ tại $E$.<br>a) Chứng minh $AI=4\\,IM$ và $BI=\\dfrac32 ID$.<br>b) Chứng minh $AE=2\\,EB$, từ đó $DE\\parallel BC$.<br>c) Chứng minh $S_{BIC}=\\dfrac15 S_{ABC}$ và $S_{BIE}=S_{CID}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 359\" role=\"img\"><title>Hình HN-18</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M92.9,30.0 L30.0,329.5\"/><path d=\"M30.0,329.5 L370.0,329.5\"/><path d=\"M370.0,329.5 L92.9,30.0\"/><path d=\"M92.9,30.0 L200.0,329.5\"/><path d=\"M30.0,329.5 L277.6,229.6\"/><path d=\"M370.0,329.5 L51.0,229.6\"/><path d=\"M200.0,329.5 L323.8,279.6\" stroke-dasharray=\"5 4\"/></g><circle cx=\"92.9\" cy=\"30.0\" r=\"2\"/><text x=\"87.7\" y=\"23.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"329.5\" r=\"2\"/><text x=\"18.3\" y=\"340.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"329.5\" r=\"2\"/><text x=\"382.0\" y=\"339.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"329.5\" r=\"2\"/><text x=\"201.6\" y=\"347.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"277.6\" cy=\"229.6\" r=\"2\"/><text x=\"290.2\" y=\"231.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"178.6\" cy=\"269.6\" r=\"2\"/><text x=\"170.9\" y=\"285.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"51.0\" cy=\"229.6\" r=\"2\"/><text x=\"38.2\" y=\"232.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"323.8\" cy=\"279.6\" r=\"2\"/><text x=\"336.6\" y=\"287.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
   "tu_khoa": [
-   "kẻ đường song song phụ",
+   "kẻ song song phụ",
    "đường trung bình",
-   "Thalès",
    "hình chữ X",
+   "Thalès đảo",
    "tỉ số diện tích"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=9 cm, AC=12 cm, M là trung điểm của BC. Lấy D trên cạnh AC sao cho AD=2DC. BD cắt AM tại I.",
-   "hoi": "a) Qua M kẻ đường thẳng song song với BD cắt AC tại K. Chứng minh K là trung điểm của DC và tính DK. b) Tính AI/IM. c) Tính BI/ID. d) Cho S_ABC=60 cm². Tính diện tích tam giác ABI. e) Đường thẳng CI cắt AB tại E. Qua A kẻ đường thẳng song song với BC cắt đường thẳng CI tại Q. Tính AQ/BC, từ đó tính AE. f) Chứng minh DE∥ BC và AM đi qua trung điểm của DE."
+   "cho": "Cho tam giác ABC, M là trung điểm của BC. Lấy D trên cạnh AC sao cho AD=2DC. BD cắt AM tại I, CI cắt AB tại E.",
+   "hoi": "a) Chứng minh AI=4\\,IM và BI=32 ID. b) Chứng minh AE=2\\,EB, từ đó DE∥ BC. c) Chứng minh S_BIC=15 S_ABC và S_BIE=S_CID."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "Trong tam giác $CBD$: $M$ là trung điểm của $CB$, $MK\\parallel BD$ nên $K$ là trung điểm của $CD$.",
+      "t": "Qua $M$ kẻ $MK\\parallel BD$ ($K\\in AC$): $K$ là trung điểm của $DC$, $MK=\\dfrac{BD}{2}$; $AD=4\\,DK$.",
       "d": 0.25
      },
      {
-      "t": "$DC=\\dfrac13 AC=4$ cm nên $DK=KC=2$ cm.",
+      "t": "Tam giác $AMK$, $ID\\parallel MK$: $\\dfrac{AI}{AM}=\\dfrac{ID}{MK}=\\dfrac{AD}{AK}=\\dfrac45$, nên $AI=4\\,IM$.",
+      "d": 0.25
+     },
+     {
+      "t": "$ID=\\dfrac45 MK=\\dfrac25 BD$, $BI=\\dfrac35 BD$, nên $BI=\\dfrac32 ID$.",
       "d": 0.25
      }
     ]
@@ -1902,15 +1410,15 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$AD=8$ cm, $AK=AD+DK=10$ cm.",
+      "t": "Qua $A$ kẻ đường thẳng song song với $BC$ cắt $CI$ tại $Q$: $\\dfrac{AQ}{MC}=\\dfrac{AI}{IM}=4$, nên $AQ=2\\,BC$.",
       "d": 0.25
      },
      {
-      "t": "Trong tam giác $AMK$: $ID\\parallel MK$ nên $\\dfrac{AI}{AM}=\\dfrac{AD}{AK}=\\dfrac{8}{10}=\\dfrac45$.",
+      "t": "$AQ\\parallel BC$: $\\dfrac{AE}{EB}=\\dfrac{AQ}{BC}=2$.",
       "d": 0.25
      },
      {
-      "t": "Suy ra $\\dfrac{AI}{IM}=4$.",
+      "t": "$\\dfrac{AE}{AB}=\\dfrac{AD}{AC}=\\dfrac23$ nên $DE\\parallel BC$ (Thalès đảo).",
       "d": 0.25
      }
     ]
@@ -1919,66 +1427,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$MK$ là đường trung bình của tam giác $CBD$ nên $MK=\\dfrac{BD}{2}$.",
+      "t": "Tam giác $BIC$, $BAC$ chung đáy $BC$, tỉ số đường cao bằng $\\dfrac{IM}{AM}=\\dfrac15$: $S_{BIC}=\\dfrac15 S_{ABC}$.",
       "d": 0.25
      },
      {
-      "t": "Trong tam giác $AMK$: $\\dfrac{ID}{MK}=\\dfrac{AD}{AK}=\\dfrac45$, nên $ID=\\dfrac45\\cdot\\dfrac{BD}{2}=\\dfrac25 BD$.",
+      "t": "$DE\\parallel BC$ nên $S_{EBC}=S_{DBC}$ (chung đáy, cùng chiều cao); trừ đi $S_{BIC}$: $S_{BIE}=S_{CID}$.",
       "d": 0.25
      },
      {
-      "t": "$BI=BD-ID=\\dfrac35 BD$, nên $\\dfrac{BI}{ID}=\\dfrac32$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$S_{ABM}=\\dfrac12 S_{ABC}=30$ cm$^2$ (trung tuyến chia đôi diện tích).",
-      "d": 0.25
-     },
-     {
-      "t": "Tam giác $ABI$ và $ABM$ chung đường cao kẻ từ $B$: $S_{ABI}=\\dfrac{AI}{AM}\\cdot S_{ABM}=\\dfrac45\\cdot 30=24$ (cm$^2$).",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$AQ\\parallel MC$, $AM$ cắt $QC$ tại $I$ (hình chữ X): $\\dfrac{AQ}{MC}=\\dfrac{AI}{IM}=4$, nên $AQ=4MC=2BC$, $\\dfrac{AQ}{BC}=2$.",
-      "d": 0.25
-     },
-     {
-      "t": "$AQ\\parallel BC$, $AB$ cắt $QC$ tại $E$ (hình chữ X): $\\dfrac{AE}{EB}=\\dfrac{AQ}{BC}=2$.",
-      "d": 0.25
-     },
-     {
-      "t": "$AE=\\dfrac23 AB=6$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{AE}{AB}=\\dfrac69=\\dfrac23$ và $\\dfrac{AD}{AC}=\\dfrac{8}{12}=\\dfrac23$.",
-      "d": 0.25
-     },
-     {
-      "t": "Theo định lí Thalès đảo: $DE\\parallel BC$.",
-      "d": 0.25
-     },
-     {
-      "t": "Gọi $T$ là giao điểm của $AM$ và $DE$: $\\dfrac{ET}{BM}=\\dfrac{AT}{AM}=\\dfrac{TD}{MC}$, mà $BM=MC$ nên $T$ là trung điểm của $DE$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Ba lần kẻ song song (qua $M$, qua $A$) để \"dời\" tỉ số từ đường này sang đường khác — kĩ năng bắc cầu liên hoàn. Ở lớp trên, đây là định lí Menelaus và Ceva.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Ba lần kẻ song song để \"dời\" tỉ số — kĩ năng bắc cầu liên hoàn (lớp trên: Menelaus, Ceva).",
       "d": 0
      }
     ]
@@ -1997,7 +1454,7 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-19 · Tỉ số qua nhiều cặp song song"
   },
-  "de": "Cho tam giác $ABC$, trung tuyến $AM$, trọng tâm $G$. Một đường thẳng $d$ đi qua $G$ cắt các cạnh $AB$, $AC$ lần lượt tại $E$, $F$. Qua $B$, $C$ kẻ các đường thẳng song song với $d$, cắt đường thẳng $AM$ lần lượt tại $I$, $K$.<br>a) Khi $d\\parallel BC$, tính $\\dfrac{AE}{AB}$.<br>b) Chứng minh $MI=MK$.<br>c) Chứng minh $\\dfrac{AB}{AE}+\\dfrac{AC}{AF}=3$.<br>d) Cho $AB=12$ cm, $AC=15$ cm, $AE=9$ cm. Tính $AF$.<br>e) Chứng minh $S_{AEF}\\ge\\dfrac49 S_{ABC}$. Khi nào xảy ra dấu bằng?",
+  "de": "Cho tam giác $ABC$, trung tuyến $AM$, trọng tâm $G$. Một đường thẳng $d$ đi qua $G$ cắt các cạnh $AB$, $AC$ lần lượt tại $E$, $F$.<br>a) Chứng minh $\\dfrac{AB}{AE}+\\dfrac{AC}{AF}=3$.<br>b) Chứng minh $S_{AEF}\\ge\\dfrac49 S_{ABC}$.<br>c) Chứng minh $\\dfrac{BE}{EA}+\\dfrac{CF}{FA}=1$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-19</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,370.0 L321.4,370.0\"/><path d=\"M321.4,370.0 L160.8,30.0\"/><path d=\"M160.8,30.0 L30.0,370.0\"/><path d=\"M30.0,370.0 L264.6,181.1\"/><path d=\"M248.6,370.0 L108.5,166.0\"/><path d=\"M321.4,370.0 L217.6,218.9\"/><path d=\"M160.8,30.0 L264.6,181.1\"/></g><circle cx=\"30.0\" cy=\"370.0\" r=\"2\"/><text x=\"19.8\" y=\"383.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"321.4\" cy=\"370.0\" r=\"2\"/><text x=\"330.5\" y=\"384.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"160.8\" cy=\"30.0\" r=\"2\"/><text x=\"158.6\" y=\"22.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"170.7\" cy=\"256.7\" r=\"2\"/><text x=\"159.8\" y=\"268.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">G</text><circle cx=\"248.6\" cy=\"370.0\" r=\"2\"/><text x=\"253.5\" y=\"387.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"108.5\" cy=\"166.0\" r=\"2\"/><text x=\"98.6\" y=\"162.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"241.1\" cy=\"200.0\" r=\"2\"/><text x=\"250.8\" y=\"196.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"217.6\" cy=\"218.9\" r=\"2\"/><text x=\"226.9\" y=\"214.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"264.6\" cy=\"181.1\" r=\"2\"/><text x=\"274.4\" y=\"177.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
   "tu_khoa": [
    "trọng tâm",
@@ -2007,15 +1464,23 @@
    "bất đẳng thức diện tích"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC, trung tuyến AM, trọng tâm G. Một đường thẳng d đi qua G cắt các cạnh AB, AC lần lượt tại E, F. Qua B, C kẻ các đường thẳng song song với d, cắt đường thẳng AM lần lượt tại I, K.",
-   "hoi": "a) Khi d∥ BC, tính AE/AB. b) Chứng minh MI=MK. c) Chứng minh AB/AE+AC/AF=3. d) Cho AB=12 cm, AC=15 cm, AE=9 cm. Tính AF. e) Chứng minh S_AEF≥49 S_ABC. Khi nào xảy ra dấu bằng?"
+   "cho": "Cho tam giác ABC, trung tuyến AM, trọng tâm G. Một đường thẳng d đi qua G cắt các cạnh AB, AC lần lượt tại E, F.",
+   "hoi": "a) Chứng minh AB/AE+AC/AF=3. b) Chứng minh S_AEF≥49 S_ABC. c) Chứng minh BE/EA+CF/FA=1."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$\\dfrac{AG}{AM}=\\dfrac23$, và $EG\\parallel BM$ nên $\\dfrac{AE}{AB}=\\dfrac{AG}{AM}=\\dfrac23$.",
+      "t": "Qua $B$, $C$ kẻ các đường thẳng song song với $d$ cắt $AM$ tại $I$, $K$: $\\triangle MBI=\\triangle MCK$ (g.c.g) nên $MI=MK$.",
+      "d": 0.25
+     },
+     {
+      "t": "$\\dfrac{AB}{AE}=\\dfrac{AI}{AG}$, $\\dfrac{AC}{AF}=\\dfrac{AK}{AG}$ (Thalès); $AI+AK=2AM$.",
+      "d": 0.25
+     },
+     {
+      "t": "Tổng $=\\dfrac{2AM}{AG}=3$.",
       "d": 0.25
      }
     ]
@@ -2024,11 +1489,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$BI\\parallel CK$ nên $\\widehat{MBI}=\\widehat{MCK}$ (so le trong); $\\widehat{BMI}=\\widehat{CMK}$ (đối đỉnh); $MB=MC$.",
+      "t": "$\\dfrac{S_{AEF}}{S_{ABC}}=\\dfrac{AE}{AB}\\cdot\\dfrac{AF}{AC}=\\dfrac{1}{xy}$ với $x=\\dfrac{AB}{AE}$, $y=\\dfrac{AC}{AF}$, $x+y=3$.",
       "d": 0.25
      },
      {
-      "t": "Do đó $\\triangle MBI=\\triangle MCK$ (g.c.g), suy ra $MI=MK$.",
+      "t": "$4xy\\le(x+y)^2=9$ nên $S_{AEF}\\ge\\dfrac49 S_{ABC}$; dấu bằng khi $d\\parallel BC$.",
       "d": 0.25
      }
     ]
@@ -2037,49 +1502,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Tam giác $ABI$ có $EG\\parallel BI$: $\\dfrac{AB}{AE}=\\dfrac{AI}{AG}$; tam giác $ACK$ có $FG\\parallel CK$: $\\dfrac{AC}{AF}=\\dfrac{AK}{AG}$.",
+      "t": "$\\dfrac{BE}{EA}=\\dfrac{AB}{AE}-1$, $\\dfrac{CF}{FA}=\\dfrac{AC}{AF}-1$.",
       "d": 0.25
      },
      {
-      "t": "$AI+AK=(AM-MI)+(AM+MK)=2AM$ (vì $MI=MK$).",
+      "t": "Cộng lại: $3-2=1$.",
       "d": 0.25
      },
      {
-      "t": "$\\dfrac{AB}{AE}+\\dfrac{AC}{AF}=\\dfrac{2AM}{AG}=2\\cdot\\dfrac32=3$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{AB}{AE}=\\dfrac{12}{9}=\\dfrac43$ nên $\\dfrac{AC}{AF}=3-\\dfrac43=\\dfrac53$.",
-      "d": 0.25
-     },
-     {
-      "t": "$AF=\\dfrac{3\\cdot 15}{5}=9$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{S_{AEF}}{S_{AEC}}=\\dfrac{AF}{AC}$, $\\dfrac{S_{AEC}}{S_{ABC}}=\\dfrac{AE}{AB}$ (chung đường cao), nên $\\dfrac{S_{AEF}}{S_{ABC}}=\\dfrac{1}{xy}$ với $x=\\dfrac{AB}{AE}$, $y=\\dfrac{AC}{AF}$, $x+y=3$.",
-      "d": 0.25
-     },
-     {
-      "t": "$(x-y)^2\\ge 0$ nên $4xy\\le(x+y)^2=9$, $xy\\le\\dfrac94$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $S_{AEF}\\ge\\dfrac49 S_{ABC}$; dấu bằng khi $x=y=\\dfrac32$, tức là $d\\parallel BC$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Hai cặp song song ($d\\parallel BI$, $d\\parallel CK$) \"kéo\" hai tỉ số về cùng một đường thẳng $AM$ để cộng lại.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai cặp song song ($d\\parallel BI$, $d\\parallel CK$) kéo hai tỉ số về cùng đường thẳng $AM$ để cộng.",
       "d": 0
      }
     ]
@@ -2098,29 +1529,33 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-20 · Tỉ số qua nhiều cặp song song"
   },
-  "de": "Cho tam giác $ABC$ có $AB=12$ cm, $AC=16$ cm, $BC=16$ cm. Lấy $D$ trên cạnh $BC$ với $BD=4$ cm. Qua $D$ kẻ $DE\\parallel AB$ ($E\\in AC$), $DF\\parallel AC$ ($F\\in AB$). Gọi $M$ là giao điểm của $BE$ và $DF$, $N$ là giao điểm của $CF$ và $DE$.<br>a) Tính $DE$, $DF$.<br>b) Tính $\\dfrac{EM}{EB}$ và $\\dfrac{DN}{DE}$.<br>c) Chứng minh $MN\\parallel BC$ và tính $MN$.<br>d) Chứng minh $BF\\cdot CE=AF\\cdot AE$.<br>e) Chứng minh $S_{AFDE}\\le\\dfrac12 S_{ABC}$ khi $D$ di chuyển trên $BC$. Khi nào xảy ra dấu bằng?<br>f) Khi $D$ di chuyển trên cạnh $BC$, chứng minh $MN\\le\\dfrac{BC}{4}$.",
+  "de": "Cho tam giác $ABC$, $D$ thuộc cạnh $BC$. Qua $D$ kẻ $DE\\parallel AB$ ($E\\in AC$), $DF\\parallel AC$ ($F\\in AB$). $BE$ cắt $DF$ tại $M$, $CF$ cắt $DE$ tại $N$.<br>a) Chứng minh $MN\\parallel BC$ và $MN=\\dfrac{BD\\cdot DC}{BC}$.<br>b) Chứng minh $BF\\cdot CE=AF\\cdot AE$.<br>c) Chứng minh $S_{AFDE}\\le\\dfrac12 S_{ABC}$ và $MN\\le\\dfrac{BC}{4}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 296\" role=\"img\"><title>Hình HN-20</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M125.6,30.0 L30.0,266.4\"/><path d=\"M30.0,266.4 L370.0,266.4\"/><path d=\"M370.0,266.4 L125.6,30.0\"/><path d=\"M115.0,266.4 L186.7,89.1\"/><path d=\"M115.0,266.4 L53.9,207.3\"/><path d=\"M30.0,266.4 L186.7,89.1\"/><path d=\"M370.0,266.4 L53.9,207.3\"/><path d=\"M69.2,222.1 L132.9,222.1\"/></g><circle cx=\"125.6\" cy=\"30.0\" r=\"2\"/><text x=\"124.9\" y=\"22.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"266.4\" r=\"2\"/><text x=\"19.2\" y=\"278.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"266.4\" r=\"2\"/><text x=\"382.5\" y=\"275.1\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"115.0\" cy=\"266.4\" r=\"2\"/><text x=\"111.4\" y=\"283.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"186.7\" cy=\"89.1\" r=\"2\"/><text x=\"192.3\" y=\"82.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"53.9\" cy=\"207.3\" r=\"2\"/><text x=\"41.0\" y=\"214.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"69.2\" cy=\"222.1\" r=\"2\"/><text x=\"57.1\" y=\"231.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"132.9\" cy=\"222.1\" r=\"2\"/><text x=\"131.7\" y=\"240.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text></svg>",
   "tu_khoa": [
-   "Thalès đảo",
    "ba cặp song song",
+   "điểm trùng nhau",
    "tạo tích",
-   "diện tích",
+   "tỉ số diện tích",
    "cực trị"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=12 cm, AC=16 cm, BC=16 cm. Lấy D trên cạnh BC với BD=4 cm. Qua D kẻ DE∥ AB (E∈ AC), DF∥ AC (F∈ AB). Gọi M là giao điểm của BE và DF, N là giao điểm của CF và DE.",
-   "hoi": "a) Tính DE, DF. b) Tính EM/EB và DN/DE. c) Chứng minh MN∥ BC và tính MN. d) Chứng minh BF· CE=AF· AE. e) Chứng minh S_AFDE≤12 S_ABC khi D di chuyển trên BC. Khi nào xảy ra dấu bằng? f) Khi D di chuyển trên cạnh BC, chứng minh MN≤BC/4."
+   "cho": "Cho tam giác ABC, D thuộc cạnh BC. Qua D kẻ DE∥ AB (E∈ AC), DF∥ AC (F∈ AB). BE cắt DF tại M, CF cắt DE tại N.",
+   "hoi": "a) Chứng minh MN∥ BC và MN=BD· DC/BC. b) Chứng minh BF· CE=AF· AE. c) Chứng minh S_AFDE≤12 S_ABC và MN≤BC/4."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$DE\\parallel AB$: $\\dfrac{DE}{AB}=\\dfrac{CD}{CB}=\\dfrac{12}{16}$, nên $DE=9$ cm.",
+      "t": "Tam giác $BEC$, $DM\\parallel CE$: $\\dfrac{EM}{EB}=\\dfrac{CD}{CB}$. Tam giác $CFB$, $DN\\parallel FB$ và $DE\\parallel AB$: $\\dfrac{DN}{DE}=\\dfrac{BF}{AB}=\\dfrac{BD}{BC}$.",
       "d": 0.25
      },
      {
-      "t": "$DF\\parallel AC$: $\\dfrac{DF}{AC}=\\dfrac{BD}{BC}=\\dfrac{4}{16}$, nên $DF=4$ cm.",
+      "t": "Qua $M$ kẻ song song với $BC$ cắt $DE$ tại $N'$: $\\dfrac{EN'}{ED}=\\dfrac{EM}{EB}=\\dfrac{CD}{CB}$, nên $\\dfrac{DN'}{DE}=\\dfrac{BD}{BC}=\\dfrac{DN}{DE}$: $N'$ trùng $N$, $MN\\parallel BC$.",
+      "d": 0.25
+     },
+     {
+      "t": "$\\dfrac{MN}{BD}=\\dfrac{EM}{EB}=\\dfrac{DC}{BC}$, nên $MN=\\dfrac{BD\\cdot DC}{BC}$.",
       "d": 0.25
      }
     ]
@@ -2129,15 +1564,7 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Tam giác $BEC$ có $DM\\parallel CE$: $\\dfrac{BM}{BE}=\\dfrac{BD}{BC}=\\dfrac14$, nên $\\dfrac{EM}{EB}=\\dfrac34$.",
-      "d": 0.25
-     },
-     {
-      "t": "$AFDE$ là hình bình hành nên $AF=DE=9$ cm, $BF=3$ cm; tam giác $CFB$ có $DN\\parallel BF$: $\\dfrac{DN}{BF}=\\dfrac{CD}{CB}=\\dfrac34$, $DN=\\dfrac94$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{DN}{DE}=\\dfrac{9/4}{9}=\\dfrac14$.",
+      "t": "$\\dfrac{BF}{FA}=\\dfrac{BD}{DC}$, $\\dfrac{CE}{EA}=\\dfrac{CD}{DB}$; nhân vế: $BF\\cdot CE=AF\\cdot AE$.",
       "d": 0.25
      }
     ]
@@ -2146,70 +1573,15 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Qua $M$ kẻ đường thẳng song song với $BC$ cắt $DE$ tại $N'$. Tam giác $EBD$: $\\dfrac{EN'}{ED}=\\dfrac{EM}{EB}=\\dfrac34$, nên $\\dfrac{DN'}{DE}=\\dfrac14$.",
+      "t": "Đặt $k=\\dfrac{BD}{BC}$: $S_{AFDE}=\\left[1-k^2-(1-k)^2\\right]S_{ABC}=2k(1-k)S_{ABC}\\le\\dfrac12 S_{ABC}$.",
       "d": 0.25
      },
      {
-      "t": "Từ câu b, $\\dfrac{DN}{DE}=\\dfrac14=\\dfrac{DN'}{DE}$, nên $N'$ trùng $N$.",
+      "t": "$BD\\cdot DC\\le\\dfrac{BC^2}{4}$ nên $MN\\le\\dfrac{BC}{4}$; cả hai dấu bằng khi $D$ là trung điểm của $BC$.",
       "d": 0.25
      },
      {
-      "t": "Vậy $MN\\parallel BC$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{MN}{BD}=\\dfrac{EM}{EB}=\\dfrac34$, nên $MN=3$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "$DF\\parallel AC$: $\\dfrac{BF}{FA}=\\dfrac{BD}{DC}$; $DE\\parallel AB$: $\\dfrac{CE}{EA}=\\dfrac{CD}{DB}$.",
-      "d": 0.25
-     },
-     {
-      "t": "Nhân vế: $\\dfrac{BF}{FA}\\cdot\\dfrac{CE}{EA}=1$, tức là $BF\\cdot CE=AF\\cdot AE$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Đặt $k=\\dfrac{BD}{BC}$. $\\dfrac{S_{BFD}}{S_{BAD}}=\\dfrac{BF}{BA}=k$ và $\\dfrac{S_{BAD}}{S_{ABC}}=k$ nên $S_{BFD}=k^2S_{ABC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "Tương tự $S_{DEC}=(1-k)^2S_{ABC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$S_{AFDE}=\\left[1-k^2-(1-k)^2\\right]S_{ABC}=2k(1-k)\\,S_{ABC}\\le\\dfrac12 S_{ABC}$ vì $(2k-1)^2\\ge0$.",
-      "d": 0.25
-     },
-     {
-      "t": "Dấu bằng khi $k=\\dfrac12$, tức $D$ là trung điểm của $BC$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "Lập luận như câu c cho vị trí $D$ bất kì: $MN=BD\\cdot\\dfrac{EM}{EB}=\\dfrac{BD\\cdot DC}{BC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$BD\\cdot DC\\le\\dfrac{(BD+DC)^2}{4}=\\dfrac{BC^2}{4}$ nên $MN\\le\\dfrac{BC}{4}$; dấu bằng khi $D$ là trung điểm của $BC$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Ba cặp song song ($DE\\parallel AB$, $DF\\parallel AC$, $MN'\\parallel BC$) và Thalès đảo kiểu \"điểm trùng nhau\" — đúng tinh thần \"nếu dùng thạo Thalès đảo thì không cần đồng dạng\".",
+      "t": "💡 <i>Ý tưởng của bài:</i> Ba cặp song song và Thalès đảo kiểu \"điểm trùng nhau\" — không cần đồng dạng.",
       "d": 0
      }
     ]
@@ -2228,29 +1600,29 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-21 · Tỉ số qua nhiều cặp song song"
   },
-  "de": "Cho hình thang $ABCD$ ($AB\\parallel CD$) có $AB=6$ cm, $CD=12$ cm. Gọi $O$ là giao điểm của $AC$ và $BD$, $I$ là giao điểm của $AD$ và $BC$. Đường thẳng qua $O$ song song với $AB$ cắt $AD$, $BC$ lần lượt tại $M$, $N$. Gọi $E$, $F$ lần lượt là trung điểm của $AB$, $CD$.<br>a) Tính $\\dfrac{OA}{OC}$ và chứng minh $OA\\cdot OD=OB\\cdot OC$.<br>b) Chứng minh $OM=ON$ và tính $MN$.<br>c) Chứng minh $\\dfrac{2}{MN}=\\dfrac{1}{AB}+\\dfrac{1}{CD}$ (với mọi hình thang).<br>d) Chứng minh $A$ là trung điểm của $ID$.<br>e) Chứng minh $I$, $E$, $O$, $F$ thẳng hàng.<br>f) Chứng minh $\\dfrac{OE}{OF}=\\dfrac{IE}{IF}$.",
+  "de": "Cho hình thang $ABCD$ ($AB\\parallel CD$, $AB\\lt CD$). Gọi $O$ là giao điểm của $AC$ và $BD$, $I$ là giao điểm của $AD$ và $BC$. Đường thẳng qua $O$ song song với $AB$ cắt $AD$, $BC$ tại $M$, $N$. Gọi $E$, $F$ lần lượt là trung điểm của $AB$, $CD$.<br>a) Chứng minh $OM=ON$ và $\\dfrac{2}{MN}=\\dfrac{1}{AB}+\\dfrac{1}{CD}$.<br>b) Chứng minh $I$, $E$, $O$, $F$ thẳng hàng.<br>c) Chứng minh $\\dfrac{OE}{OF}=\\dfrac{IE}{IF}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-21</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M115.0,200.0 L285.0,200.0\"/><path d=\"M370.0,370.0 L30.0,370.0\"/><path d=\"M200.0,30.0 L30.0,370.0\"/><path d=\"M200.0,30.0 L370.0,370.0\"/><path d=\"M115.0,200.0 L370.0,370.0\"/><path d=\"M285.0,200.0 L30.0,370.0\"/><path d=\"M86.7,256.7 L313.3,256.7\"/><path d=\"M200.0,30.0 L200.0,370.0\" stroke-dasharray=\"5 4\"/></g><circle cx=\"115.0\" cy=\"200.0\" r=\"2\"/><text x=\"103.9\" y=\"198.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"285.0\" cy=\"200.0\" r=\"2\"/><text x=\"296.1\" y=\"198.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"370.0\" r=\"2\"/><text x=\"380.7\" y=\"382.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"30.0\" cy=\"370.0\" r=\"2\"/><text x=\"19.3\" y=\"382.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"200.0\" cy=\"256.7\" r=\"2\"/><text x=\"200.0\" y=\"274.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">O</text><circle cx=\"200.0\" cy=\"30.0\" r=\"2\"/><text x=\"200.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"86.7\" cy=\"256.7\" r=\"2\"/><text x=\"73.7\" y=\"262.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"313.3\" cy=\"256.7\" r=\"2\"/><text x=\"326.3\" y=\"262.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"200.0\" cy=\"200.0\" r=\"2\"/><text x=\"200.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"200.0\" cy=\"370.0\" r=\"2\"/><text x=\"200.0\" y=\"388.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text></svg>",
   "tu_khoa": [
-   "hình thang",
-   "Thalès chữ X",
+   "hình chữ X",
    "tổng nghịch đảo",
    "bổ đề hình thang",
-   "thẳng hàng"
+   "điểm trùng nhau",
+   "tỉ số bằng nhau"
   ],
   "cho_hoi": {
-   "cho": "Cho hình thang ABCD (AB∥ CD) có AB=6 cm, CD=12 cm. Gọi O là giao điểm của AC và BD, I là giao điểm của AD và BC. Đường thẳng qua O song song với AB cắt AD, BC lần lượt tại M, N. Gọi E, F lần lượt là trung điểm của AB, CD.",
-   "hoi": "a) Tính OA/OC và chứng minh OA· OD=OB· OC. b) Chứng minh OM=ON và tính MN. c) Chứng minh 2/MN=1/AB+1/CD (với mọi hình thang). d) Chứng minh A là trung điểm của ID. e) Chứng minh I, E, O, F thẳng hàng. f) Chứng minh OE/OF=IE/IF."
+   "cho": "Cho hình thang ABCD (AB∥ CD, AB CD). Gọi O là giao điểm của AC và BD, I là giao điểm của AD và BC. Đường thẳng qua O song song với AB cắt AD, BC tại M, N. Gọi E, F lần lượt là trung điểm của AB, CD.",
+   "hoi": "a) Chứng minh OM=ON và 2/MN=1/AB+1/CD. b) Chứng minh I, E, O, F thẳng hàng. c) Chứng minh OE/OF=IE/IF."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$AB\\parallel CD$, theo hệ quả định lí Thalès (hình chữ X): $\\dfrac{OA}{OC}=\\dfrac{OB}{OD}=\\dfrac{AB}{CD}=\\dfrac12$.",
+      "t": "$\\dfrac{OM}{CD}=\\dfrac{AO}{AC}=\\dfrac{BO}{BD}=\\dfrac{ON}{CD}$ (hệ quả; $\\dfrac{AO}{OC}=\\dfrac{BO}{OD}$ do hình chữ X) nên $OM=ON$.",
       "d": 0.25
      },
      {
-      "t": "Từ $\\dfrac{OA}{OC}=\\dfrac{OB}{OD}$ suy ra $OA\\cdot OD=OB\\cdot OC$.",
+      "t": "$\\dfrac{OM}{CD}=\\dfrac{AM}{AD}$, $\\dfrac{OM}{AB}=\\dfrac{DM}{DA}$, cộng lại: $\\dfrac{1}{OM}=\\dfrac{1}{AB}+\\dfrac{1}{CD}$; $MN=2OM$.",
       "d": 0.25
      }
     ]
@@ -2259,11 +1631,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Tam giác $ADC$ có $MO\\parallel DC$: $\\dfrac{MO}{DC}=\\dfrac{AO}{AC}=\\dfrac13$, nên $MO=4$ cm.",
+      "t": "$IF$ cắt $AB$ tại $E'$: $\\dfrac{AE'}{DF}=\\dfrac{IE'}{IF}=\\dfrac{E'B}{FC}$, $DF=FC$ nên $E'$ trùng $E$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $BDC$ có $ON\\parallel DC$: $\\dfrac{ON}{DC}=\\dfrac{BO}{BD}=\\dfrac13$, nên $ON=4$ cm. Vậy $OM=ON$, $MN=8$ cm.",
+      "t": "$EF$ cắt $AC$ tại $O'$: $\\dfrac{O'A}{O'C}=\\dfrac{AE}{CF}=\\dfrac{AB}{CD}=\\dfrac{OA}{OC}$, nên $O'$ trùng $O$.",
       "d": 0.25
      }
     ]
@@ -2272,62 +1644,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$\\dfrac{MO}{CD}=\\dfrac{AM}{AD}$ (tam giác $ADC$) và $\\dfrac{MO}{AB}=\\dfrac{DM}{DA}$ (tam giác $DAB$).",
+      "t": "$\\dfrac{OE}{OF}=\\dfrac{AE}{CF}$ (chữ X) và $\\dfrac{IE}{IF}=\\dfrac{AE}{DF}$ (tam giác $IDF$); $CF=DF$.",
       "d": 0.25
      },
      {
-      "t": "Cộng lại: $\\dfrac{MO}{CD}+\\dfrac{MO}{AB}=1$, nên $\\dfrac{1}{MO}=\\dfrac{1}{AB}+\\dfrac{1}{CD}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$MN=2MO$ nên $\\dfrac{2}{MN}=\\dfrac{1}{AB}+\\dfrac{1}{CD}$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "Tam giác $IDC$ có $AB\\parallel DC$: $\\dfrac{IA}{ID}=\\dfrac{AB}{DC}=\\dfrac12$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $A$ là trung điểm của $ID$ (tương tự $B$ là trung điểm của $IC$).",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Gọi $E'$ là giao điểm của $IF$ và $AB$: $\\dfrac{AE'}{DF}=\\dfrac{IE'}{IF}=\\dfrac{E'B}{FC}$; $DF=FC$ nên $AE'=E'B$, $E'$ trùng $E$. Vậy $I$, $E$, $F$ thẳng hàng.",
-      "d": 0.25
-     },
-     {
-      "t": "Gọi $O'$ là giao điểm của $EF$ và $AC$; $AE\\parallel CF$ nên $\\dfrac{O'A}{O'C}=\\dfrac{AE}{CF}=\\dfrac{AB}{CD}=\\dfrac{OA}{OC}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$O$, $O'$ cùng nằm trên đoạn $AC$ và chia $AC$ theo cùng tỉ số nên $O'$ trùng $O$: $O$ thuộc $EF$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{OE}{OF}=\\dfrac{AE}{CF}=\\dfrac12$ (chữ X, $AE\\parallel CF$).",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{IE}{IF}=\\dfrac{AE}{DF}=\\dfrac12$ (tam giác $IDF$, $AE\\parallel DF$). Vậy $\\dfrac{OE}{OF}=\\dfrac{IE}{IF}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Câu e là \"bổ đề hình thang\" chứng minh hoàn toàn bằng Thalès và kĩ thuật \"điểm trùng nhau\".",
+      "t": "💡 <i>Ý tưởng của bài:</i> Bổ đề hình thang chứng minh bằng Thalès và kĩ thuật \"điểm trùng nhau\"; câu c là hàng điểm điều hòa.",
       "d": 0
      }
     ]
@@ -2346,29 +1667,28 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-22 · Tỉ số qua nhiều cặp song song"
   },
-  "de": "Cho tứ giác lồi $ABCD$, $O$ là giao điểm của $AC$ và $BD$. Qua $A$ kẻ đường thẳng song song với $BC$ cắt $BD$ tại $E$; qua $B$ kẻ đường thẳng song song với $AD$ cắt $AC$ tại $F$.<br>a) Chứng minh $OE\\cdot OC=OA\\cdot OB$.<br>b) Chứng minh $OF\\cdot OD=OA\\cdot OB$.<br>c) Chứng minh $EF\\parallel CD$.<br>d) Gọi $I$, $K$ lần lượt là trung điểm của $EF$, $CD$. Chứng minh $O$, $I$, $K$ thẳng hàng.<br>e) Cho $OA=4$ cm, $OB=6$ cm, $OC=8$ cm, $OD=10$ cm. Tính $OE$, $OF$ và $\\dfrac{EF}{CD}$.",
+  "de": "Cho tứ giác lồi $ABCD$, $O$ là giao điểm của $AC$ và $BD$. Qua $A$ kẻ đường thẳng song song với $BC$ cắt $BD$ tại $E$; qua $B$ kẻ đường thẳng song song với $AD$ cắt $AC$ tại $F$.<br>a) Chứng minh $OE\\cdot OC=OF\\cdot OD=OA\\cdot OB$.<br>b) Chứng minh $EF\\parallel CD$.<br>c) Gọi $I$, $K$ lần lượt là trung điểm của $EF$, $CD$. Chứng minh $O$, $I$, $K$ thẳng hàng.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-22</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M30.0,264.3 L72.7,370.0\"/><path d=\"M72.7,370.0 L292.1,198.8\"/><path d=\"M292.1,198.8 L191.7,30.0\"/><path d=\"M191.7,30.0 L30.0,264.3\"/><path d=\"M30.0,264.3 L292.1,198.8\"/><path d=\"M72.7,370.0 L191.7,30.0\"/><path d=\"M30.0,264.3 L139.7,178.8\"/><path d=\"M72.7,370.0 L169.8,229.4\"/><path d=\"M139.7,178.8 L169.8,229.4\"/><path d=\"M117.4,242.5 L241.9,114.4\" stroke-dasharray=\"5 4\"/></g><circle cx=\"30.0\" cy=\"264.3\" r=\"2\"/><text x=\"18.3\" y=\"275.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"72.7\" cy=\"370.0\" r=\"2\"/><text x=\"66.9\" y=\"386.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"292.1\" cy=\"198.8\" r=\"2\"/><text x=\"305.1\" y=\"203.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"191.7\" cy=\"30.0\" r=\"2\"/><text x=\"194.3\" y=\"22.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"117.4\" cy=\"242.5\" r=\"2\"/><text x=\"108.1\" y=\"256.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">O</text><circle cx=\"139.7\" cy=\"178.8\" r=\"2\"/><text x=\"132.3\" y=\"173.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"169.8\" cy=\"229.4\" r=\"2\"/><text x=\"175.7\" y=\"246.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"154.7\" cy=\"204.1\" r=\"2\"/><text x=\"142.1\" y=\"212.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"241.9\" cy=\"114.4\" r=\"2\"/><text x=\"250.9\" y=\"110.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
   "tu_khoa": [
-   "tứ giác",
-   "Thalès chữ X",
+   "hình chữ X",
    "tạo tích",
    "Thalès đảo",
    "bổ đề hình thang"
   ],
   "cho_hoi": {
    "cho": "Cho tứ giác lồi ABCD, O là giao điểm của AC và BD. Qua A kẻ đường thẳng song song với BC cắt BD tại E; qua B kẻ đường thẳng song song với AD cắt AC tại F.",
-   "hoi": "a) Chứng minh OE· OC=OA· OB. b) Chứng minh OF· OD=OA· OB. c) Chứng minh EF∥ CD. d) Gọi I, K lần lượt là trung điểm của EF, CD. Chứng minh O, I, K thẳng hàng. e) Cho OA=4 cm, OB=6 cm, OC=8 cm, OD=10 cm. Tính OE, OF và EF/CD."
+   "hoi": "a) Chứng minh OE· OC=OF· OD=OA· OB. b) Chứng minh EF∥ CD. c) Gọi I, K lần lượt là trung điểm của EF, CD. Chứng minh O, I, K thẳng hàng."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$AE\\parallel BC$, theo hệ quả định lí Thalès (hình chữ X): $\\dfrac{OE}{OB}=\\dfrac{OA}{OC}$.",
+      "t": "$AE\\parallel BC$ (chữ X): $\\dfrac{OE}{OB}=\\dfrac{OA}{OC}$, nên $OE\\cdot OC=OA\\cdot OB$.",
       "d": 0.25
      },
      {
-      "t": "Suy ra $OE\\cdot OC=OA\\cdot OB$.",
+      "t": "$BF\\parallel AD$: $\\dfrac{OF}{OA}=\\dfrac{OB}{OD}$, nên $OF\\cdot OD=OA\\cdot OB$.",
       "d": 0.25
      }
     ]
@@ -2377,11 +1697,7 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$BF\\parallel AD$: $\\dfrac{OF}{OA}=\\dfrac{OB}{OD}$.",
-      "d": 0.25
-     },
-     {
-      "t": "Suy ra $OF\\cdot OD=OA\\cdot OB$.",
+      "t": "$\\dfrac{OE}{OD}=\\dfrac{OF}{OC}$ (từ câu a), $E\\in OD$, $F\\in OC$: Thalès đảo trong tam giác $ODC$ cho $EF\\parallel DC$.",
       "d": 0.25
      }
     ]
@@ -2390,41 +1706,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Từ a, b: $OE\\cdot OC=OF\\cdot OD$, nên $\\dfrac{OE}{OD}=\\dfrac{OF}{OC}$.",
+      "t": "$OK$ cắt $EF$ tại $I'$: $\\dfrac{EI'}{DK}=\\dfrac{OI'}{OK}=\\dfrac{I'F}{KC}$; $DK=KC$ nên $I'$ trùng $I$.",
       "d": 0.25
      },
      {
-      "t": "$E$ thuộc đoạn $OD$, $F$ thuộc đoạn $OC$, theo định lí Thalès đảo trong tam giác $ODC$: $EF\\parallel DC$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "d)",
-    "buoc": [
-     {
-      "t": "Gọi $I'$ là giao điểm của $OK$ và $EF$. Tam giác $ODK$ có $EI'\\parallel DK$: $\\dfrac{EI'}{DK}=\\dfrac{OI'}{OK}$; tam giác $OCK$ có $I'F\\parallel KC$: $\\dfrac{I'F}{KC}=\\dfrac{OI'}{OK}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$DK=KC$ nên $EI'=I'F$, $I'$ trùng $I$: $O$, $I$, $K$ thẳng hàng.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$OE=\\dfrac{OA\\cdot OB}{OC}=\\dfrac{24}{8}=3$ cm; $OF=\\dfrac{OA\\cdot OB}{OD}=\\dfrac{24}{10}=2{,}4$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{EF}{CD}=\\dfrac{OE}{OD}=\\dfrac{3}{10}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Hai cặp song song cho hai tích cùng bằng $OA\\cdot OB$; \"bắc cầu\" qua tích chung rồi dùng Thalès đảo cho cặp song song thứ ba.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hai cặp song song cho hai tích cùng bằng $OA\\cdot OB$; bắc cầu qua tích chung rồi Thalès đảo cho cặp thứ ba.",
       "d": 0
      }
     ]
@@ -2441,30 +1727,32 @@
   "moi": true,
   "nguon": {
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
-   "vi_tri": "Bài HN-23 · Tổ hợp nhiều kỹ năng"
+   "vi_tri": "Bài HN-23 · Tỉ số qua nhiều cặp song song"
   },
-  "de": "Cho tam giác $ABC$ có $BC=10$ cm, trung tuyến $AM$. Lấy $O$ trên đoạn $AM$ sao cho $AO=3\\,OM$. $BO$ cắt $AC$ tại $E$, $CO$ cắt $AB$ tại $F$. Gọi $K$ là điểm đối xứng với $O$ qua $M$.<br>a) Chứng minh $BOCK$ là hình bình hành.<br>b) Chứng minh $\\dfrac{AE}{AC}=\\dfrac{AF}{AB}=\\dfrac{AO}{AK}$, từ đó $EF\\parallel BC$.<br>c) $EF$ cắt $AM$ tại $N$. Chứng minh $N$ là trung điểm của $EF$.<br>d) Tính $\\dfrac{AF}{AB}$ và $EF$.<br>e) Chứng minh $OE\\cdot OC=OF\\cdot OB$.<br>f) Tính $\\dfrac{S_{OEF}}{S_{OBC}}$.",
+  "de": "Cho tam giác $ABC$, trung tuyến $AM$, $O$ là một điểm trên đoạn $AM$. $BO$ cắt $AC$ tại $E$, $CO$ cắt $AB$ tại $F$.<br>a) Chứng minh $EF\\parallel BC$.<br>b) Chứng minh $AM$ đi qua trung điểm của $EF$ và $OE\\cdot OC=OF\\cdot OB$.<br>c) Chứng minh $\\dfrac{AE}{EC}=\\dfrac{AF}{FB}=\\dfrac{AO}{2\\,OM}$.<br>d) Khi $AO=3\\,OM$, tính $\\dfrac{S_{OEF}}{S_{OBC}}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-23</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M98.0,30.0 L30.0,302.0\"/><path d=\"M30.0,302.0 L370.0,302.0\"/><path d=\"M370.0,302.0 L98.0,30.0\"/><path d=\"M98.0,30.0 L200.0,302.0\"/><path d=\"M30.0,302.0 L261.2,193.2\"/><path d=\"M370.0,302.0 L57.2,193.2\"/><path d=\"M261.2,193.2 L57.2,193.2\"/><path d=\"M30.0,302.0 L225.5,370.0\" stroke-dasharray=\"5 4\"/><path d=\"M370.0,302.0 L225.5,370.0\" stroke-dasharray=\"5 4\"/><path d=\"M200.0,302.0 L225.5,370.0\" stroke-dasharray=\"5 4\"/></g><circle cx=\"98.0\" cy=\"30.0\" r=\"2\"/><text x=\"93.4\" y=\"22.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"302.0\" r=\"2\"/><text x=\"18.2\" y=\"312.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"302.0\" r=\"2\"/><text x=\"382.3\" y=\"311.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"302.0\" r=\"2\"/><text x=\"204.6\" y=\"319.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"174.5\" cy=\"234.0\" r=\"2\"/><text x=\"169.9\" y=\"226.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">O</text><circle cx=\"261.2\" cy=\"193.2\" r=\"2\"/><text x=\"272.9\" y=\"192.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">E</text><circle cx=\"57.2\" cy=\"193.2\" r=\"2\"/><text x=\"45.0\" y=\"193.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">F</text><circle cx=\"159.2\" cy=\"193.2\" r=\"2\"/><text x=\"154.6\" y=\"186.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"225.5\" cy=\"370.0\" r=\"2\"/><text x=\"230.1\" y=\"387.2\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
   "tu_khoa": [
-   "dựng điểm đối xứng",
+   "dựng điểm phụ",
    "hình bình hành",
    "bắc cầu tỉ số",
    "Thalès đảo",
-   "bổ đề hình thang",
-   "hình chữ X",
    "tạo tích",
-   "diện tích"
+   "tỉ số đẹp"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có BC=10 cm, trung tuyến AM. Lấy O trên đoạn AM sao cho AO=3\\,OM. BO cắt AC tại E, CO cắt AB tại F. Gọi K là điểm đối xứng với O qua M.",
-   "hoi": "a) Chứng minh BOCK là hình bình hành. b) Chứng minh AE/AC=AF/AB=AO/AK, từ đó EF∥ BC. c) EF cắt AM tại N. Chứng minh N là trung điểm của EF. d) Tính AF/AB và EF. e) Chứng minh OE· OC=OF· OB. f) Tính S_OEFS_OBC."
+   "cho": "Cho tam giác ABC, trung tuyến AM, O là một điểm trên đoạn AM. BO cắt AC tại E, CO cắt AB tại F.",
+   "hoi": "a) Chứng minh EF∥ BC. b) Chứng minh AM đi qua trung điểm của EF và OE· OC=OF· OB. c) Chứng minh AE/EC=AF/FB=AO/2\\,OM. d) Khi AO=3\\,OM, tính S_OEFS_OBC."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$M$ là trung điểm của $BC$ và của $OK$ nên tứ giác $BOCK$ có hai đường chéo cắt nhau tại trung điểm mỗi đường: $BOCK$ là hình bình hành.",
+      "t": "Lấy $K$ đối xứng với $O$ qua $M$: $BOCK$ là hình bình hành, $OE\\parallel KC$, $OF\\parallel KB$.",
+      "d": 0.25
+     },
+     {
+      "t": "$\\dfrac{AE}{AC}=\\dfrac{AO}{AK}=\\dfrac{AF}{AB}$; theo Thalès đảo $EF\\parallel BC$.",
       "d": 0.25
      }
     ]
@@ -2473,15 +1761,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$OE\\parallel KC$ (vì $BO\\parallel KC$); trong tam giác $AKC$: $\\dfrac{AE}{AC}=\\dfrac{AO}{AK}$.",
+      "t": "$EF$ cắt $AM$ tại $N$: $\\dfrac{NF}{MB}=\\dfrac{AN}{AM}=\\dfrac{NE}{MC}$, $MB=MC$ nên $NE=NF$.",
       "d": 0.25
      },
      {
-      "t": "$OF\\parallel KB$; trong tam giác $AKB$: $\\dfrac{AF}{AB}=\\dfrac{AO}{AK}$.",
-      "d": 0.25
-     },
-     {
-      "t": "Vậy $\\dfrac{AE}{AC}=\\dfrac{AF}{AB}$, theo định lí Thalès đảo: $EF\\parallel BC$.",
+      "t": "$EF\\parallel BC$ (chữ X tại $O$): $\\dfrac{OE}{OB}=\\dfrac{OF}{OC}$, nên $OE\\cdot OC=OF\\cdot OB$.",
       "d": 0.25
      }
     ]
@@ -2490,11 +1774,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$NF\\parallel MB$, $NE\\parallel MC$: $\\dfrac{NF}{MB}=\\dfrac{AN}{AM}=\\dfrac{NE}{MC}$ (hệ quả định lí Thalès).",
+      "t": "$AK=AO+2\\,OM$ nên $\\dfrac{AE}{AC}=\\dfrac{AO}{AO+2OM}$.",
       "d": 0.25
      },
      {
-      "t": "$MB=MC$ nên $NF=NE$.",
+      "t": "Suy ra $\\dfrac{AE}{EC}=\\dfrac{AO}{2\\,OM}$; tương tự $\\dfrac{AF}{FB}=\\dfrac{AO}{2\\,OM}$.",
       "d": 0.25
      }
     ]
@@ -2503,41 +1787,15 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$OK=2\\,OM$, $AK=AO+OK=5\\,OM$, nên $\\dfrac{AF}{AB}=\\dfrac{AO}{AK}=\\dfrac35$.",
+      "t": "$\\dfrac{EF}{BC}=\\dfrac{AE}{AC}=\\dfrac35$, $\\dfrac{OE}{OB}=\\dfrac{OF}{OC}=\\dfrac35$.",
       "d": 0.25
      },
      {
-      "t": "$\\dfrac{EF}{BC}=\\dfrac{AF}{AB}=\\dfrac35$, nên $EF=6$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$EF\\parallel BC$, $BE$ cắt $CF$ tại $O$ (hình chữ X): $\\dfrac{OE}{OB}=\\dfrac{OF}{OC}=\\dfrac{EF}{BC}$.",
+      "t": "$\\dfrac{S_{OEF}}{S_{OBC}}=\\dfrac{OF}{OC}\\cdot\\dfrac{OE}{OB}=\\dfrac{9}{25}$ (hai lần chung đường cao).",
       "d": 0.25
      },
      {
-      "t": "Suy ra $OE\\cdot OC=OF\\cdot OB$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$\\dfrac{S_{OEF}}{S_{OEC}}=\\dfrac{OF}{OC}=\\dfrac35$, $\\dfrac{S_{OEC}}{S_{OBC}}=\\dfrac{OE}{OB}=\\dfrac35$ (chung đường cao).",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{S_{OEF}}{S_{OBC}}=\\dfrac35\\cdot\\dfrac35=\\dfrac{9}{25}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Không có đường song song nào sẵn trong đề: dựng điểm $K$ đối xứng để \"sinh\" ra hai cặp song song, bắc cầu qua tỉ số chung $\\dfrac{AO}{AK}$ rồi mới dùng Thalès đảo.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Không có đường song song nào sẵn: dựng điểm đối xứng để \"sinh\" hai cặp song song, bắc cầu qua $\\dfrac{AO}{AK}$ rồi Thalès đảo.",
       "d": 0
      }
     ]
@@ -2556,30 +1814,33 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-24 · Tổ hợp nhiều kỹ năng"
   },
-  "de": "Cho hình thang $ABCD$ ($AB\\parallel CD$) có $AB=4$ cm, $CD=12$ cm, $AD=6$ cm, $BC=8$ cm. Các phân giác của góc $A$ và góc $D$ cắt nhau tại $I$; các phân giác của góc $B$ và góc $C$ cắt nhau tại $J$. Gọi $M$, $N$ lần lượt là trung điểm của $AD$, $BC$.<br>a) Chứng minh $AI\\perp DI$.<br>b) Tia $AI$ cắt $DC$ tại $K$. Chứng minh tam giác $ADK$ cân và $I$ là trung điểm của $AK$.<br>c) Chứng minh $I$ nằm trên đường trung bình $MN$ và $MI=\\dfrac{AD}{2}$.<br>d) Tính $MN$, $MI$, $NJ$, $IJ$.<br>e) Gọi $O$ là giao điểm của $AC$ và $BD$. Đường thẳng qua $O$ song song với $AB$ cắt $AD$, $BC$ lần lượt tại $E$, $F$. Tính $EF$ và chứng minh $EF\\le MN$ với mọi hình thang.",
+  "de": "Cho hình thang $ABCD$ ($AB\\parallel CD$). Các phân giác của góc $A$ và góc $D$ cắt nhau tại $I$; các phân giác của góc $B$ và góc $C$ cắt nhau tại $J$. Gọi $M$, $N$ lần lượt là trung điểm của $AD$, $BC$.<br>a) Chứng minh $AI\\perp DI$ và $I$ nằm trên $MN$.<br>b) Giả sử $I$ nằm giữa $M$ và $J$. Chứng minh $IJ=\\dfrac{AB+CD-AD-BC}{2}$.<br>c) Đường thẳng qua giao điểm $O$ của hai đường chéo song song với $AB$ cắt $AD$, $BC$ tại $E$, $F$. Chứng minh $EF\\le MN$.<br>d) Cho $AB=4$ cm, $CD=12$ cm, $AD=6$ cm, $BC=8$ cm. Tính $IJ$, $EF$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 218\" role=\"img\"><title>Hình HN-24</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M93.8,30.0 L207.1,30.0\"/><path d=\"M207.1,30.0 L370.0,187.6\"/><path d=\"M370.0,187.6 L30.0,187.6\"/><path d=\"M30.0,187.6 L93.8,30.0\"/><path d=\"M93.8,30.0 L200.0,187.6\"/><path d=\"M30.0,187.6 L146.9,108.8\"/><path d=\"M207.1,30.0 L175.2,108.8\"/><path d=\"M370.0,187.6 L175.2,108.8\"/><path d=\"M61.9,108.8 L288.5,108.8\"/></g><circle cx=\"93.8\" cy=\"30.0\" r=\"2\"/><text x=\"84.9\" y=\"25.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"207.1\" cy=\"30.0\" r=\"2\"/><text x=\"211.6\" y=\"22.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"370.0\" cy=\"187.6\" r=\"2\"/><text x=\"382.2\" y=\"197.0\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"30.0\" cy=\"187.6\" r=\"2\"/><text x=\"18.3\" y=\"198.3\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"146.9\" cy=\"108.8\" r=\"2\"/><text x=\"134.5\" y=\"109.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"175.2\" cy=\"108.8\" r=\"2\"/><text x=\"175.8\" y=\"100.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">J</text><circle cx=\"61.9\" cy=\"108.8\" r=\"2\"/><text x=\"48.9\" y=\"112.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text><circle cx=\"288.5\" cy=\"108.8\" r=\"2\"/><text x=\"301.5\" y=\"112.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">N</text><circle cx=\"200.0\" cy=\"187.6\" r=\"2\"/><text x=\"204.4\" y=\"204.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">K</text></svg>",
   "tu_khoa": [
    "phân giác",
-   "tam giác cân",
+   "tam giác cân ẩn",
    "đường trung bình hình thang",
-   "hình chữ X",
    "tổng nghịch đảo",
-   "biến đổi góc"
+   "bất đẳng thức"
   ],
   "cho_hoi": {
-   "cho": "Cho hình thang ABCD (AB∥ CD) có AB=4 cm, CD=12 cm, AD=6 cm, BC=8 cm. Các phân giác của góc A và góc D cắt nhau tại I; các phân giác của góc B và góc C cắt nhau tại J. Gọi M, N lần lượt là trung điểm của AD, BC.",
-   "hoi": "a) Chứng minh AI⊥ DI. b) Tia AI cắt DC tại K. Chứng minh tam giác ADK cân và I là trung điểm của AK. c) Chứng minh I nằm trên đường trung bình MN và MI=AD/2. d) Tính MN, MI, NJ, IJ. e) Gọi O là giao điểm của AC và BD. Đường thẳng qua O song song với AB cắt AD, BC lần lượt tại E, F. Tính EF và chứng minh EF≤ MN với mọi hình thang."
+   "cho": "Cho hình thang ABCD (AB∥ CD). Các phân giác của góc A và góc D cắt nhau tại I; các phân giác của góc B và góc C cắt nhau tại J. Gọi M, N lần lượt là trung điểm của AD, BC.",
+   "hoi": "a) Chứng minh AI⊥ DI và I nằm trên MN. b) Giả sử I nằm giữa M và J. Chứng minh IJ=AB+CD-AD-BC/2. c) Đường thẳng qua giao điểm O của hai đường chéo song song với AB cắt AD, BC tại E, F. Chứng minh EF≤ MN. d) Cho AB=4 cm, CD=12 cm, AD=6 cm, BC=8 cm. Tính IJ, EF."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$AB\\parallel CD$ nên $\\widehat{BAD}+\\widehat{ADC}=180^\\circ$ (hai góc trong cùng phía).",
+      "t": "$\\widehat{IAD}+\\widehat{IDA}=\\dfrac12\\left(\\widehat{BAD}+\\widehat{ADC}\\right)=90^\\circ$ nên $AI\\perp DI$.",
       "d": 0.25
      },
      {
-      "t": "$\\widehat{IAD}+\\widehat{IDA}=\\dfrac12\\left(\\widehat{BAD}+\\widehat{ADC}\\right)=90^\\circ$, nên $\\widehat{AID}=90^\\circ$.",
+      "t": "Tia $AI$ cắt $DC$ tại $K$: $\\widehat{AKD}=\\widehat{KAB}=\\widehat{KAD}$ nên tam giác $ADK$ cân tại $D$; $DI$ là phân giác nên $I$ là trung điểm của $AK$.",
+      "d": 0.25
+     },
+     {
+      "t": "$MI$ là đường trung bình của tam giác $ADK$: $MI\\parallel DC$, $MI=\\dfrac{AD}{2}$, nên $I$ thuộc đường trung bình $MN$.",
       "d": 0.25
      }
     ]
@@ -2588,11 +1849,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "$AB\\parallel DK$ nên $\\widehat{AKD}=\\widehat{KAB}$ (so le trong) $=\\widehat{KAD}$: tam giác $ADK$ cân tại $D$, $DK=DA=6$ cm.",
+      "t": "Tương tự $J\\in MN$, $NJ=\\dfrac{BC}{2}$; $MN=\\dfrac{AB+CD}{2}$.",
       "d": 0.25
      },
      {
-      "t": "$DI$ là phân giác của tam giác cân nên cũng là đường trung tuyến: $I$ là trung điểm của $AK$.",
+      "t": "$IJ=MN-MI-NJ=\\dfrac{AB+CD-AD-BC}{2}$.",
       "d": 0.25
      }
     ]
@@ -2601,11 +1862,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "$MI$ là đường trung bình của tam giác $ADK$ nên $MI\\parallel DK$ và $MI=\\dfrac{DK}{2}=\\dfrac{AD}{2}$.",
+      "t": "Như bài HN-21: $EF=\\dfrac{2\\,AB\\cdot CD}{AB+CD}$.",
       "d": 0.25
      },
      {
-      "t": "Qua $M$ chỉ có một đường thẳng song song với $DC$, đó là đường trung bình $MN$ của hình thang, nên $I\\in MN$.",
+      "t": "$\\dfrac{2ab}{a+b}\\le\\dfrac{a+b}{2}\\iff(a-b)^2\\ge0$, nên $EF\\le MN$.",
       "d": 0.25
      }
     ]
@@ -2614,36 +1875,15 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "$MN=\\dfrac{AB+CD}{2}=8$ cm; $MI=\\dfrac{AD}{2}=3$ cm.",
+      "t": "$IJ=\\dfrac{4+12-6-8}{2}=1$ cm.",
       "d": 0.25
      },
      {
-      "t": "Tương tự $J\\in MN$ và $NJ=\\dfrac{BC}{2}=4$ cm.",
+      "t": "$EF=\\dfrac{2\\cdot 4\\cdot 12}{16}=6$ cm.",
       "d": 0.25
      },
      {
-      "t": "$IJ=MN-MI-NJ=8-3-4=1$ cm.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "$AB\\parallel CD$ (hình chữ X): $\\dfrac{OA}{OC}=\\dfrac{AB}{CD}=\\dfrac13$; $\\dfrac{OE}{CD}=\\dfrac{AO}{AC}=\\dfrac14$ nên $OE=3$ cm, tương tự $OF=3$ cm, $EF=6$ cm.",
-      "d": 0.25
-     },
-     {
-      "t": "Tổng quát (như bài HN-21): $\\dfrac{1}{OE}=\\dfrac1{AB}+\\dfrac1{CD}$ nên $EF=\\dfrac{2\\,AB\\cdot CD}{AB+CD}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\dfrac{2ab}{a+b}\\le\\dfrac{a+b}{2}\\iff(a-b)^2\\ge0$, nên $EF\\le MN$; dấu bằng khi $AB=CD$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Bốn phân giác trong hình thang cho bốn tam giác cân \"ẩn\"; đường trung bình gom các trung điểm lại; câu e so sánh hai đoạn song song đặc biệt của hình thang.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Bốn phân giác trong hình thang cho bốn tam giác cân \"ẩn\"; đường trung bình gom các trung điểm lại.",
       "d": 0
      }
     ]
@@ -2662,7 +1902,7 @@
    "tai_lieu": "Bổ trợ hình nâng cao HK1 Toán 8 (2026–2027)",
    "vi_tri": "Bài HN-25 · Tổ hợp nhiều kỹ năng"
   },
-  "de": "Cho tam giác $ABC$ có $AB=6$ cm, $AC=9$ cm, $BC=10$ cm. Các phân giác trong của góc $B$, góc $C$ cắt nhau tại $I$; các phân giác ngoài tại $B$, tại $C$ cắt nhau tại $J$. Gọi $M$ là trung điểm của $IJ$, $D$ là giao điểm của $AI$ và $BC$.<br>a) Chứng minh $BI\\perp BJ$ và $CI\\perp CJ$.<br>b) Chứng minh $A$, $I$, $J$ thẳng hàng.<br>c) Chứng minh $MB=MC=MI=MJ$.<br>d) Chứng minh $\\dfrac{AI}{ID}=\\dfrac{AJ}{JD}$ và tính tỉ số đó.<br>e) Chứng minh $MI^2=MD\\cdot MA$, từ đó $MB^2=MD\\cdot MA$.<br>f) Chứng minh $\\widehat{MBC}=\\widehat{BAD}$.",
+  "de": "Cho tam giác $ABC$. Các phân giác trong của góc $B$, $C$ cắt nhau tại $I$; các phân giác ngoài tại $B$, $C$ cắt nhau tại $J$. Gọi $M$ là trung điểm của $IJ$, $D$ là giao điểm của $AI$ và $BC$.<br>a) Chứng minh $A$, $I$, $J$ thẳng hàng và $MB=MC=MI=MJ$.<br>b) Chứng minh $\\dfrac{AI}{ID}=\\dfrac{AJ}{JD}$.<br>c) Chứng minh $MB^2=MD\\cdot MA$.<br>d) Chứng minh $\\widehat{MBC}=\\widehat{BAD}$.",
   "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"><title>Hình HN-25</title><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><path d=\"M88.4,30.0 L30.0,143.3\"/><path d=\"M30.0,143.3 L242.5,143.3\"/><path d=\"M242.5,143.3 L88.4,30.0\"/><path d=\"M88.4,30.0 L168.1,370.0\"/><path d=\"M30.0,143.3 L104.4,98.0\"/><path d=\"M242.5,143.3 L104.4,98.0\"/><path d=\"M30.0,143.3 L168.1,370.0\"/><path d=\"M242.5,143.3 L168.1,370.0\"/><path d=\"M136.3,234.0 L30.0,143.3\"/><path d=\"M136.3,234.0 L242.5,143.3\"/></g><circle cx=\"88.4\" cy=\"30.0\" r=\"2\"/><text x=\"85.0\" y=\"22.5\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">A</text><circle cx=\"30.0\" cy=\"143.3\" r=\"2\"/><text x=\"17.3\" y=\"145.4\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">B</text><circle cx=\"242.5\" cy=\"143.3\" r=\"2\"/><text x=\"255.3\" y=\"145.8\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">C</text><circle cx=\"104.4\" cy=\"98.0\" r=\"2\"/><text x=\"100.4\" y=\"90.6\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">I</text><circle cx=\"168.1\" cy=\"370.0\" r=\"2\"/><text x=\"170.7\" y=\"387.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">J</text><circle cx=\"115.0\" cy=\"143.3\" r=\"2\"/><text x=\"109.2\" y=\"136.7\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">D</text><circle cx=\"136.3\" cy=\"234.0\" r=\"2\"/><text x=\"138.1\" y=\"251.9\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" font-style=\"italic\">M</text></svg>",
   "tu_khoa": [
    "phân giác trong",
@@ -2670,22 +1910,22 @@
    "giao điểm ba phân giác",
    "trung tuyến tam giác vuông",
    "tạo tích",
-   "biến đổi góc"
+   "góc ngoài"
   ],
   "cho_hoi": {
-   "cho": "Cho tam giác ABC có AB=6 cm, AC=9 cm, BC=10 cm. Các phân giác trong của góc B, góc C cắt nhau tại I; các phân giác ngoài tại B, tại C cắt nhau tại J. Gọi M là trung điểm của IJ, D là giao điểm của AI và BC.",
-   "hoi": "a) Chứng minh BI⊥ BJ và CI⊥ CJ. b) Chứng minh A, I, J thẳng hàng. c) Chứng minh MB=MC=MI=MJ. d) Chứng minh AI/ID=AJ/JD và tính tỉ số đó. e) Chứng minh MI²=MD· MA, từ đó MB²=MD· MA. f) Chứng minh ∠MBC=∠BAD."
+   "cho": "Cho tam giác ABC. Các phân giác trong của góc B, C cắt nhau tại I; các phân giác ngoài tại B, C cắt nhau tại J. Gọi M là trung điểm của IJ, D là giao điểm của AI và BC.",
+   "hoi": "a) Chứng minh A, I, J thẳng hàng và MB=MC=MI=MJ. b) Chứng minh AI/ID=AJ/JD. c) Chứng minh MB²=MD· MA. d) Chứng minh ∠MBC=∠BAD."
   },
   "y": [
    {
     "nhan": "a)",
     "buoc": [
      {
-      "t": "$BI$, $BJ$ là phân giác của hai góc kề bù tại đỉnh $B$ nên $BI\\perp BJ$.",
+      "t": "$J$ cách đều $AB$, $BC$, $CA$ nên thuộc phân giác góc $A$; $AI$ cũng là phân giác góc $A$: $A$, $I$, $J$ thẳng hàng.",
       "d": 0.25
      },
      {
-      "t": "Tương tự tại đỉnh $C$: $CI\\perp CJ$.",
+      "t": "$BI\\perp BJ$, $CI\\perp CJ$ (phân giác hai góc kề bù); trung tuyến các tam giác vuông $IBJ$, $ICJ$: $MB=MC=MI=MJ$.",
       "d": 0.25
      }
     ]
@@ -2694,15 +1934,11 @@
     "nhan": "b)",
     "buoc": [
      {
-      "t": "Ba đường phân giác trong đồng quy nên $AI$ là phân giác của góc $BAC$.",
+      "t": "Trong tam giác $ABD$: $BI$ là phân giác trong, $BJ$ là phân giác ngoài tại $B$.",
       "d": 0.25
      },
      {
-      "t": "$J$ nằm trên phân giác ngoài tại $B$ nên cách đều hai đường thẳng $AB$, $BC$; nằm trên phân giác ngoài tại $C$ nên cách đều $BC$, $CA$.",
-      "d": 0.25
-     },
-     {
-      "t": "Do đó $J$ cách đều hai cạnh của góc $BAC$ và nằm trong góc đó, nên $J$ thuộc phân giác $AI$: $A$, $I$, $J$ thẳng hàng.",
+      "t": "$\\dfrac{AI}{ID}=\\dfrac{BA}{BD}=\\dfrac{AJ}{JD}$.",
       "d": 0.25
      }
     ]
@@ -2711,11 +1947,11 @@
     "nhan": "c)",
     "buoc": [
      {
-      "t": "Tam giác $IBJ$ vuông tại $B$, $BM$ là trung tuyến nên $MB=MI=MJ=\\dfrac{IJ}{2}$.",
+      "t": "Thứ tự $A$, $I$, $D$, $M$, $J$; đặt $MI=MJ=t$, $MD=s$, $MA=r$: $(r-t)(t+s)=(r+t)(t-s)$.",
       "d": 0.25
      },
      {
-      "t": "Tam giác $ICJ$ vuông tại $C$, $CM$ là trung tuyến nên $MC=\\dfrac{IJ}{2}$. Vậy $MB=MC=MI=MJ$.",
+      "t": "Rút gọn: $t^2=rs$, tức $MB^2=MI^2=MD\\cdot MA$.",
       "d": 0.25
      }
     ]
@@ -2724,53 +1960,15 @@
     "nhan": "d)",
     "buoc": [
      {
-      "t": "Trong tam giác $ABD$: $BI$ là phân giác trong nên $\\dfrac{AI}{ID}=\\dfrac{BA}{BD}$.",
+      "t": "$MB=MI$ nên $\\widehat{MBI}=\\widehat{MIB}=\\widehat{IAB}+\\widehat{IBA}$ (góc ngoài tam giác $ABI$).",
       "d": 0.25
      },
      {
-      "t": "$BJ$ là phân giác ngoài tại $B$ của tam giác $ABD$ nên $\\dfrac{JA}{JD}=\\dfrac{BA}{BD}$. Vậy $\\dfrac{AI}{ID}=\\dfrac{AJ}{JD}$.",
+      "t": "$\\widehat{MBI}=\\widehat{IBD}+\\widehat{DBM}$, $\\widehat{IBA}=\\widehat{IBD}$ nên $\\widehat{DBM}=\\widehat{IAB}$.",
       "d": 0.25
      },
      {
-      "t": "$\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=\\dfrac23$ nên $BD=4$ cm, và $\\dfrac{AI}{ID}=\\dfrac{6}{4}=\\dfrac32$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "e)",
-    "buoc": [
-     {
-      "t": "Các điểm theo thứ tự $A$, $I$, $D$, $M$, $J$. Đặt $MI=MJ=t$, $MD=s$, $MA=r$: $AI=r-t$, $ID=t-s$, $AJ=r+t$, $JD=t+s$.",
-      "d": 0.25
-     },
-     {
-      "t": "Từ câu d: $(r-t)(t+s)=(r+t)(t-s)$.",
-      "d": 0.25
-     },
-     {
-      "t": "Khai triển và rút gọn được $t^2=rs$, tức là $MI^2=MD\\cdot MA$; mà $MB=MI$ nên $MB^2=MD\\cdot MA$.",
-      "d": 0.25
-     }
-    ]
-   },
-   {
-    "nhan": "f)",
-    "buoc": [
-     {
-      "t": "$MB=MI$ nên $\\widehat{MBI}=\\widehat{MIB}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\widehat{MIB}=\\widehat{IAB}+\\widehat{IBA}$ (góc ngoài tam giác $ABI$); $\\widehat{MBI}=\\widehat{IBD}+\\widehat{DBM}$.",
-      "d": 0.25
-     },
-     {
-      "t": "$\\widehat{IBA}=\\widehat{IBD}$ nên $\\widehat{DBM}=\\widehat{IAB}$, tức là $\\widehat{MBC}=\\widehat{BAD}$.",
-      "d": 0.25
-     },
-     {
-      "t": "💡 <i>Ý tưởng của bài:</i> Hạ cấp \"bổ đề điểm chính giữa cung\" của lớp 9: trung điểm $M$ của $IJ$ chính là điểm chính giữa cung $BC$, câu e, f là tiếp tuyến và phương tích — nhưng ở đây chỉ cần phân giác và trung tuyến tam giác vuông.",
+      "t": "💡 <i>Ý tưởng của bài:</i> Hạ cấp \"bổ đề điểm chính giữa cung\": $M$ cách đều $B$, $C$, $I$, $J$; câu c, d là tiếp tuyến và phương tích — chỉ cần phân giác và trung tuyến tam giác vuông.",
       "d": 0
      }
     ]
