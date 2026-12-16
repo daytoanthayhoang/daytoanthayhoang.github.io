@@ -17,7 +17,7 @@
   $('meta').innerHTML = `<span class="chip muc">${cau.muc}</span><span class="chip">${HK1.diem(cau.diem)} điểm</span><span class="chip">Gợi ý ${cau.phut} phút</span><span class="chip">${HK1.nam[Q.nam].ten}</span>`;
   if (cau.ghiChu) $('meta').insertAdjacentHTML('afterend', `<div style="margin-top:8px;font-size:.88rem;background:rgba(255,255,255,.15);border-radius:8px;padding:6px 10px">📌 ${cau.ghiChu}</div>`);
 
-  function veThongKe() { const t = tk(), c = chuoiTk(); $('thongke').innerHTML = `Dạng này: đã luyện <b>${t.lan}</b> lần · Điểm tự chấm <b>${HK1.diem(t.dat)}/${HK1.diem(t.toi)}</b><br>Chuỗi đúng liên tiếp (mọi dạng) <b>${c.chuoi}</b> 🔥 · Kỷ lục <b>${c.kyLuc}</b> 🏆`; }
+  function veThongKe() { const t = tk(), c = chuoiTk(); $('thongke').innerHTML = `Dạng này: đã luyện <b>${t.lan}</b> lần · Điểm tự chấm <b>${HK1.diem(t.dat)}/${HK1.diem(t.toi)}</b> · Chuỗi dạng này <b>${t.chuoi || 0}</b> 🔥 · Kỷ lục <b>${t.kyLuc || 0}</b> 🏆<br>Chuỗi chung (mọi dạng) <b>${c.chuoi}</b> 🔥 · Kỷ lục <b>${c.kyLuc}</b> 🏆`; }
 
   function veChon() {
     const B = HK1.bank[Q.slot] || [];
@@ -100,7 +100,8 @@
     HK1.toan($('trudiem')); ghi(dat, toi);
   }
   function ghi(dat, toi) {
-    const t = tk(); t.lan++; t.dat += dat; t.toi += toi; luuTk(t);
+    const t = tk(); t.lan++; t.dat += dat; t.toi += toi;
+    t.chuoi = dat === toi ? (t.chuoi || 0) + 1 : 0; t.kyLuc = Math.max(t.kyLuc || 0, t.chuoi); luuTk(t);
     const c = chuoiTk(); c.chuoi = dat === toi ? c.chuoi + 1 : 0; c.kyLuc = Math.max(c.kyLuc || 0, c.chuoi); luuChuoi(c);
     veThongKe();
   }
