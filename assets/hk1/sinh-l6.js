@@ -56,22 +56,29 @@
 
   // Câu 4: bảng biểu diễn
   G['L6-TN4'] = () => {
+    // Mỗi dòng: [tên, giá trị nhỏ nhất, lớn nhất] — dấu và độ lớn phải hợp thực tế
     const ctx = pick([
-      { cot: ['Tháng', 'Kết quả kinh doanh', 'Số nguyên biểu diễn lợi nhuận (triệu đồng)'], hang: ['Tháng 9', 'Tháng 10', 'Tháng 11', 'Tháng 12'], duong: 'Lãi', am: 'Lỗ', dv: 'triệu đồng' },
-      { cot: ['Địa điểm', 'Độ cao so với mực nước biển', 'Số nguyên biểu diễn (m)'], hang: ['Đỉnh đồi', 'Đáy hồ', 'Tàu ngầm', 'Khinh khí cầu'], duong: 'Cao hơn mực nước biển', am: 'Thấp hơn mực nước biển', dv: 'm', mo: (d, v) => (d ? 'Cao hơn' : 'Thấp hơn') + ' mực nước biển ' + v + ' m' },
-      { cot: ['Thành phố', 'Nhiệt độ', 'Số nguyên biểu diễn (°C)'], hang: ['Mát-xcơ-va', 'Sa Pa', 'Bắc Kinh', 'Tô-ky-ô'], duong: 'Trên 0 °C', am: 'Dưới 0 °C', dv: '°C', mo: (d, v) => v + ' °C ' + (d ? 'trên' : 'dưới') + ' 0 °C' },
-      { cot: ['Bạn', 'Tình trạng tài khoản', 'Số nguyên biểu diễn (nghìn đồng)'], hang: ['An', 'Bình', 'Chi', 'Dũng'], duong: 'Có', am: 'Nợ', dv: 'nghìn đồng' }
+      { cot: ['Tháng', 'Kết quả kinh doanh', 'Số nguyên biểu diễn lợi nhuận (triệu đồng)'], hang: [['Tháng 9', -40, 40], ['Tháng 10', -40, 40], ['Tháng 11', -40, 40], ['Tháng 12', -40, 40]], duong: 'Lãi', am: 'Lỗ', dv: 'triệu đồng' },
+      { cot: ['Vị trí', 'Độ cao so với mực nước biển', 'Số nguyên biểu diễn (m)'],
+        nhom: [[['Đỉnh đồi', 60, 300], ['Khinh khí cầu', 200, 900], ['Con diều đang bay', 20, 80], ['Ngọn hải đăng', 20, 60]],
+               [['Đáy hồ', -25, -4], ['Tàu ngầm', -300, -50], ['Thợ lặn', -40, -5], ['Rạn san hô', -60, -10]]],
+        duong: 'Cao hơn mực nước biển', am: 'Thấp hơn mực nước biển', dv: 'm', mo: (d, v) => (d ? 'Cao hơn' : 'Thấp hơn') + ' mực nước biển ' + v + ' m' },
+      { cot: ['Thành phố (một ngày mùa đông)', 'Nhiệt độ', 'Số nguyên biểu diễn (°C)'], hang: [['Mát-xcơ-va', -25, -3], ['Sa Pa', -2, 12], ['Bắc Kinh', -12, 6], ['Thành phố Hồ Chí Minh', 22, 32]], duong: 'Trên 0 °C', am: 'Dưới 0 °C', dv: '°C', mo: (d, v) => v + ' °C ' + (d ? 'trên' : 'dưới') + ' 0 °C' },
+      { cot: ['Bạn', 'Tình trạng tài khoản', 'Số nguyên biểu diễn (nghìn đồng)'], hang: [['An', -90, 90], ['Bình', -90, 90], ['Chi', -90, 90], ['Dũng', -90, 90]], duong: 'Có', am: 'Nợ', dv: 'nghìn đồng', boi: 10 }
     ]);
+    let hang = ctx.hang;
+    if (ctx.nhom) { const [cao, thap] = ctx.nhom.map((g) => shuffle(g.slice())); hang = shuffle([cao[0], cao[1], thap[0], thap[1]]); }
+    const lay = ([, lo, hi]) => { let v; do { v = R(lo, hi); } while (v === 0 || Math.abs(v) < 2); return ctx.boi ? Math.round(v / ctx.boi) * ctx.boi || ctx.boi : v; };
     const hoiDung = Math.random() < 0.6;
     const k = R(0, 3); const rows = [];
     for (let i = 0; i < 4; i++) {
-      const v = R(2, 40), duong = Math.random() < 0.5, mo = ctx.mo ? ctx.mo(duong, v) : (duong ? ctx.duong : ctx.am) + ' ' + v + ' ' + ctx.dv;
-      const dung = duong ? v : -v; const ok = hoiDung ? i === k : i !== k;
+      const dung = lay(hang[i]), duong = dung > 0, v = Math.abs(dung), mo = ctx.mo ? ctx.mo(duong, v) : (duong ? ctx.duong : ctx.am) + ' ' + v + ' ' + ctx.dv;
+      const ok = hoiDung ? i === k : i !== k;
       const shown = ok ? dung : (Math.random() < 0.7 ? -dung : (duong ? -v : v + 10));
-      rows.push([ctx.hang[i], mo, `$${n(shown)}$`]);
+      rows.push([hang[i][0], mo, `$${n(shown)}$`]);
     }
     const tbl = '<table class="bang"><tr>' + ctx.cot.map((c) => `<th>${c}</th>`).join('') + '</tr>' + rows.map((r) => '<tr>' + r.map((c) => `<td>${c}</td>`).join('') + '</tr>').join('') + '</table>';
-    const lc = ctx.hang.map((h) => `Dòng ${h}.`);
+    const lc = hang.map((h) => `Dòng ${h[0]}.`);
     return { slot: 'L6-TN4', muc: 'NB', nguon: MH('Câu 4'), de: `Bảng sau ghi ${ctx.cot[1].toLowerCase()} và số nguyên biểu diễn tương ứng. Dòng biểu diễn <b>${hoiDung ? 'đúng' : 'sai'}</b> là<br>${tbl}`, hinh: '',
       tu_khoa: [hoiDung ? 'đúng' : 'sai'], cho_hoi: { cho: 'Bảng 4 dòng', hoi: `Dòng ${hoiDung ? 'đúng' : 'sai'}` }, lua_chon: lc, dap_an: 'ABCD'[k],
       giai_thich: `Quy ước: “${ctx.duong}” ứng với số dương, “${ctx.am}” ứng với số âm. Đối chiếu từng dòng cả dấu và con số.` };
