@@ -371,45 +371,44 @@
   "moi": true,
   "nguon": {
    "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
-   "vi_tri": "Bài TT-08 · Vườn có bồn hoa hình thoi — trồng cỏ và rào có chừa cổng"
+   "vi_tri": "Bài TT-08 · Vườn ghép chữ nhật và tam giác, có ao hình bình hành"
   },
-  "de": "Một khu vườn hình chữ nhật dài 30 m, rộng 18 m. Giữa vườn có một bồn hoa hình thoi với hai đường chéo dài 12 m và 8 m; phần còn lại trồng cỏ với giá 45 000 đồng/m². Xung quanh vườn được rào lưới (chừa một cổng rộng 3 m) với giá 60 000 đồng/m. Tính tổng chi phí trồng cỏ và làm rào.",
-  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"15\" width=\"300\" height=\"180\" fill=\"#cfe8c4\"/><polygon points=\"170.0,45.0 230.0,105.0 170.0,165.0 110.0,105.0\" fill=\"#f6c6d6\"/><line x1=\"110\" y1=\"105\" x2=\"230\" y2=\"105\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"45\" x2=\"170\" y2=\"165\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">30 m</text><text x=\"335\" y=\"110\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">18 m</text><text x=\"200\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">12 m</text><text x=\"184\" y=\"140\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">8 m</text><text x=\"20\" y=\"212\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">Cổng 3 m</text><line x1=\"30\" y1=\"195\" x2=\"60\" y2=\"195\" stroke=\"white\" stroke-width=\"3\"/></g></svg>",
+  "de": "Một mảnh vườn gồm phần hình chữ nhật dài 25 m, rộng 16 m và phần hình tam giác có một cạnh là chiều rộng 16 m của hình chữ nhật, chiều cao tương ứng là 10 m (như hình). Trong vườn có một cái ao hình bình hành có cạnh đáy 8 m, chiều cao tương ứng 5 m. Phần còn lại trồng cây ăn trái, cứ 10 m² trồng 1 cây, mỗi cây giống giá 50 000 đồng. Tính số tiền mua cây giống.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><polygon points=\"20.0,30.0 270.0,30.0 270.0,190.0 20.0,190.0\" fill=\"#cfe8c4\"/><polygon points=\"270.0,30.0 345.0,110.0 270.0,190.0\" fill=\"#cfe8c4\"/><polygon points=\"90.0,140.0 170.0,140.0 190.0,90.0 110.0,90.0\" fill=\"#bfdcf2\"/><text x=\"145\" y=\"24\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">25 m</text><text x=\"26\" y=\"104\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">16 m</text><line x1=\"270\" y1=\"110\" x2=\"345\" y2=\"110\" stroke-dasharray=\"4 3\"/><text x=\"306\" y=\"104\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">10 m</text><text x=\"140\" y=\"158\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">8 m</text><line x1=\"110\" y1=\"90\" x2=\"110\" y2=\"140\" stroke-dasharray=\"4 3\"/><text x=\"104\" y=\"120\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">5 m</text></g></svg>",
   "tu_khoa": [
-   "hình thoi",
-   "chừa một cổng",
-   "tổng chi phí"
+   "ghép",
+   "hình bình hành",
+   "cứ 10 m²"
   ],
   "cho_hoi": {
-   "cho": "Vườn 30 m × 18 m, bồn hoa thoi, đơn giá cỏ và rào.",
-   "hoi": "Tính tổng chi phí."
+   "cho": "Vườn ghép hình chữ nhật và tam giác, ao hình bình hành.",
+   "hoi": "Tính tiền mua cây giống."
   },
   "y": [
    {
     "nhan": "",
     "buoc": [
      {
-      "t": "Diện tích vườn: $30\\cdot 18=540$ m²; diện tích bồn hoa: $12\\cdot 8:2=48$ m².",
+      "t": "Diện tích phần hình chữ nhật: $25\\cdot 16=400$ m²; phần tam giác: $16\\cdot 10:2=80$ m².",
       "d": 0.25
      },
      {
-      "t": "Tiền trồng cỏ: $(540-48)\\cdot 45000=22\\,140\\,000$ (đồng).",
+      "t": "Diện tích ao hình bình hành: $8\\cdot 5=40$ m².",
       "d": 0.25
      },
      {
-      "t": "Chiều dài rào: $2\\cdot(30+18)-3=93$ m; tiền rào: $93\\cdot 60000=5\\,580\\,000$ (đồng).",
+      "t": "Diện tích trồng cây: $400+80-40=440$ m², số cây: $440:10=44$ (cây).",
       "d": 0.25
      },
      {
-      "t": "Tổng chi phí: $22\\,140\\,000+5\\,580\\,000=27\\,720\\,000$ (đồng).",
+      "t": "Tiền mua cây giống: $44\\cdot 50\\,000=2\\,200\\,000$ (đồng).",
       "d": 0.25
      }
     ]
    }
   ],
   "tru_diem": [
-   "Quên trừ cổng khi tính chiều dài rào: trừ 0,25 điểm.",
-   "Tính diện tích thoi là $12\\cdot 8$: trừ 0,25 điểm."
+   "Tính diện tích hình bình hành bằng $8\\cdot 5:2$: trừ 0,25 điểm."
   ]
  },
  {
@@ -922,6 +921,112 @@
   ],
   "tru_diem": [
    "Chỉ sơn một mặt: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC08",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-19 · Từ diện tích ra cạnh, chu vi — chia có dư: nhiều nhất bao nhiêu, cần thêm bao nhiêu"
+  },
+  "de": "Một cửa hàng làm các bảng hiệu hình vuông giống nhau, mỗi bảng có diện tích 900 cm². Người ta dán đèn LED dây quanh mép mỗi bảng đúng một vòng (đèn cắt rời theo từng bảng, phần thừa không nối được).<br>a) Tính chu vi mỗi bảng hiệu.<br>b) Với một cuộn đèn LED dài 10 m, cửa hàng dán viền được nhiều nhất bao nhiêu bảng và còn thừa bao nhiêu xăng-ti-mét? Muốn dán đủ 10 bảng thì cần mua thêm ít nhất bao nhiêu mét đèn?",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"30\" y=\"20\" width=\"160\" height=\"160\" fill=\"#fff6d6\" stroke=\"#e0a800\" stroke-width=\"5\"/><text x=\"110\" y=\"105\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S = 900 cm²</text></g></svg>",
+  "tu_khoa": [
+   "hình vuông",
+   "nhiều nhất",
+   "còn thừa",
+   "mua thêm ít nhất"
+  ],
+  "cho_hoi": {
+   "cho": "Bảng vuông diện tích 900 cm², cuộn đèn 10 m.",
+   "hoi": "Tính chu vi, số bảng nhiều nhất, phần thừa và phần cần mua thêm."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Vì $30\\cdot 30=900$ nên cạnh mỗi bảng là 30 cm.",
+      "d": 0.25
+     },
+     {
+      "t": "Chu vi mỗi bảng: $4\\cdot 30=120$ (cm).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Đổi 10 m $=1000$ cm. Vì $1000=120\\cdot 8+40$ nên dán được nhiều nhất 8 bảng và thừa 40 cm.",
+      "d": 0.25
+     },
+     {
+      "t": "Dán 10 bảng cần $10\\cdot 120=1200$ cm, nên phải mua thêm ít nhất $1200-1000=200$ cm $=2$ m đèn.",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Không đổi 10 m sang cm: không cho điểm câu b.",
+   "Tính phần cần mua thêm là $1200-1040$ (nhầm cộng cả phần thừa): trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC09",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-20 · Rào vườn bằng tấm lưới nguyên — chia có dư, làm tròn lên"
+  },
+  "de": "Một khu vườn hình chữ nhật có diện tích 96 m², chiều rộng 8 m. Người ta rào xung quanh vườn, chừa một cổng rộng 2 m. Lưới rào bán theo tấm, mỗi tấm dài 5 m, giá 150 000 đồng; được cắt tấm nhưng phần cắt ra không dùng lại.<br>a) Tính chu vi khu vườn và chiều dài cần rào.<br>b) Cần mua ít nhất bao nhiêu tấm lưới, hết bao nhiêu tiền và thừa bao nhiêu mét lưới?",
+  "hinh": "",
+  "tu_khoa": [
+   "chừa một cổng",
+   "theo tấm",
+   "ít nhất"
+  ],
+  "cho_hoi": {
+   "cho": "Vườn 96 m², rộng 8 m, cổng 2 m, lưới tấm 5 m.",
+   "hoi": "Tính chiều dài rào, số tấm ít nhất, tiền và phần thừa."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Chiều dài vườn: $96:8=12$ m; chu vi: $2\\cdot(12+8)=40$ m.",
+      "d": 0.25
+     },
+     {
+      "t": "Chiều dài cần rào (trừ cổng): $40-2=38$ m.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Vì $38=5\\cdot 7+3$ nên 7 tấm chưa đủ (thiếu 3 m), cần ít nhất $7+1=8$ tấm.",
+      "d": 0.25
+     },
+     {
+      "t": "Tiền mua lưới: $8\\cdot 150\\,000=1\\,200\\,000$ (đồng); lưới thừa $8\\cdot 5-38=2$ (m).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Trả lời 7 tấm (bỏ phần dư 3 m): không cho điểm câu b."
   ]
  }
 ]
