@@ -54,3 +54,6 @@ table.bang td,table.bang th{border:1px solid #94a3b8;padding:4px 10px;text-align
 table.bang th{background:#f1f5f9;font-style:italic}
 @media print{.khong-in{display:none!important}body{background:#fff}.the{border:none;box-shadow:none;padding:0}}
 .lc button{white-space:normal;line-height:1.4}
+.dong-ten{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+a.thuong-hieu{display:inline-block;background:#facc15;color:#1e3a8a!important;font-weight:800;letter-spacing:.03em;font-size:.75rem;padding:3px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
+a.thuong-hieu:hover{background:#fde047}

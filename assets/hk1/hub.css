@@ -14,3 +14,6 @@ a.cu{font-size:.88rem;color:#475569}details.kho{margin-top:14px;font-size:.9rem}
 #noi{flex:1;position:relative}#khung{display:none;width:100%;height:100%;border:0;background:#fff}
 #chao{max-width:620px;margin:40px auto;padding:24px;background:#fff;border-radius:16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.06)}
 #chao ol{text-align:left}
+.dong-ten{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+a.thuong-hieu{display:inline-block;background:#facc15;color:#1e3a8a!important;font-weight:800;letter-spacing:.03em;font-size:.75rem;padding:3px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
+a.thuong-hieu:hover{background:#fde047}

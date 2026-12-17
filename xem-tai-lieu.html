@@ -9,6 +9,7 @@ body{margin:0;font-family:system-ui,sans-serif;background:#525659}
 .thanh{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#1e3a8a;color:#fff;padding:8px 12px}
 .thanh b{flex:1 1 220px;font-size:.95rem}
 .thanh button,.thanh a{font:inherit;border:0;border-radius:8px;padding:6px 10px;background:#fff;color:#1e3a8a;cursor:pointer;text-decoration:none;font-weight:600}
+.thanh a.thuong-hieu{background:#facc15;color:#1e3a8a;font-weight:800;letter-spacing:.03em;font-size:.8rem;padding:4px 10px;border-radius:999px}
 .thanh input{width:56px;padding:5px;border-radius:6px;border:0;text-align:center}
 #trang{display:flex;flex-direction:column;align-items:center;gap:10px;padding:12px 6px}
 .tr{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);position:relative;max-width:100%}
@@ -18,7 +19,7 @@ body{margin:0;font-family:system-ui,sans-serif;background:#525659}
 </style>
 </head>
 <body>
-<div class="thanh"><b id="ten">Tài liệu</b>
+<div class="thanh"><a class="thuong-hieu" href="./index.html" title="Về trang chủ Dạy Toán Thầy Hoàng">DẠY TOÁN THẦY HOÀNG</a><b id="ten">Tài liệu</b>
 <span>Trang <input id="o" type="number" min="1" value="1"> / <span id="tong">…</span></span>
 <button id="tru">−</button><button id="cong">+</button>
 <a id="tai" download>⬇ Tải PDF</a></div>
