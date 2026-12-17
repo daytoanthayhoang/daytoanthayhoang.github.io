@@ -1,0 +1,927 @@
+[
+ {
+  "id": "L6-B6a-NC01",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-01 · Kế hoạch tiết kiệm có nợ và câu hỏi \"ít nhất bao nhiêu tuần\""
+  },
+  "de": "Minh muốn mua một chiếc xe đạp giá 1 800 nghìn đồng. Hiện Minh có 250 nghìn đồng nhưng đang nợ anh trai 400 nghìn đồng. Trong 4 tuần đầu, mỗi tuần Minh được dì trả 300 nghìn đồng tiền phụ giúp ở tiệm sách. Trong tuần thứ 5 và tuần thứ 6, mỗi tuần Minh phải chi 120 nghìn đồng tiền học thêm.<br>a) Sau 6 tuần và sau khi trả hết nợ anh trai, Minh còn bao nhiêu tiền?<br>b) Từ tuần thứ 7, mỗi tuần Minh để dành được 250 nghìn đồng. Hỏi cần ít nhất bao nhiêu tuần nữa thì Minh đủ tiền mua xe?",
+  "hinh": "",
+  "tu_khoa": [
+   "đang nợ",
+   "sau khi trả hết nợ",
+   "ít nhất bao nhiêu tuần"
+  ],
+  "cho_hoi": {
+   "cho": "Có 250, nợ 400; thu 300/tuần trong 4 tuần; chi 120/tuần trong 2 tuần (nghìn đồng).",
+   "hoi": "Tính tiền còn lại và số tuần ít nhất để đủ 1 800 nghìn đồng."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Biểu diễn bằng số nguyên (nghìn đồng): số tiền sau 6 tuần là $250+(-400)+4\\cdot 300+2\\cdot(-120)$.",
+      "d": 0.25
+     },
+     {
+      "t": "$=250-400+1200-240=810$. Vậy Minh còn 810 nghìn đồng.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Minh còn thiếu $1800-810=990$ (nghìn đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Để dành 3 tuần được $750\\lt 990$; để dành 4 tuần được $1000\\ge 990$. Vậy cần ít nhất 4 tuần nữa.",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Quên trừ khoản nợ: trừ 0,25 điểm.",
+   "Trả lời \"3,96 tuần\" hoặc \"3 tuần\": không cho điểm bước cuối."
+  ]
+ },
+ {
+  "id": "L6-B6a-NC02",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-02 · Nhiệt độ kho lạnh — tìm giá trị ban đầu (suy ngược)"
+  },
+  "de": "Lúc 6 giờ, nhiệt độ trong một kho lạnh là $t\\,{}^{\\circ}$C. Đến 8 giờ, máy làm lạnh hạ nhiệt độ đi $7\\,{}^{\\circ}$C. Từ 8 giờ đến 11 giờ, mỗi giờ nhiệt độ giảm thêm $4\\,{}^{\\circ}$C. Lúc 11 giờ kho mở cửa xuất hàng nên nhiệt độ tăng $9\\,{}^{\\circ}$C và đo được $-16\\,{}^{\\circ}$C.<br>a) Tìm $t$.<br>b) Hải sản phải được bảo quản ở nhiệt độ không cao hơn $-18\\,{}^{\\circ}$C. Sau khi đóng cửa, cứ 15 phút máy hạ được $1\\,{}^{\\circ}$C. Hỏi cần ít nhất bao nhiêu phút để kho đạt yêu cầu?",
+  "hinh": "",
+  "tu_khoa": [
+   "hạ nhiệt độ",
+   "tăng",
+   "không cao hơn"
+  ],
+  "cho_hoi": {
+   "cho": "Nhiệt độ thay đổi qua ba giai đoạn, cuối cùng là $-16\\,{}^{\\circ}$C.",
+   "hoi": "Tìm nhiệt độ ban đầu và thời gian cần làm lạnh thêm."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Ta có $t-7-3\\cdot 4+9=-16$, tức là $t-10=-16$.",
+      "d": 0.25
+     },
+     {
+      "t": "Suy ra $t=-16+10=-6$. Vậy lúc 6 giờ nhiệt độ kho là $-6\\,{}^{\\circ}$C.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Từ $-16\\,{}^{\\circ}$C xuống $-18\\,{}^{\\circ}$C cần hạ ít nhất $-16-(-18)=2\\,{}^{\\circ}$C.",
+      "d": 0.25
+     },
+     {
+      "t": "Mỗi $1\\,{}^{\\circ}$C cần 15 phút nên cần ít nhất $2\\cdot 15=30$ phút.",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Nhầm dấu khi chuyển vế (cộng thay vì trừ): trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B6a-NC03",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-03 · Tàu lặn — độ cao âm qua nhiều chặng"
+  },
+  "de": "Một tàu lặn nghiên cứu bắt đầu ở độ cao $-15$ m (so với mực nước biển). Tàu lặn xuống 3 lần, mỗi lần 45 m, rồi nổi lên 2 lần, mỗi lần 26 m.<br>a) Tính độ cao của tàu lúc này.<br>b) Một rạn san hô ở độ cao $-134$ m. Tàu phải lặn xuống thêm bao nhiêu mét để tới rạn san hô? Nếu mỗi phút tàu lặn được 6 m thì mất bao nhiêu phút?",
+  "hinh": "",
+  "tu_khoa": [
+   "lặn xuống",
+   "nổi lên",
+   "độ cao âm"
+  ],
+  "cho_hoi": {
+   "cho": "Độ cao ban đầu $-15$ m, xuống 3 lần 45 m, lên 2 lần 26 m.",
+   "hoi": "Tính độ cao hiện tại và thời gian tới rạn san hô."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Độ cao của tàu là $-15+3\\cdot(-45)+2\\cdot 26$.",
+      "d": 0.25
+     },
+     {
+      "t": "$=-15-135+52=-98$ (m).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Tàu phải lặn xuống thêm $-98-(-134)=36$ (m).",
+      "d": 0.25
+     },
+     {
+      "t": "Thời gian cần là $36:6=6$ (phút).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Viết khoảng cách là $-36$ m: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B6a-NC04",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-04 · Lãi lỗ cửa hàng — tổng và mục tiêu cả năm"
+  },
+  "de": "Lợi nhuận 6 tháng đầu năm của một cửa hàng lần lượt là: $+25$; $-12$; $+18$; $-7$; $+32$; $-4$ (triệu đồng; số dương là lãi, số âm là lỗ).<br>a) Sau 6 tháng, cửa hàng lãi hay lỗ bao nhiêu triệu đồng? Tháng nào lỗ nhiều nhất?<br>b) Cửa hàng đặt mục tiêu lãi 100 triệu đồng cả năm. Nếu 6 tháng cuối năm mỗi tháng lãi như nhau thì mỗi tháng phải lãi ít nhất bao nhiêu triệu đồng?",
+  "hinh": "",
+  "tu_khoa": [
+   "lãi",
+   "lỗ",
+   "mục tiêu"
+  ],
+  "cho_hoi": {
+   "cho": "Lợi nhuận 6 tháng (số nguyên) và mục tiêu cả năm.",
+   "hoi": "Tính tổng lợi nhuận, tháng lỗ nhiều nhất và mức lãi cần thiết mỗi tháng."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Tổng lợi nhuận 6 tháng: $25+(-12)+18+(-7)+32+(-4)=75+(-23)=52$ (triệu đồng). Vậy cửa hàng lãi 52 triệu đồng.",
+      "d": 0.25
+     },
+     {
+      "t": "Vì $-12\\lt -7\\lt -4$ nên tháng 2 lỗ nhiều nhất (12 triệu đồng).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "6 tháng cuối cần lãi thêm ít nhất $100-52=48$ (triệu đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Mỗi tháng phải lãi ít nhất $48:6=8$ (triệu đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Chọn tháng lỗ nhiều nhất là tháng 6 (nhầm $-4\\lt -12$): trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B6a-NC05",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-05 · Cuộc thi trả lời nhanh — điểm cộng, điểm trừ"
+  },
+  "de": "Trong một cuộc thi trả lời nhanh có 25 câu hỏi. Mỗi câu trả lời đúng được cộng 10 điểm, mỗi câu trả lời sai bị trừ 4 điểm, mỗi câu bỏ qua bị trừ 2 điểm.<br>a) Bạn Bình trả lời đúng 15 câu, sai 6 câu và bỏ qua số câu còn lại. Tính điểm của Bình.<br>b) Bạn An trả lời tất cả 25 câu và được 152 điểm. Hỏi An trả lời sai bao nhiêu câu?",
+  "hinh": "",
+  "tu_khoa": [
+   "được cộng",
+   "bị trừ",
+   "bỏ qua"
+  ],
+  "cho_hoi": {
+   "cho": "Luật tính điểm và kết quả của hai bạn.",
+   "hoi": "Tính điểm của Bình và số câu An trả lời sai."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Bình bỏ qua $25-15-6=4$ câu.",
+      "d": 0.25
+     },
+     {
+      "t": "Điểm của Bình: $15\\cdot 10+6\\cdot(-4)+4\\cdot(-2)=150-24-8=118$ (điểm).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Nếu An đúng cả 25 câu thì được 250 điểm. Mỗi câu sai thay cho một câu đúng làm điểm giảm $10-(-4)=14$ điểm.",
+      "d": 0.25
+     },
+     {
+      "t": "Số điểm bị giảm là $250-152=98$, nên số câu sai là $98:14=7$ (câu).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Tính mỗi câu sai làm giảm 4 điểm thay vì 14 điểm: không cho điểm bước cuối."
+  ]
+ },
+ {
+  "id": "L6-B6a-NC06",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-06 · Tài khoản cho phép số dư âm"
+  },
+  "de": "Tài khoản ngân hàng của chị Lan có số dư 1 200 nghìn đồng và được phép chi vượt (số dư âm, tức là nợ ngân hàng). Chị Lan thanh toán 3 hóa đơn, mỗi hóa đơn 650 nghìn đồng. Vì số dư bị âm nên ngân hàng thu thêm phí 50 nghìn đồng. Sau đó chị nạp vào tài khoản 2 000 nghìn đồng.<br>a) Tính số dư ngay sau khi thanh toán 3 hóa đơn và cho biết chị Lan đang nợ ngân hàng bao nhiêu.<br>b) Tính số dư cuối cùng của tài khoản.",
+  "hinh": "",
+  "tu_khoa": [
+   "số dư",
+   "chi vượt",
+   "phí"
+  ],
+  "cho_hoi": {
+   "cho": "Số dư ban đầu, ba hóa đơn, phí và tiền nạp.",
+   "hoi": "Tính số dư sau từng giai đoạn."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Số dư sau khi thanh toán: $1200+3\\cdot(-650)=1200-1950=-750$ (nghìn đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Số dư âm $-750$ nghĩa là chị Lan đang nợ ngân hàng 750 nghìn đồng.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Sau khi trừ phí: $-750+(-50)=-800$ (nghìn đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Sau khi nạp tiền: $-800+2000=1200$ (nghìn đồng). Số dư cuối cùng là 1 200 nghìn đồng.",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Quên phí 50 nghìn đồng: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B6a-NC07",
+  "slot": "L6-B6a",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-07 · Năm trước Công nguyên — khoảng thời gian"
+  },
+  "de": "Quy ước năm trước Công nguyên được biểu diễn bằng số nguyên âm (ví dụ năm 287 trước Công nguyên là năm $-287$). Nhà toán học Archimedes sinh năm 287 trước Công nguyên và mất năm 212 trước Công nguyên. Nhà toán học Pythagoras sinh năm 570 trước Công nguyên.<br>a) Archimedes sống bao nhiêu năm (tính theo hiệu hai năm)?<br>b) Pythagoras sinh trước Archimedes bao nhiêu năm? Tính từ năm sinh của Archimedes đến năm 2026 là bao nhiêu năm?",
+  "hinh": "",
+  "tu_khoa": [
+   "trước Công nguyên",
+   "số nguyên âm",
+   "bao nhiêu năm"
+  ],
+  "cho_hoi": {
+   "cho": "Năm sinh, năm mất biểu diễn bằng số nguyên âm.",
+   "hoi": "Tính các khoảng thời gian."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Năm sinh và năm mất của Archimedes là $-287$ và $-212$.",
+      "d": 0.25
+     },
+     {
+      "t": "Số năm Archimedes sống: $-212-(-287)=75$ (năm).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Pythagoras sinh trước Archimedes $-287-(-570)=283$ (năm).",
+      "d": 0.25
+     },
+     {
+      "t": "Từ năm sinh của Archimedes đến năm 2026: $2026-(-287)=2313$ (năm).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Tính $-212-(-287)=-499$ hoặc $-75$: không cho điểm bước đó."
+  ]
+ },
+ {
+  "id": "L6-B6b-NC01",
+  "slot": "L6-B6b",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-08 · Vườn có bồn hoa hình thoi — trồng cỏ và rào có chừa cổng"
+  },
+  "de": "Một khu vườn hình chữ nhật dài 30 m, rộng 18 m. Giữa vườn có một bồn hoa hình thoi với hai đường chéo dài 12 m và 8 m; phần còn lại trồng cỏ với giá 45 000 đồng/m². Xung quanh vườn được rào lưới (chừa một cổng rộng 3 m) với giá 60 000 đồng/m. Tính tổng chi phí trồng cỏ và làm rào.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"15\" width=\"300\" height=\"180\" fill=\"#cfe8c4\"/><polygon points=\"170.0,45.0 230.0,105.0 170.0,165.0 110.0,105.0\" fill=\"#f6c6d6\"/><line x1=\"110\" y1=\"105\" x2=\"230\" y2=\"105\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"45\" x2=\"170\" y2=\"165\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">30 m</text><text x=\"335\" y=\"110\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">18 m</text><text x=\"200\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">12 m</text><text x=\"184\" y=\"140\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">8 m</text><text x=\"20\" y=\"212\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">Cổng 3 m</text><line x1=\"30\" y1=\"195\" x2=\"60\" y2=\"195\" stroke=\"white\" stroke-width=\"3\"/></g></svg>",
+  "tu_khoa": [
+   "hình thoi",
+   "chừa một cổng",
+   "tổng chi phí"
+  ],
+  "cho_hoi": {
+   "cho": "Vườn 30 m × 18 m, bồn hoa thoi, đơn giá cỏ và rào.",
+   "hoi": "Tính tổng chi phí."
+  },
+  "y": [
+   {
+    "nhan": "",
+    "buoc": [
+     {
+      "t": "Diện tích vườn: $30\\cdot 18=540$ m²; diện tích bồn hoa: $12\\cdot 8:2=48$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Tiền trồng cỏ: $(540-48)\\cdot 45000=22\\,140\\,000$ (đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Chiều dài rào: $2\\cdot(30+18)-3=93$ m; tiền rào: $93\\cdot 60000=5\\,580\\,000$ (đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Tổng chi phí: $22\\,140\\,000+5\\,580\\,000=27\\,720\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Quên trừ cổng khi tính chiều dài rào: trừ 0,25 điểm.",
+   "Tính diện tích thoi là $12\\cdot 8$: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B6b-NC02",
+  "slot": "L6-B6b",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-09 · Sơn mặt tiền ngôi nhà — ghép hình và trừ cửa"
+  },
+  "de": "Mặt tiền một ngôi nhà gồm một hình chữ nhật rộng 8 m, cao 5 m và phần mái hình tam giác có đáy 8 m (trùng cạnh trên hình chữ nhật), chiều cao 3 m. Trên mặt tiền có 2 cửa sổ hình vuông cạnh 1 m và một cửa ra vào hình chữ nhật rộng 2 m, cao 3 m. Người ta sơn phần còn lại của mặt tiền với giá 35 000 đồng/m². Tính tiền sơn.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 265\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"40\" y=\"90\" width=\"240\" height=\"150\" /><polygon points=\"40.0,90.0 280.0,90.0 160.0,6.0\" /><rect x=\"70\" y=\"120\" width=\"30\" height=\"30\" fill=\"#bfdcf2\"/><rect x=\"220\" y=\"120\" width=\"30\" height=\"30\" fill=\"#bfdcf2\"/><rect x=\"130\" y=\"150\" width=\"60\" height=\"90\" fill=\"#d9b38c\"/><text x=\"160\" y=\"258\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">8 m</text><text x=\"292\" y=\"170\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">5 m</text><line x1=\"160\" y1=\"6\" x2=\"160\" y2=\"90\" stroke-dasharray=\"4 3\"/><text x=\"166\" y=\"55\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">3 m</text><text x=\"85\" y=\"113\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">1 m</text><text x=\"160\" y=\"145\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">2 m</text><text x=\"205\" y=\"200\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">3 m</text></g></svg>",
+  "tu_khoa": [
+   "phần mái",
+   "cửa sổ",
+   "phần còn lại"
+  ],
+  "cho_hoi": {
+   "cho": "Mặt tiền gồm hình chữ nhật và tam giác, có ba cửa.",
+   "hoi": "Tính tiền sơn phần còn lại."
+  },
+  "y": [
+   {
+    "nhan": "",
+    "buoc": [
+     {
+      "t": "Diện tích phần hình chữ nhật: $8\\cdot 5=40$ m²; phần mái tam giác: $8\\cdot 3:2=12$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Diện tích các cửa: $2\\cdot 1\\cdot 1+2\\cdot 3=8$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Diện tích cần sơn: $40+12-8=44$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Tiền sơn: $44\\cdot 35000=1\\,540\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Quên chia 2 khi tính diện tích tam giác: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B6b-NC03",
+  "slot": "L6-B6b",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-10 · Ô cửa lục giác đều — khung và nan nhôm"
+  },
+  "de": "Một ô cửa trang trí có khung hình lục giác đều với đường chéo chính dài 100 cm. Bên trong có 6 nan nhôm nối tâm của lục giác với 6 đỉnh, chia ô cửa thành 6 tam giác đều. Nhôm làm khung và nan có giá 40 000 đồng/m (bỏ qua hao hụt).<br>a) Tính độ dài cạnh lục giác và tổng chiều dài nhôm cần dùng.<br>b) Tính tiền mua nhôm.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><polygon points=\"240.0,110.0 195.0,187.9 105.0,187.9 60.0,110.0 105.0,32.1 195.0,32.1\" fill=\"#bfdcf2\"/><line x1=\"150\" y1=\"110\" x2=\"240.0\" y2=\"110.0\" /><line x1=\"150\" y1=\"110\" x2=\"195.0\" y2=\"187.9\" /><line x1=\"150\" y1=\"110\" x2=\"105.0\" y2=\"187.9\" /><line x1=\"150\" y1=\"110\" x2=\"60.0\" y2=\"110.0\" /><line x1=\"150\" y1=\"110\" x2=\"105.0\" y2=\"32.1\" /><line x1=\"150\" y1=\"110\" x2=\"195.0\" y2=\"32.1\" /><line x1=\"60.0\" y1=\"110\" x2=\"240.0\" y2=\"110\" stroke=\"red\" stroke-dasharray=\"5 3\"/><text x=\"150\" y=\"104\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">100 cm</text></g></svg>",
+  "tu_khoa": [
+   "lục giác đều",
+   "đường chéo chính",
+   "nan nhôm"
+  ],
+  "cho_hoi": {
+   "cho": "Lục giác đều có đường chéo chính 100 cm, 6 nan nối tâm với các đỉnh.",
+   "hoi": "Tính chiều dài nhôm và tiền mua."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Đường chéo chính gồm hai cạnh của tam giác đều nên cạnh lục giác là $100:2=50$ cm.",
+      "d": 0.25
+     },
+     {
+      "t": "Tổng chiều dài nhôm: khung $6\\cdot 50=300$ cm, nan $6\\cdot 50=300$ cm, tổng $600$ cm $=6$ m.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Tiền mua nhôm là $6\\cdot 40000$.",
+      "d": 0.25
+     },
+     {
+      "t": "$=240\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Lấy cạnh bằng 100 cm (nhầm đường chéo chính với cạnh): không cho điểm câu a."
+  ]
+ },
+ {
+  "id": "L6-B6b-NC04",
+  "slot": "L6-B6b",
+  "muc": "VD",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-11 · Ruộng hình thang cân có ao — năng suất và tiền bán"
+  },
+  "de": "Một thửa ruộng hình thang cân có đáy lớn 60 m, đáy nhỏ 40 m, chiều cao 30 m. Trong ruộng có một ao hình vuông cạnh 10 m, phần còn lại cấy lúa. Cứ 100 m² thu được 70 kg thóc, thóc bán với giá 8 000 đồng/kg. Tính số tiền bán thóc.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><polygon points=\"20.0,180.0 340.0,180.0 287.0,20.0 73.0,20.0\" fill=\"#cfe8c4\"/><rect x=\"160\" y=\"90\" width=\"55\" height=\"55\" fill=\"#bfdcf2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">60 m</text><text x=\"180\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">40 m</text><line x1=\"73\" y1=\"20\" x2=\"73\" y2=\"180\" stroke-dasharray=\"4 3\"/><text x=\"78\" y=\"105\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">30 m</text><text x=\"188\" y=\"122\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">10 m</text></g></svg>",
+  "tu_khoa": [
+   "hình thang cân",
+   "cứ 100 m²",
+   "tiền bán"
+  ],
+  "cho_hoi": {
+   "cho": "Ruộng hình thang cân, ao hình vuông, năng suất và giá.",
+   "hoi": "Tính tiền bán thóc."
+  },
+  "y": [
+   {
+    "nhan": "",
+    "buoc": [
+     {
+      "t": "Diện tích ruộng: $(60+40)\\cdot 30:2=1500$ m²; diện tích ao: $10\\cdot 10=100$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Diện tích cấy lúa: $1500-100=1400$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Khối lượng thóc: $1400:100\\cdot 70=980$ (kg).",
+      "d": 0.25
+     },
+     {
+      "t": "Tiền bán thóc: $980\\cdot 8000=7\\,840\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Không trừ diện tích ao: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC01",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-12 · Từ chu vi ra kích thước — lối đi hai mặt kề — suy ngược cạnh viên gạch"
+  },
+  "de": "Một khu đất hình chữ nhật có chu vi 64 m, chiều dài hơn chiều rộng 8 m. Người ta làm một lối đi rộng 2 m nằm trong khu đất, chạy dọc một cạnh dài và một cạnh rộng kề nhau; phần còn lại làm sân chơi.<br>a) Tính diện tích lối đi.<br>b) Lối đi được lát vừa đủ bằng gạch hình vuông (bỏ qua mạch vữa và hao hụt). Tiền mua gạch là 7 200 000 đồng, mỗi hộp giá 96 000 đồng và có 5 viên. Tính cạnh mỗi viên gạch theo xăng-ti-mét.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"20\" width=\"300\" height=\"180\" fill=\"#e8e1cf\"/><rect x=\"50\" y=\"20\" width=\"270\" height=\"150\" fill=\"#cfe8c4\"/><text x=\"170\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Khu đất: chu vi 64 m</text><text x=\"185\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Sân chơi</text><text x=\"35\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">2 m</text><text x=\"170\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Lối đi 2 m</text></g></svg>",
+  "tu_khoa": [
+   "chu vi",
+   "hơn",
+   "cạnh dài và một cạnh rộng kề nhau",
+   "lát vừa đủ"
+  ],
+  "cho_hoi": {
+   "cho": "Chu vi 64 m, dài hơn rộng 8 m, lối đi 2 m ở hai cạnh kề, dữ kiện tiền gạch.",
+   "hoi": "Tính diện tích lối đi và cạnh viên gạch."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Nửa chu vi là $64:2=32$ m nên chiều dài là $(32+8):2=20$ m, chiều rộng là $20-8=12$ m.",
+      "d": 0.25
+     },
+     {
+      "t": "Sân chơi dài $20-2=18$ m, rộng $12-2=10$ m. Diện tích lối đi: $20\\cdot 12-18\\cdot 10=240-180=60$ m².",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Số hộp gạch: $7\\,200\\,000:96\\,000=75$ hộp, tức là $75\\cdot 5=375$ viên.",
+      "d": 0.25
+     },
+     {
+      "t": "Diện tích mỗi viên: $600\\,000:375=1600$ cm² (vì $60$ m² $=600\\,000$ cm²). Ta có $40\\cdot 40=1600$ nên cạnh viên gạch là 40 cm.",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Trừ 2 lần bề rộng lối đi ở mỗi chiều (nhầm thành bốn mặt): trừ 0,25 điểm.",
+   "Quên đổi m² sang cm²: không cho điểm bước cuối."
+  ]
+ },
+ {
+  "id": "L6-B7-NC02",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-13 · Gạch vuông lớn nhất không phải cắt (ƯCLN) — mua theo hộp"
+  },
+  "de": "Nền một phòng hình chữ nhật dài 840 cm, rộng 720 cm. Người ta lát nền bằng các viên gạch hình vuông bằng nhau, có cạnh là số nguyên xăng-ti-mét lớn nhất có thể sao cho không phải cắt viên nào.<br>a) Tìm cạnh mỗi viên gạch và số viên gạch cần dùng.<br>b) Gạch được bán theo hộp, mỗi hộp 6 viên, giá 315 000 đồng/hộp (chỉ bán nguyên hộp); tiền công lát là 20 000 đồng/viên. Tính tổng chi phí ít nhất.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 270\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"240\" fill=\"#f2efe6\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"260\" stroke-width=\"0.6\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"260\" stroke-width=\"0.6\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"260\" stroke-width=\"0.6\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"260\" stroke-width=\"0.6\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"260\" stroke-width=\"0.6\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"260\" stroke-width=\"0.6\"/><line x1=\"20\" y1=\"60\" x2=\"300\" y2=\"60\" stroke-width=\"0.6\"/><line x1=\"20\" y1=\"100\" x2=\"300\" y2=\"100\" stroke-width=\"0.6\"/><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke-width=\"0.6\"/><line x1=\"20\" y1=\"180\" x2=\"300\" y2=\"180\" stroke-width=\"0.6\"/><line x1=\"20\" y1=\"220\" x2=\"300\" y2=\"220\" stroke-width=\"0.6\"/><text x=\"160\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">840 cm</text><text x=\"312\" y=\"145\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">720 cm</text></g></svg>",
+  "tu_khoa": [
+   "lớn nhất có thể",
+   "không phải cắt",
+   "nguyên hộp"
+  ],
+  "cho_hoi": {
+   "cho": "Nền 840 cm × 720 cm, gạch vuông lớn nhất, giá hộp và công lát.",
+   "hoi": "Tìm cạnh gạch, số viên và tổng chi phí."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Cạnh viên gạch là ƯCLN$(840,720)$. Ta có $840=2^3\\cdot 3\\cdot 5\\cdot 7$, $720=2^4\\cdot 3^2\\cdot 5$ nên ƯCLN $=2^3\\cdot 3\\cdot 5=120$ (cm).",
+      "d": 0.25
+     },
+     {
+      "t": "Số viên gạch: $(840:120)\\cdot(720:120)=7\\cdot 6=42$ (viên).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Vì $42=6\\cdot 7$ nên cần mua đúng 7 hộp, tiền gạch $7\\cdot 315\\,000=2\\,205\\,000$ (đồng); tiền công $42\\cdot 20\\,000=840\\,000$ (đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Tổng chi phí: $2\\,205\\,000+840\\,000=3\\,045\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Chọn cạnh là một ước chung nhưng không lớn nhất: không cho điểm câu a."
+  ]
+ },
+ {
+  "id": "L6-B7-NC03",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-14 · Trồng cây cách đều quanh vườn (ƯCLN) — tổng chi phí"
+  },
+  "de": "Một khu vườn hình chữ nhật dài 112 m, rộng 80 m. Người ta trồng cây xung quanh vườn sao cho mỗi góc vườn có một cây và khoảng cách giữa hai cây liên tiếp bằng nhau, là số nguyên mét lớn nhất có thể.<br>a) Tính khoảng cách giữa hai cây liên tiếp và số cây cần trồng.<br>b) Mỗi cây giống giá 45 000 đồng, công trồng 15 000 đồng/cây. Ngoài ra, vườn được rào lưới xung quanh với giá 25 000 đồng/m. Tính tổng chi phí.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 250\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"30\" y=\"30\" width=\"280\" height=\"200\" fill=\"#cfe8c4\"/><text x=\"170\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">112 m</text><text x=\"320\" y=\"135\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">80 m</text><circle cx=\"30\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"30\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"70\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"70\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"110\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"110\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"150\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"150\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"190\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"190\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"230\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"230\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"270\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"270\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"230\" r=\"4\" fill=\"green\"/><circle cx=\"30\" cy=\"70\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"70\" r=\"4\" fill=\"green\"/><circle cx=\"30\" cy=\"110\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"110\" r=\"4\" fill=\"green\"/><circle cx=\"30\" cy=\"150\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"150\" r=\"4\" fill=\"green\"/><circle cx=\"30\" cy=\"190\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"190\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"30\" r=\"4\" fill=\"green\"/><circle cx=\"310\" cy=\"230\" r=\"4\" fill=\"green\"/></g></svg>",
+  "tu_khoa": [
+   "mỗi góc có một cây",
+   "khoảng cách bằng nhau",
+   "lớn nhất"
+  ],
+  "cho_hoi": {
+   "cho": "Vườn 112 m × 80 m, trồng cây cách đều quanh vườn.",
+   "hoi": "Tìm khoảng cách, số cây và tổng chi phí."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Khoảng cách là ƯCLN$(112,80)$; $112=2^4\\cdot 7$, $80=2^4\\cdot 5$ nên ƯCLN $=16$ (m).",
+      "d": 0.25
+     },
+     {
+      "t": "Chu vi vườn $2\\cdot(112+80)=384$ m; trồng khép kín nên số cây là $384:16=24$ (cây).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Tiền cây và công trồng: $24\\cdot(45\\,000+15\\,000)=1\\,440\\,000$ (đồng); tiền rào: $384\\cdot 25\\,000=9\\,600\\,000$ (đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Tổng chi phí: $1\\,440\\,000+9\\,600\\,000=11\\,040\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Tính số cây là $384:16+1=25$ (trồng khép kín không cộng 1): trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC04",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-15 · Vườn vuông có lối đi bên trong — năng suất, tiền lãi"
+  },
+  "de": "Một mảnh vườn hình vuông có chu vi 96 m. Người ta làm một lối đi rộng 2 m nằm trong vườn, sát cả bốn cạnh; phần đất hình vuông ở giữa trồng rau.<br>a) Tính diện tích lối đi và diện tích trồng rau.<br>b) Cứ 4 m² đất trồng rau thu được 9 kg rau; rau bán với giá 15 000 đồng/kg. Tiền giống, phân bón và công chăm sóc hết 2 500 000 đồng. Tính tiền lãi.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 258\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"20\" width=\"220\" height=\"220\" fill=\"#e8e1cf\"/><rect x=\"40\" y=\"40\" width=\"180\" height=\"180\" fill=\"#cfe8c4\"/><text x=\"130\" y=\"135\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Trồng rau</text><text x=\"130\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Chu vi 96 m</text><text x=\"30\" y=\"250\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">Lối đi rộng 2 m</text></g></svg>",
+  "tu_khoa": [
+   "sát cả bốn cạnh",
+   "cứ 4 m²",
+   "tiền lãi"
+  ],
+  "cho_hoi": {
+   "cho": "Vườn vuông chu vi 96 m, lối đi 2 m sát bốn cạnh.",
+   "hoi": "Tính diện tích và tiền lãi."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Cạnh vườn: $96:4=24$ m; cạnh phần trồng rau: $24-2\\cdot 2=20$ m.",
+      "d": 0.25
+     },
+     {
+      "t": "Diện tích trồng rau: $20\\cdot 20=400$ m²; diện tích lối đi: $24\\cdot 24-400=176$ m².",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Khối lượng rau: $400:4\\cdot 9=900$ (kg); tiền bán: $900\\cdot 15\\,000=13\\,500\\,000$ (đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Tiền lãi: $13\\,500\\,000-2\\,500\\,000=11\\,000\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Cạnh phần trồng rau tính là $24-2=22$ m: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC05",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-16 · So sánh hai phương án — sơn hay dán giấy"
+  },
+  "de": "Một bức tường hình chữ nhật dài 6 m, cao 3 m có một ô cửa sổ hình thoi với hai đường chéo dài 2 m và 1 m, và một cửa ra vào hình chữ nhật rộng 1 m, cao 2 m. Cần phủ kín phần tường còn lại.<br>• Phương án 1: sơn 2 lớp; mỗi lít sơn phủ được 5 m² cho một lớp, giá 120 000 đồng/lít (chỉ bán nguyên lít); công sơn 20 000 đồng/m².<br>• Phương án 2: dán giấy; mỗi cuộn giấy dán được 5 m², giá 180 000 đồng/cuộn; công dán 30 000 đồng/m².<br>a) Tính diện tích cần phủ.<br>b) Phương án nào rẻ hơn và rẻ hơn bao nhiêu tiền?",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 180\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"20\" width=\"300\" height=\"150\" fill=\"#f2efe6\"/><polygon points=\"90.0,50.0 140.0,75.0 90.0,100.0 40.0,75.0\" fill=\"#bfdcf2\"/><rect x=\"210\" y=\"70\" width=\"50\" height=\"100\" fill=\"#d9b38c\"/><text x=\"170\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">6 m</text><text x=\"330\" y=\"100\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">3 m</text><text x=\"90\" y=\"118\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">chéo 2 m và 1 m</text><text x=\"235\" y=\"64\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">1 m</text><text x=\"268\" y=\"125\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">2 m</text></g></svg>",
+  "tu_khoa": [
+   "phương án",
+   "sơn 2 lớp",
+   "rẻ hơn bao nhiêu"
+  ],
+  "cho_hoi": {
+   "cho": "Tường có cửa sổ hình thoi và cửa ra vào; hai phương án phủ.",
+   "hoi": "Chọn phương án rẻ hơn."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Diện tích tường $6\\cdot 3=18$ m²; cửa sổ $2\\cdot 1:2=1$ m²; cửa ra vào $1\\cdot 2=2$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Diện tích cần phủ: $18-1-2=15$ m².",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Phương án 1: cần $15\\cdot 2:5=6$ lít, chi phí $6\\cdot 120\\,000+15\\cdot 20\\,000=1\\,020\\,000$ (đồng). Phương án 2: cần $15:5=3$ cuộn, chi phí $3\\cdot 180\\,000+15\\cdot 30\\,000=990\\,000$ (đồng).",
+      "d": 0.25
+     },
+     {
+      "t": "Phương án 2 rẻ hơn $1\\,020\\,000-990\\,000=30\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Quên sơn 2 lớp (tính 3 lít): trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC06",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-17 · Từ chi phí suy ra diện tích, từ diện tích suy ra kích thước"
+  },
+  "de": "Một sân hình chữ nhật có chiều dài gấp đôi chiều rộng. Chi phí lát toàn bộ sân là 43 200 000 đồng với giá 150 000 đồng/m².<br>a) Tính chiều dài và chiều rộng của sân.<br>b) Người ta trồng cây xung quanh sân, mỗi góc sân có một cây và hai cây liên tiếp cách nhau 4 m. Tính số cây cần trồng.",
+  "hinh": "",
+  "tu_khoa": [
+   "gấp đôi",
+   "chi phí lát",
+   "mỗi góc có một cây"
+  ],
+  "cho_hoi": {
+   "cho": "Sân dài gấp đôi rộng, chi phí và đơn giá lát.",
+   "hoi": "Tìm kích thước sân và số cây."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Diện tích sân: $43\\,200\\,000:150\\,000=288$ m².",
+      "d": 0.25
+     },
+     {
+      "t": "Sân gồm 2 hình vuông cạnh bằng chiều rộng, mỗi hình vuông có diện tích $288:2=144$ m² $=12\\cdot 12$. Vậy chiều rộng 12 m, chiều dài 24 m.",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Chu vi sân: $2\\cdot(24+12)=72$ m; $12$ và $24$ đều chia hết cho 4 nên mỗi góc đều có cây.",
+      "d": 0.25
+     },
+     {
+      "t": "Số cây (trồng khép kín): $72:4=18$ (cây).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Tìm chiều rộng bằng cách thử mà không kiểm tra lại diện tích: trừ 0,25 điểm."
+  ]
+ },
+ {
+  "id": "L6-B7-NC07",
+  "slot": "L6-B7",
+  "muc": "VDC",
+  "moi": true,
+  "nguon": {
+   "tai_lieu": "Bổ trợ thực tế tổng hợp nâng cao Toán 6 (2026–2027)",
+   "vi_tri": "Bài TT-18 · Cắt tấm tôn thành hình vuông lớn nhất (ƯCLN) rồi gấp hộp"
+  },
+  "de": "Một tấm tôn hình chữ nhật dài 150 cm, rộng 90 cm được cắt thành các tấm hình vuông bằng nhau, không thừa, có cạnh là số nguyên xăng-ti-mét lớn nhất có thể.<br>a) Tính cạnh mỗi tấm hình vuông và số tấm cắt được.<br>b) Từ mỗi tấm hình vuông, người ta cắt bỏ ở bốn góc bốn hình vuông nhỏ cạnh 5 cm rồi gấp thành một chiếc hộp không nắp. Sơn cả mặt trong và mặt ngoài của tất cả các hộp với giá 1 500 đồng cho mỗi 100 cm². Tính tiền sơn.",
+  "hinh": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" font-family=\"serif\" font-size=\"13\"><g fill=\"none\" stroke=\"black\" stroke-width=\"1.4\"><rect x=\"20\" y=\"20\" width=\"300\" height=\"180\" fill=\"#e0e0e0\"/><line x1=\"80\" y1=\"20\" x2=\"80\" y2=\"200\" /><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"200\" /><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"200\" /><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"200\" /><line x1=\"20\" y1=\"80\" x2=\"320\" y2=\"80\" /><line x1=\"20\" y1=\"140\" x2=\"320\" y2=\"140\" /><text x=\"170\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">150 cm</text><text x=\"330\" y=\"115\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">90 cm</text></g></svg>",
+  "tu_khoa": [
+   "lớn nhất có thể",
+   "không thừa",
+   "mặt trong và mặt ngoài"
+  ],
+  "cho_hoi": {
+   "cho": "Tấm tôn 150 cm × 90 cm, cắt hình vuông lớn nhất, gấp hộp.",
+   "hoi": "Tính cạnh, số tấm và tiền sơn."
+  },
+  "y": [
+   {
+    "nhan": "a)",
+    "buoc": [
+     {
+      "t": "Cạnh tấm vuông là ƯCLN$(150,90)=30$ (cm) (vì $150=2\\cdot 3\\cdot 5^2$, $90=2\\cdot 3^2\\cdot 5$).",
+      "d": 0.25
+     },
+     {
+      "t": "Số tấm: $(150:30)\\cdot(90:30)=5\\cdot 3=15$ (tấm).",
+      "d": 0.25
+     }
+    ]
+   },
+   {
+    "nhan": "b)",
+    "buoc": [
+     {
+      "t": "Phần tôn còn lại của mỗi hộp: $30\\cdot 30-4\\cdot 5\\cdot 5=800$ cm²; sơn hai mặt của 15 hộp: $15\\cdot 800\\cdot 2=24\\,000$ cm².",
+      "d": 0.25
+     },
+     {
+      "t": "Tiền sơn: $24\\,000:100\\cdot 1500=360\\,000$ (đồng).",
+      "d": 0.25
+     }
+    ]
+   }
+  ],
+  "tru_diem": [
+   "Chỉ sơn một mặt: trừ 0,25 điểm."
+  ]
+ }
+]
